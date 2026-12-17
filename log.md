@@ -571,3 +571,7 @@ Fonte: `2026-12-11_max_ai_everyday_Dg07hmbuTea.md`. Páginas criadas: wiki/sourc
 ## [2026-12-17] ingest | Julia: agente de voz que atende e liga para leads como SDR — @Bruno Folle | Vendas & IA
 
 Fonte: `2026-12-15_bruno_folle_vendas_ia_Dg-7U6kh_o-.md`. Páginas criadas: wiki/sources/2026-12-15_bruno-folle-agente-de-voz-sdr-julia.md, entities/bruno-folle.md. Atualizado: concepts/agentes-ia.md (32→33), concepts/geração-de-leads-com-ia.md (8→9), overview.md (148→149 fontes, 349→351 páginas), index.md. Nota: reel promocional; "até 4x" sem fonte; demonstração controlada; stack e custo não informados; nome da agente diverge entre caption (Julia) e transcrição.
+
+## [2026-12-17] ingest | AI Real Estate: skill de avaliação imobiliária — @Danilo Brisola
+
+Fonte: `2026-12-17_danilo_brisola_DhDBZ4BDXBp.md`. Páginas criadas: wiki/sources/2026-12-17_danilo-brisola-ai-real-estate-avaliador.md, entities/danilo-brisola.md, entities/ai-real-estate.md. Atualizado: entities/claude-skills.md (10→11), entities/claude-code.md (48→49), concepts/agentes-ia.md (33→34), overview.md (149→150 fontes, 351→354 páginas), index.md. Nota: repositório não citado; ferramenta feita para os EUA, no Brasil só estimativa; "200 estrelas" não verificado.

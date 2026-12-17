@@ -2,7 +2,7 @@
 title: "Overview — IA Knowledge Base"
 type: overview
 last_updated: 2026-12-17
-source_count: 149
+source_count: 150
 
 ---
 
@@ -313,16 +313,21 @@ Fonte: ([[faria-lima-elevator]])
 
 ---
 
+## Adições de 2026-12-17 (9)
+
+- [[wiki/sources/2026-12-17_danilo-brisola-ai-real-estate-avaliador]] — AI Real Estate: 15 skills e 5 agentes para avaliar imóveis a partir de um endereço; dados são dos EUA ([[danilo-brisola]], [[ai-real-estate]], [[claude-skills]])
+- Status: 149→150 fontes, 351→354 páginas
+
 ## Status do wiki
 
 | Tipo | Quantidade |
 |------|-----------|
-| Fontes ingeridas | 149 |
-| Páginas de fontes | 149 |
+| Fontes ingeridas | 150 |
+| Páginas de fontes | 150 |
 | Páginas de conceitos | 21 |
-| Páginas de entidades | 178 |
+| Páginas de entidades | 180 |
 | Páginas de síntese | 2 |
-| **Total de páginas** | **351** |
+| **Total de páginas** | **354** |
 
 ---
 

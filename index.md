@@ -157,6 +157,7 @@
 | [[wiki/sources/2026-12-10_antonio-louback-site-geradores-dados-ficticios]] | @Antonio Louback | 2026-12-10 | ⚠️ Fora do escopo IA — site agregador de "truques" (dados e cartão fictícios, e-mail/número temporário, consultas); sem endosso, lição defensiva |
 | [[wiki/sources/2026-12-11_max-ai-everyday-6-claude-skills-parecem-ilegais]] | @Max \| Ai Everyday | 2026-12-11 | 6 Claude Skills "que parecem ilegais": watermark remover, ad spy, Reddit buyer hunter, footprint eraser, geo sleuth, replica; com limites de uso |
 | [[wiki/sources/2026-12-15_bruno-folle-agente-de-voz-sdr-julia]] | @Bruno Folle | 2026-12-15 | Agente de voz "Julia": recepcionista + SDR que liga após o formulário, qualifica, contorna preço e agenda reunião; demonstração do vendedor |
+| [[wiki/sources/2026-12-17_danilo-brisola-ai-real-estate-avaliador]] | @Danilo Brisola | 2026-12-17 | AI Real Estate: 15 skills e 5 agentes para Claude Code avaliam imóvel por endereço (nota 0-100 e PDF); dados dos EUA |
 
 ---
 
@@ -287,6 +288,8 @@
 | [[wiki/entities/gabriel-barbosa]] | @Gabriel Barbosa | 1 | Criador BR de reels de IA e marketing — skills de animação no Claude Code |
 | [[wiki/entities/well-pires]] | @Well Pires | 1 | Criador BR de reels sobre Claude Code — integrações e repositórios |
 | [[wiki/entities/bruno-folle]] | @Bruno Folle | 1 | Criador BR de vendas e IA — agentes de voz para atendimento e pré-venda |
+| [[wiki/entities/danilo-brisola]] | @Danilo Brisola | 1 | Criador BR — ferramentas do Claude Code; AI Real Estate |
+| [[wiki/entities/ai-real-estate]] | AI Real Estate | 1 | Ferramenta open source (MIT) com 15 skills e 5 agentes para avaliação imobiliária no Claude Code |
 | [[wiki/entities/fabiano-carvalho]] | @Fabiano Carvalho | 1 | Curadoria crítica de Claude Skills — verificação manual de links + conflito de atenção entre skills concorrentes |
 | [[wiki/entities/wesley-lemes]] | @Wesley Lemes / Expert em IAs | 1 | Curadoria de repos GitHub open-source (economia/ferramentas) — 12ª confirmação do padrão "repos substituem SaaS" |
 

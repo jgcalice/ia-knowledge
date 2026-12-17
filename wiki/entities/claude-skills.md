@@ -3,7 +3,7 @@ title: "Claude Skills"
 type: entity
 category: tool
 tags: [claude, anthropic, skills, agentes-ia, prompt-engineering, marketplace, design, vibecoding]
-source_count: 10
+source_count: 11
 last_updated: 2026-12-17
 ---
 
@@ -154,6 +154,10 @@ Skill de aprendizado atribuída a "Matt PK": gera curso em arquivos individuais 
 ## Skills de privacidade, prospecção e clonagem (baseada em [[max-ai-everyday]])
 
 [[2026-12-11_max-ai-everyday-6-claude-skills-parecem-ilegais]] lista seis skills: Watermark Remover, Competitor Ad Spy, Reddit Buyer Hunter, Digital Footprint Eraser, Geo Sleuth e Replica Skill. Duas têm uso defensivo ou comercial claro (remoção de pegada digital e prospecção no Reddit); as demais dependem de serem aplicadas só a conteúdo e dados próprios. Repositórios não citados na fonte.
+
+## Skill vertical imobiliária (baseada em [[danilo-brisola]])
+
+[[ai-real-estate]]: 15 skills e 5 agentes que avaliam um imóvel a partir do endereço e geram nota 0-100 e PDF. Feita para os EUA; no Brasil, só estimativa. Fonte: [[2026-12-17_danilo-brisola-ai-real-estate-avaliador]].
 
 ## Fontes
 

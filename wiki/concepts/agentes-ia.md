@@ -2,7 +2,7 @@
 title: "Agentes de IA"
 type: concept
 tags: [agentes-ia, claude-code, automação, multi-agent, subagentes, tokens, ia-empresarial, claude-managed-agents, agent-teams, git-worktrees, hooks, plugins, skills, comportamento-default]
-source_count: 33
+source_count: 34
 last_updated: 2026-12-17
 ---
 
@@ -414,6 +414,10 @@ Duas ferramentas novas cobrem extremos complementares do ciclo de vida de um age
 ## Agente de voz para pré-venda (recepcionista + SDR)
 
 [[2026-12-15_bruno-folle-agente-de-voz-sdr-julia]] demonstra um agente de voz que liga para o lead após o formulário, confirma segmento, dor e faturamento, não informa preço, investiga a objeção e agenda a reunião oferecendo três horários, inclusive com troca de data no meio da ligação. É o primeiro agente de voz do wiki. Demonstração feita pelo vendedor da solução; stack, custo e taxa de erro não informados.
+
+## Agentes especializados com nota final (avaliação imobiliária)
+
+[[2026-12-17_danilo-brisola-ai-real-estate-avaliador]]: cinco agentes (comparáveis, aluguel, bairro, cenários, mercado) produzem insumos que são consolidados numa nota 0-100 e num PDF. Limitação: dados dos EUA; no Brasil é estimativa.
 
 ## Fontes
 
