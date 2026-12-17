@@ -551,3 +551,7 @@ Fonte: `2026-11-27_nem_blagojevic_DgQN6mhBPG4.md`. Páginas criadas: wiki/source
 ## [2026-12-17] ingest | 6 comandos de animação no Claude Code — @Gabriel Barbosa | IA & Marketing
 
 Fonte: `2026-12-02_gabriel_barbosa_ia_marketing_DgbWHpPK1gS.md`. Páginas criadas: wiki/sources/2026-12-02_gabriel-barbosa-comandos-animacao-claude-code.md, entities/gabriel-barbosa.md. Atualizado: entities/claude-skills.md (8→9), entities/claude-code.md (46→47), overview.md (143→144 fontes, 340→342 páginas), index.md. Nota: comandos são skills de terceiros entregues por direct, sem repositório citado; nome do 1º comando ilegível na transcrição ("Zec de filmes"); "Cloud Code" = Claude Code.
+
+## [2026-12-17] ingest | CLI Anything: qualquer aplicativo no Claude Code por linha de comando — @Well Pires
+
+Fonte: `2026-12-03_well_pires_DgfgtUlxEAE.md`. Páginas criadas: wiki/sources/2026-12-03_well-pires-cli-anything-claude-code.md, entities/well-pires.md, entities/cli-anything.md. Atualizado: entities/claude-code.md (47→48), concepts/otimização-de-tokens.md (13→14), overview.md (144→145 fontes, 342→345 páginas), index.md. Nota: o gancho atribui a novidade ao Claude, mas é repositório de terceiros; ganho sobre MCP alegado e não medido; link e autor do repo ausentes; "Cloud" = Claude.

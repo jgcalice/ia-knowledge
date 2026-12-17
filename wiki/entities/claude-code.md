@@ -3,7 +3,7 @@ title: "Claude / Claude Code"
 type: entity
 category: tool
 tags: [llm, claude, anthropic, claude-code, ia, claude-managed-agents]
-source_count: 47
+source_count: 48
 last_updated: 2026-12-17
 ---
 
@@ -223,3 +223,7 @@ Documentado por [[lucas-garcia-pit]] em [[2026-04-15_lucas-garcia-pit-seguranca-
 ## Animações por comando de barra (2026-12-02)
 
 [[2026-12-02_gabriel-barbosa-comandos-animacao-claude-code]]: seis skills transformam pergunta, ideia, produto, rota ou números em animação explicativa. Não são comandos nativos; detalhes em [[claude-skills]].
+
+## Integração de qualquer aplicativo via CLI gerada (2026-12-03)
+
+[[2026-12-03_well-pires-cli-anything-claude-code]]: com o repositório [[cli-anything]], o comando `/cli-anything` gera uma linha de comando para aplicativos sem conector (locais ou logados no navegador). Alegação do autor, não medida: usa menos tokens que MCP.

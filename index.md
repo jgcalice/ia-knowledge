@@ -1,6 +1,6 @@
 # index.md — Índice do Wiki IA Knowledge Base
 
-> Atualizado em: 2026-12-17 | Total de páginas: 342 | Fontes ingeridas: 144
+> Atualizado em: 2026-12-17 | Total de páginas: 345 | Fontes ingeridas: 145
 
 ---
 
@@ -152,6 +152,7 @@
 | [[wiki/sources/2026-10-24_antonio-louback-fazenda-de-celulares]] | @Antonio Louback | 2026-10-24 | ⚠️ Fora do escopo IA — reel que anuncia site de fazenda de celulares automatizada; sem demonstração, sem endosso |
 | [[wiki/sources/2026-11-27_nem-blagojevic-trilha-ai-engineer-sem-mestrado]] | @Nem Blagojevic | 2026-11-27 | Trilha de 4 recursos gratuitos para virar AI engineer sem mestrado: 3Blue1Brown → Karpathy Zero to Hero → fast.ai → cursos da Anthropic |
 | [[wiki/sources/2026-12-02_gabriel-barbosa-comandos-animacao-claude-code]] | @Gabriel Barbosa | 2026-12-02 | 6 comandos de barra (skills) que geram animações no Claude Code: vídeo 3D, minimal graphics, stick figure, breakdown, map route, graph |
+| [[wiki/sources/2026-12-03_well-pires-cli-anything-claude-code]] | @Well Pires | 2026-12-03 | CLI Anything: `/cli-anything` gera linha de comando para qualquer app no Claude Code; alternativa a MCP com menos tokens (alegado) |
 
 ---
 
@@ -160,7 +161,7 @@
 | Página | Fontes | Descrição |
 |--------|--------|-----------|
 | [[wiki/concepts/geração-de-leads-com-ia]] | 3 | Uso de LLMs + scraping para prospecção B2B automatizada |
-| [[wiki/concepts/otimização-de-tokens]] | 13 | Técnicas para reduzir consumo de tokens no Claude; graphify agora com apoio Y Combinator confirmado |
+| [[wiki/concepts/otimização-de-tokens]] | 14 | Técnicas para reduzir consumo de tokens no Claude; graphify agora com apoio Y Combinator confirmado |
 | [[wiki/concepts/prompt-engineering]] | 44 | Padrões de estruturação + palavras-gatilho + Claude Skills + "Act like a senior engineer" + substitutos de serviços profissionais (fitness, voos, finanças) + STAR como instrução explícita + Custom Instructions como modo persistente + prompts de geração de imagem com negative prompts + constraints de tom emocional + 20 códigos "/" com foco em anti-alucinação e portabilidade entre modelos |
 | [[wiki/concepts/carreira-com-ia]] | 24 | IA para aceleração de carreira, LinkedIn, renda, produtos próprios, performance em entrevistas e personal brand na era do headshot comoditizado + pipeline completo de 7 fases (cold outreach + follow-up) + auto-candidatura em massa (500 vagas com ChatGPT agente) |
 | [[wiki/concepts/design-de-estilo-de-vida]] | 6 | Frameworks Tim Ferriss (DEAL, 2 fontes), Naval Ravikant e Dan Koe aplicados com Claude |
@@ -196,7 +197,7 @@
 
 | Página | Tipo | Fontes | Descrição |
 |--------|------|--------|-----------|
-| [[wiki/entities/claude-code]] | tool | 47 | LLM da Anthropic — ferramenta central de todas as fontes |
+| [[wiki/entities/claude-code]] | tool | 48 | LLM da Anthropic — ferramenta central de todas as fontes |
 | [[wiki/entities/scroll-world]] | tool | 1 | Skill que gera landing page 3D navegável por scroll a partir de uma marca |
 | [[wiki/entities/gsd]] | tool | 2 | Framework "Get Shit Done": workflow de 5 fases (Discuss/Plan/Execute/Verify/Ship) para spec-driven development |
 | [[wiki/entities/graphify]] | tool | 2 | Skill de grafo de conhecimento para reduzir releitura de arquivos — agora com apoio Y Combinator confirmado |
@@ -249,6 +250,7 @@
 | [[wiki/entities/loom]] | tool | 1 | Gravação de tela para pitch assíncrono — substitui cold calling em agências de GMB |
 | [[wiki/entities/search-atlas]] | tool | 1 | Automação de SEO conectada ao Google Business Profile — posts, keywords, respostas a avaliações |
 | [[wiki/entities/stripe]] | tool | 1 | Plataforma de pagamentos — cobrança recorrente automatizada para retainers de agência |
+| [[wiki/entities/cli-anything]] | tool | 1 | Repositório GitHub que gera CLIs para qualquer aplicativo dentro do Claude Code — alternativa a MCP |
 
 ### Pessoas / Criadores (Brasil)
 
@@ -279,6 +281,7 @@
 | [[wiki/entities/ariacodez]] | @AriaCodez | 1 | Criador de reels de segurança/OSINT em tom de sátira — fora do escopo IA |
 | [[wiki/entities/antonio-louback]] | @Antonio Louback | 2 | Criador de reels de "segurança" que promovem consulta de dados de terceiros — fora do escopo IA |
 | [[wiki/entities/gabriel-barbosa]] | @Gabriel Barbosa | 1 | Criador BR de reels de IA e marketing — skills de animação no Claude Code |
+| [[wiki/entities/well-pires]] | @Well Pires | 1 | Criador BR de reels sobre Claude Code — integrações e repositórios |
 | [[wiki/entities/fabiano-carvalho]] | @Fabiano Carvalho | 1 | Curadoria crítica de Claude Skills — verificação manual de links + conflito de atenção entre skills concorrentes |
 | [[wiki/entities/wesley-lemes]] | @Wesley Lemes / Expert em IAs | 1 | Curadoria de repos GitHub open-source (economia/ferramentas) — 12ª confirmação do padrão "repos substituem SaaS" |
 

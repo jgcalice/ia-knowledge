@@ -2,7 +2,7 @@
 title: "Overview — IA Knowledge Base"
 type: overview
 last_updated: 2026-12-17
-source_count: 144
+source_count: 145
 
 ---
 
@@ -317,12 +317,12 @@ Fonte: ([[faria-lima-elevator]])
 
 | Tipo | Quantidade |
 |------|-----------|
-| Fontes ingeridas | 144 |
-| Páginas de fontes | 144 |
+| Fontes ingeridas | 145 |
+| Páginas de fontes | 145 |
 | Páginas de conceitos | 21 |
-| Páginas de entidades | 174 |
+| Páginas de entidades | 176 |
 | Páginas de síntese | 2 |
-| **Total de páginas** | **342** |
+| **Total de páginas** | **345** |
 
 ---
 
@@ -572,3 +572,8 @@ Fonte: ([[faria-lima-elevator]])
 
 - [[wiki/sources/2026-12-02_gabriel-barbosa-comandos-animacao-claude-code]] — 6 skills de animação por comando de barra no Claude Code; primeira fonte de skills para vídeo/motion ([[gabriel-barbosa]], [[claude-skills]])
 - Status: 143→144 fontes, 340→342 páginas
+
+## Adições de 2026-12-17 (4)
+
+- [[wiki/sources/2026-12-03_well-pires-cli-anything-claude-code]] — CLI gerada pelo agente para apps sem conector; confirma CLI/API sob demanda vs MCP em [[otimização-de-tokens]] ([[well-pires]], [[cli-anything]])
+- Status: 144→145 fontes, 342→345 páginas

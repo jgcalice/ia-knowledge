@@ -2,8 +2,8 @@
 title: "Otimização de Tokens no Claude"
 type: concept
 tags: [tokens, otimização, claude, pdf, markdown, contexto, modelo, sessão, context-rot, mcp, api, y-combinator]
-source_count: 13
-last_updated: 2026-08-26
+source_count: 14
+last_updated: 2026-12-17
 ---
 
 # Otimização de Tokens no Claude
@@ -193,6 +193,10 @@ A camada de orquestração [[ruflo]] (`ruvnet/ruflo`) implementa automaticamente
 
 > "The 1 million token window is insurance, not a goal to fill." — @Nate Herk
 
+## Complemento: CLI gerada sob demanda em vez de MCP ([[cli-anything]])
+
+[[2026-12-03_well-pires-cli-anything-claude-code]] reforça a técnica 14: um servidor MCP carrega todas as definições de ferramentas no contexto, enquanto uma CLI só entra quando o agente a chama. O repositório [[cli-anything]] faz o próprio Claude Code gerar essa CLI para aplicativos sem conector. O ganho é alegado pelo autor, sem medição.
+
 ## Fontes
 
 - [[2026-08-26_neeraj-chemburkar-10-skills-claude]]
@@ -207,3 +211,4 @@ A camada de orquestração [[ruflo]] (`ruvnet/ruflo`) implementa automaticamente
 - [[2026-04-20_nate-herk-gerenciar-limites-sessao]]
 - [[2026-04-27_nate-herk-32-hacks-claude-code]]
 - [[2026-05-03_nate-herk-6-habilidades-claude-code]]
+- [[2026-12-03_well-pires-cli-anything-claude-code]]
