@@ -2,8 +2,8 @@
 title: "Agentes de IA"
 type: concept
 tags: [agentes-ia, claude-code, automação, multi-agent, subagentes, tokens, ia-empresarial, claude-managed-agents, agent-teams, git-worktrees, hooks, plugins, skills, comportamento-default]
-source_count: 32
-last_updated: 2026-11-14
+source_count: 33
+last_updated: 2026-12-17
 ---
 
 # Agentes de IA
@@ -411,6 +411,10 @@ Duas ferramentas novas cobrem extremos complementares do ciclo de vida de um age
 
 → [[2026-08-30_wesley-lemes-repos-github-economia]]
 
+## Agente de voz para pré-venda (recepcionista + SDR)
+
+[[2026-12-15_bruno-folle-agente-de-voz-sdr-julia]] demonstra um agente de voz que liga para o lead após o formulário, confirma segmento, dor e faturamento, não informa preço, investiga a objeção e agenda a reunião oferecendo três horários, inclusive com troca de data no meio da ligação. É o primeiro agente de voz do wiki. Demonstração feita pelo vendedor da solução; stack, custo e taxa de erro não informados.
+
 ## Fontes
 
 - [[2026-08-30_wesley-lemes-repos-github-economia]]
@@ -441,3 +445,4 @@ Duas ferramentas novas cobrem extremos complementares do ciclo de vida de um age
 - [[2026-04-27_manthan-patel-pasta-claude]]
 
 - [[2026-11-14_arshman-khalid-wifi-claude-code]] — agente de diagnóstico de rede doméstica: mede, investiga, propõe e só aplica com aprovação
+- [[2026-12-15_bruno-folle-agente-de-voz-sdr-julia]] — agente de voz inbound/outbound que qualifica e agenda

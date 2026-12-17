@@ -2,7 +2,7 @@
 title: "Geração de Leads com IA"
 type: concept
 tags: [leads, prospecção, automação, google-maps, ia, b2b, conectores, vibe-prospecting, seo-local]
-source_count: 8
+source_count: 9
 last_updated: 2026-12-17
 ---
 
@@ -97,6 +97,10 @@ Maps (sweet spot filter) → Claude (diagnóstico + brief + mensagem <70 palavra
 
 [[2026-12-11_max-ai-everyday-6-claude-skills-parecem-ilegais]] cita a skill Reddit Buyer Hunter: o usuário descreve o que vende e o Claude procura pessoas no Reddit pedindo exatamente aquilo. Difere dos métodos anteriores porque parte de uma demanda já expressa, e não de uma lista de empresas. Sem demonstração nem repositório na fonte.
 
+## Depois da captação: resposta imediata e qualificação por agente de voz
+
+[[2026-12-15_bruno-folle-agente-de-voz-sdr-julia]] cobre a etapa que as demais fontes deixam de fora: o que acontece depois que o lead chega. Um agente de voz liga em seguida ao formulário, qualifica e agenda com o especialista. Alegação do autor, sem fonte: resposta no primeiro minuto pode converter até 4x mais.
+
 ## Fontes
 
 - [[2026-03-19_leads-infinitos-cloudcode]]
@@ -107,3 +111,4 @@ Maps (sweet spot filter) → Claude (diagnóstico + brief + mensagem <70 palavra
 - [[2026-05-09_derek-gray-google-maps-claude-monetizacao]]
 - [[2026-05-11_derek-gray-setores-tier-agentes-ia]]
 - [[2026-12-11_max-ai-everyday-6-claude-skills-parecem-ilegais]]
+- [[2026-12-15_bruno-folle-agente-de-voz-sdr-julia]]

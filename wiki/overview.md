@@ -2,7 +2,7 @@
 title: "Overview — IA Knowledge Base"
 type: overview
 last_updated: 2026-12-17
-source_count: 148
+source_count: 149
 
 ---
 
@@ -317,12 +317,12 @@ Fonte: ([[faria-lima-elevator]])
 
 | Tipo | Quantidade |
 |------|-----------|
-| Fontes ingeridas | 148 |
-| Páginas de fontes | 148 |
+| Fontes ingeridas | 149 |
+| Páginas de fontes | 149 |
 | Páginas de conceitos | 21 |
-| Páginas de entidades | 177 |
+| Páginas de entidades | 178 |
 | Páginas de síntese | 2 |
-| **Total de páginas** | **349** |
+| **Total de páginas** | **351** |
 
 ---
 
@@ -592,3 +592,8 @@ Fonte: ([[faria-lima-elevator]])
 
 - [[wiki/sources/2026-12-11_max-ai-everyday-6-claude-skills-parecem-ilegais]] — 6 skills (remoção de pegada digital, prospecção no Reddit, geolocalização de fotos, entre outras) com limites de uso ([[max-ai-everyday]], [[claude-skills]], [[segurança-com-ia]])
 - Status: 147→148 fontes, 347→349 páginas
+
+## Adições de 2026-12-17 (8)
+
+- [[wiki/sources/2026-12-15_bruno-folle-agente-de-voz-sdr-julia]] — primeiro agente de voz do wiki: liga após o formulário, qualifica e agenda; roteiro de qualificação reaproveitável ([[bruno-folle]], [[agentes-ia]], [[geração-de-leads-com-ia]])
+- Status: 148→149 fontes, 349→351 páginas

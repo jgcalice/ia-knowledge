@@ -567,3 +567,7 @@ Fonte: `2026-12-10_antonio_louback_DgyNvLRhGJ8.md`. Páginas criadas: wiki/sourc
 ## [2026-12-17] ingest | 6 Claude Skills que "parecem ilegais" — @Max | Ai Everyday
 
 Fonte: `2026-12-11_max_ai_everyday_Dg07hmbuTea.md`. Páginas criadas: wiki/sources/2026-12-11_max-ai-everyday-6-claude-skills-parecem-ilegais.md, entities/max-ai-everyday.md. Atualizado: entities/claude-skills.md (9→10), concepts/segurança-com-ia.md (12→13), concepts/geração-de-leads-com-ia.md (7→8), overview.md (147→148 fontes, 347→349 páginas), index.md. Nota: repositórios e links ausentes; "gratuitas e open source" não verificado; limites de uso por skill registrados na página de fonte.
+
+## [2026-12-17] ingest | Julia: agente de voz que atende e liga para leads como SDR — @Bruno Folle | Vendas & IA
+
+Fonte: `2026-12-15_bruno_folle_vendas_ia_Dg-7U6kh_o-.md`. Páginas criadas: wiki/sources/2026-12-15_bruno-folle-agente-de-voz-sdr-julia.md, entities/bruno-folle.md. Atualizado: concepts/agentes-ia.md (32→33), concepts/geração-de-leads-com-ia.md (8→9), overview.md (148→149 fontes, 349→351 páginas), index.md. Nota: reel promocional; "até 4x" sem fonte; demonstração controlada; stack e custo não informados; nome da agente diverge entre caption (Julia) e transcrição.

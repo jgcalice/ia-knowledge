@@ -1,6 +1,6 @@
 # index.md — Índice do Wiki IA Knowledge Base
 
-> Atualizado em: 2026-12-17 | Total de páginas: 349 | Fontes ingeridas: 148
+> Atualizado em: 2026-12-17 | Total de páginas: 351 | Fontes ingeridas: 149
 
 ---
 
@@ -156,6 +156,7 @@
 | [[wiki/sources/2026-12-10_livros-de-colorir-kdp-chatgpt-capafy]] | @57537850141 | 2026-12-10 | Livros de colorir no Amazon KDP com ChatGPT + Capafy/Color Koala; "renda extra, não milionário"; números não verificados |
 | [[wiki/sources/2026-12-10_antonio-louback-site-geradores-dados-ficticios]] | @Antonio Louback | 2026-12-10 | ⚠️ Fora do escopo IA — site agregador de "truques" (dados e cartão fictícios, e-mail/número temporário, consultas); sem endosso, lição defensiva |
 | [[wiki/sources/2026-12-11_max-ai-everyday-6-claude-skills-parecem-ilegais]] | @Max \| Ai Everyday | 2026-12-11 | 6 Claude Skills "que parecem ilegais": watermark remover, ad spy, Reddit buyer hunter, footprint eraser, geo sleuth, replica; com limites de uso |
+| [[wiki/sources/2026-12-15_bruno-folle-agente-de-voz-sdr-julia]] | @Bruno Folle | 2026-12-15 | Agente de voz "Julia": recepcionista + SDR que liga após o formulário, qualifica, contorna preço e agenda reunião; demonstração do vendedor |
 
 ---
 
@@ -163,12 +164,12 @@
 
 | Página | Fontes | Descrição |
 |--------|--------|-----------|
-| [[wiki/concepts/geração-de-leads-com-ia]] | 8 | Uso de LLMs + scraping para prospecção B2B automatizada |
+| [[wiki/concepts/geração-de-leads-com-ia]] | 9 | Uso de LLMs + scraping para prospecção B2B automatizada |
 | [[wiki/concepts/otimização-de-tokens]] | 14 | Técnicas para reduzir consumo de tokens no Claude; graphify agora com apoio Y Combinator confirmado |
 | [[wiki/concepts/prompt-engineering]] | 44 | Padrões de estruturação + palavras-gatilho + Claude Skills + "Act like a senior engineer" + substitutos de serviços profissionais (fitness, voos, finanças) + STAR como instrução explícita + Custom Instructions como modo persistente + prompts de geração de imagem com negative prompts + constraints de tom emocional + 20 códigos "/" com foco em anti-alucinação e portabilidade entre modelos |
 | [[wiki/concepts/carreira-com-ia]] | 24 | IA para aceleração de carreira, LinkedIn, renda, produtos próprios, performance em entrevistas e personal brand na era do headshot comoditizado + pipeline completo de 7 fases (cold outreach + follow-up) + auto-candidatura em massa (500 vagas com ChatGPT agente) |
 | [[wiki/concepts/design-de-estilo-de-vida]] | 6 | Frameworks Tim Ferriss (DEAL, 2 fontes), Naval Ravikant e Dan Koe aplicados com Claude |
-| [[wiki/concepts/agentes-ia]] | 31 | Arquitetura de agentes, multi-agent, delegação, AIaaS e Claude Skills; 20 agentes em paralelo + MCP como camada de conexão + Agent Browser (automação de Chrome) + pipeline multi-agente de gestão de conteúdo (Postiz) + CamoFox confirmado para extração de leads sem bloqueio + OpenWA como canal de comunicação bidirecional via WhatsApp para agentes + conflito de atenção entre skills concorrentes + integração cross-lab OpenAI/Anthropic (codex-plugin-cc) + mecânica interna do GSD + Langflow (builder visual) e awesome-mcp-servers (catálogo de MCPs) |
+| [[wiki/concepts/agentes-ia]] | 33 | Arquitetura de agentes, multi-agent, delegação, AIaaS e Claude Skills; 20 agentes em paralelo + MCP como camada de conexão + Agent Browser (automação de Chrome) + pipeline multi-agente de gestão de conteúdo (Postiz) + CamoFox confirmado para extração de leads sem bloqueio + OpenWA como canal de comunicação bidirecional via WhatsApp para agentes + conflito de atenção entre skills concorrentes + integração cross-lab OpenAI/Anthropic (codex-plugin-cc) + mecânica interna do GSD + Langflow (builder visual) e awesome-mcp-servers (catálogo de MCPs) |
 | [[wiki/concepts/estratégia-de-negócios-com-ia]] | 47 | 12 confirmações do padrão repos open-source (inclui CRM/Salesforce, WhatsApp/OpenWA, voz/TTS, scraping vs. Apify e meta-listas/catálogos de descoberta) + 16 arquétipos de negócio com IA (consultoria, infoproduto, mini web app, AI agency, white-label SaaS, Amazon KDP, custo zero, AI side-hustle, Startup AI-Native YC, landing page 3D, vídeo vertical automático) + stack para criadores de conteúdo + Postiz (distribuição cross-platform) + Founder Thinking Mode + YC Request for Startups 2026 (mapa de setores: agro, saúde, defesa, espaço, hardware) + ⚠️ hype de "GPT-6 Astra" (modelo não verificável) como isca de marketing + funil de 5 ferramentas GMB Optimization Agency (GS Location Changer, Google Maps, Loom, Search Atlas, Stripe) |
 | [[wiki/concepts/aprendizado-com-ia]] | 6 | Claude como tutor + curadoria de cursos e YouTubers |
 | [[wiki/concepts/segurança-com-ia]] | 13 | Segurança no desenvolvimento de apps com LLMs + OSINT/privacidade + Shadow AI/governança + auditoria red team para vibecoding + remoção ativa de pegada digital + checklist jurídico-técnica pré-lançamento (GDPR/CCPA, RLS, OWASP) + segurança front-end (env vars, LocalStorage, cookies HTTP-only, CORS/CSP) |
@@ -285,6 +286,7 @@
 | [[wiki/entities/antonio-louback]] | @Antonio Louback | 3 | Criador de reels de "segurança" que promovem consulta de dados de terceiros — fora do escopo IA |
 | [[wiki/entities/gabriel-barbosa]] | @Gabriel Barbosa | 1 | Criador BR de reels de IA e marketing — skills de animação no Claude Code |
 | [[wiki/entities/well-pires]] | @Well Pires | 1 | Criador BR de reels sobre Claude Code — integrações e repositórios |
+| [[wiki/entities/bruno-folle]] | @Bruno Folle | 1 | Criador BR de vendas e IA — agentes de voz para atendimento e pré-venda |
 | [[wiki/entities/fabiano-carvalho]] | @Fabiano Carvalho | 1 | Curadoria crítica de Claude Skills — verificação manual de links + conflito de atenção entre skills concorrentes |
 | [[wiki/entities/wesley-lemes]] | @Wesley Lemes / Expert em IAs | 1 | Curadoria de repos GitHub open-source (economia/ferramentas) — 12ª confirmação do padrão "repos substituem SaaS" |
 
