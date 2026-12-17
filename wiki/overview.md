@@ -2,7 +2,7 @@
 title: "Overview — IA Knowledge Base"
 type: overview
 last_updated: 2026-12-17
-source_count: 146
+source_count: 147
 
 ---
 
@@ -317,12 +317,12 @@ Fonte: ([[faria-lima-elevator]])
 
 | Tipo | Quantidade |
 |------|-----------|
-| Fontes ingeridas | 146 |
-| Páginas de fontes | 146 |
+| Fontes ingeridas | 147 |
+| Páginas de fontes | 147 |
 | Páginas de conceitos | 21 |
 | Páginas de entidades | 176 |
 | Páginas de síntese | 2 |
-| **Total de páginas** | **346** |
+| **Total de páginas** | **347** |
 
 ---
 
@@ -582,3 +582,8 @@ Fonte: ([[faria-lima-elevator]])
 
 - [[wiki/sources/2026-12-10_livros-de-colorir-kdp-chatgpt-capafy]] — 4ª fonte de [[amazon-kdp]]: livros de colorir com ChatGPT e ferramenta dedicada; tom de expectativa rebaixada ([[estratégia-de-negócios-com-ia]])
 - Status: 145→146 fontes, 345→346 páginas
+
+## Adições de 2026-12-17 (6)
+
+- [[wiki/sources/2026-12-10_antonio-louback-site-geradores-dados-ficticios]] — ⚠️ fora do escopo IA: site agregador de geradores de dados fictícios e consultas; sem endosso; lição defensiva em [[segurança-com-ia]] ([[antonio-louback]])
+- Status: 146→147 fontes, 346→347 páginas

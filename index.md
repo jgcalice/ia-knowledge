@@ -1,6 +1,6 @@
 # index.md — Índice do Wiki IA Knowledge Base
 
-> Atualizado em: 2026-12-17 | Total de páginas: 346 | Fontes ingeridas: 146
+> Atualizado em: 2026-12-17 | Total de páginas: 347 | Fontes ingeridas: 147
 
 ---
 
@@ -154,6 +154,7 @@
 | [[wiki/sources/2026-12-02_gabriel-barbosa-comandos-animacao-claude-code]] | @Gabriel Barbosa | 2026-12-02 | 6 comandos de barra (skills) que geram animações no Claude Code: vídeo 3D, minimal graphics, stick figure, breakdown, map route, graph |
 | [[wiki/sources/2026-12-03_well-pires-cli-anything-claude-code]] | @Well Pires | 2026-12-03 | CLI Anything: `/cli-anything` gera linha de comando para qualquer app no Claude Code; alternativa a MCP com menos tokens (alegado) |
 | [[wiki/sources/2026-12-10_livros-de-colorir-kdp-chatgpt-capafy]] | @57537850141 | 2026-12-10 | Livros de colorir no Amazon KDP com ChatGPT + Capafy/Color Koala; "renda extra, não milionário"; números não verificados |
+| [[wiki/sources/2026-12-10_antonio-louback-site-geradores-dados-ficticios]] | @Antonio Louback | 2026-12-10 | ⚠️ Fora do escopo IA — site agregador de "truques" (dados e cartão fictícios, e-mail/número temporário, consultas); sem endosso, lição defensiva |
 
 ---
 
@@ -169,7 +170,7 @@
 | [[wiki/concepts/agentes-ia]] | 31 | Arquitetura de agentes, multi-agent, delegação, AIaaS e Claude Skills; 20 agentes em paralelo + MCP como camada de conexão + Agent Browser (automação de Chrome) + pipeline multi-agente de gestão de conteúdo (Postiz) + CamoFox confirmado para extração de leads sem bloqueio + OpenWA como canal de comunicação bidirecional via WhatsApp para agentes + conflito de atenção entre skills concorrentes + integração cross-lab OpenAI/Anthropic (codex-plugin-cc) + mecânica interna do GSD + Langflow (builder visual) e awesome-mcp-servers (catálogo de MCPs) |
 | [[wiki/concepts/estratégia-de-negócios-com-ia]] | 47 | 12 confirmações do padrão repos open-source (inclui CRM/Salesforce, WhatsApp/OpenWA, voz/TTS, scraping vs. Apify e meta-listas/catálogos de descoberta) + 16 arquétipos de negócio com IA (consultoria, infoproduto, mini web app, AI agency, white-label SaaS, Amazon KDP, custo zero, AI side-hustle, Startup AI-Native YC, landing page 3D, vídeo vertical automático) + stack para criadores de conteúdo + Postiz (distribuição cross-platform) + Founder Thinking Mode + YC Request for Startups 2026 (mapa de setores: agro, saúde, defesa, espaço, hardware) + ⚠️ hype de "GPT-6 Astra" (modelo não verificável) como isca de marketing + funil de 5 ferramentas GMB Optimization Agency (GS Location Changer, Google Maps, Loom, Search Atlas, Stripe) |
 | [[wiki/concepts/aprendizado-com-ia]] | 6 | Claude como tutor + curadoria de cursos e YouTubers |
-| [[wiki/concepts/segurança-com-ia]] | 11 | Segurança no desenvolvimento de apps com LLMs + OSINT/privacidade + Shadow AI/governança + auditoria red team para vibecoding + remoção ativa de pegada digital + checklist jurídico-técnica pré-lançamento (GDPR/CCPA, RLS, OWASP) + segurança front-end (env vars, LocalStorage, cookies HTTP-only, CORS/CSP) |
+| [[wiki/concepts/segurança-com-ia]] | 12 | Segurança no desenvolvimento de apps com LLMs + OSINT/privacidade + Shadow AI/governança + auditoria red team para vibecoding + remoção ativa de pegada digital + checklist jurídico-técnica pré-lançamento (GDPR/CCPA, RLS, OWASP) + segurança front-end (env vars, LocalStorage, cookies HTTP-only, CORS/CSP) |
 | [[wiki/concepts/vibecoding]] | 6 | Desenvolvimento acelerado com LLMs: produtividade vs risco de segurança; abordagens preventiva (back-end), detective, jurídico-técnica (pré-lançamento) e front-end específica; stack de ferramentas para vibe coders iOS (ShadCN, 10X, 21st Dev), web (Watermelon UI, Motion Primitives, Menace, Hyke) e stack nativo Claude Skills + MCP para sites (Figma, Playwright) |
 | [[wiki/concepts/adoção-empresarial-de-ia]] | 2 | Playbook empresarial: 11 capítulos sobre como organizações passam de piloto a ROI real + contraste com YC Playbook (greenfield vs. incumbente) |
 | [[wiki/concepts/dados-como-moat]] | 1 | Dados proprietários como vantagem competitiva durável; 47% das empresas explicitamente o citam como moat |
@@ -280,7 +281,7 @@
 | [[wiki/entities/travel-hacking-toolkit]] | Travel Hacking Toolkit | 1 | Plugin gratuito de Claude Code (40+ skills) para milhas e passagens; criador Borski |
 | [[wiki/entities/the-fox-hd]] | @The Fox HD | 2 | Criador de reels de "truques" de software/licenciamento — fora do escopo IA |
 | [[wiki/entities/ariacodez]] | @AriaCodez | 1 | Criador de reels de segurança/OSINT em tom de sátira — fora do escopo IA |
-| [[wiki/entities/antonio-louback]] | @Antonio Louback | 2 | Criador de reels de "segurança" que promovem consulta de dados de terceiros — fora do escopo IA |
+| [[wiki/entities/antonio-louback]] | @Antonio Louback | 3 | Criador de reels de "segurança" que promovem consulta de dados de terceiros — fora do escopo IA |
 | [[wiki/entities/gabriel-barbosa]] | @Gabriel Barbosa | 1 | Criador BR de reels de IA e marketing — skills de animação no Claude Code |
 | [[wiki/entities/well-pires]] | @Well Pires | 1 | Criador BR de reels sobre Claude Code — integrações e repositórios |
 | [[wiki/entities/fabiano-carvalho]] | @Fabiano Carvalho | 1 | Curadoria crítica de Claude Skills — verificação manual de links + conflito de atenção entre skills concorrentes |

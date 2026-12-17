@@ -559,3 +559,7 @@ Fonte: `2026-12-03_well_pires_DgfgtUlxEAE.md`. Páginas criadas: wiki/sources/20
 ## [2026-12-17] ingest | Renda extra com livros de colorir na Amazon KDP — @57537850141
 
 Fonte: `2026-12-10_57537850141_DgxoCyGB0V8.md`. Páginas criadas: wiki/sources/2026-12-10_livros-de-colorir-kdp-chatgpt-capafy.md. Atualizado: entities/amazon-kdp.md (3→4), concepts/estratégia-de-negócios-com-ia.md (46→47), overview.md (145→146 fontes, 345→346 páginas), index.md. Nota: autor capturado só como ID numérico, sem página de entidade; hashtag #capafy sugere divulgação da ferramenta; 12.600 cópias e royalties não verificados.
+
+## [2026-12-17] ingest | Site agregador de "truques" (dados fictícios, e-mail temporário) — @Antonio Louback
+
+Fonte: `2026-12-10_antonio_louback_DgyNvLRhGJ8.md`. Páginas criadas: wiki/sources/2026-12-10_antonio-louback-site-geradores-dados-ficticios.md. Atualizado: entities/antonio-louback.md (2→3), concepts/segurança-com-ia.md (11→12), overview.md (146→147 fontes, 346→347 páginas), index.md. Nota editorial: fora do escopo de IA; endereço do site não registrado; uso de identidade/cartão gerado para obter serviço é fraude; aproveitamento apenas defensivo (e-mail descartável).

@@ -2,8 +2,8 @@
 title: "Segurança com IA"
 type: concept
 tags: [segurança, claude-code, desenvolvimento, api, backend, supabase, osint, privacidade, shadow-ai, governança, vibecoding, red-team, investigação, pegada-digital, data-brokers, gdpr, ccpa, pré-lançamento, jurídico, front-end, local-storage, cookies, cors, csp]
-source_count: 11
-last_updated: 2026-11-14
+source_count: 12
+last_updated: 2026-12-17
 ---
 
 # Segurança com IA
@@ -325,3 +325,5 @@ A Dimensão 1 ([[lucas-garcia-pit]]) e a Dimensão 7 ([[gustavo-sextaro]]) forma
 > ⚠️ Nota de 2026-11-14: [[2026-11-12_ariacodez-osint-scammers-satira]] mostra retaliação ofensiva contra golpistas (rastreio de IP, acesso a dispositivos expostos). O wiki não endossa; o aproveitamento é defensivo (senhas padrão, isolar IoT, não clicar em links suspeitos).
 
 > ⚠️ Nota de 2026-11-14: [[2026-11-14_antonio-louback-consulta-dados-pessoais]] promove um serviço de consulta de dados de terceiros (placa, localização, histórico de compras) como "segurança pessoal". O wiki não endossa nem registra o serviço; aproveitamento defensivo: reduzir a própria exposição (Dimensão 5) e desconfiar de promessas de "consultas grátis ilimitadas".
+
+> ⚠️ Nota de 2026-12-17: [[2026-12-10_antonio-louback-site-geradores-dados-ficticios]] apresenta um site agregador com geradores de identidade e cartão fictícios, e-mail e telefone temporários e consultas de dados de pessoas. O wiki não registra o endereço. Aproveitamento defensivo: e-mail descartável ou alias em cadastros de baixo valor (Dimensão 5). Usar identidade ou cartão gerado para obter serviço é fraude, não privacidade.
