@@ -547,3 +547,7 @@ Fonte: `2026-10-24_antonio_louback_De5S4Q7scCm.md`. Páginas criadas: wiki/sourc
 ## [2026-12-17] ingest | Trilha para virar AI engineer sem mestrado — @Nem Blagojevic
 
 Fonte: `2026-11-27_nem_blagojevic_DgQN6mhBPG4.md`. Páginas criadas: wiki/sources/2026-11-27_nem-blagojevic-trilha-ai-engineer-sem-mestrado.md, entities/nem-blagojevic.md. Atualizado: concepts/aprendizado-com-ia.md (5→6), concepts/carreira-com-ia.md (23→24), entities/andrej-karpathy.md (2→3), overview.md (142→143 fontes, 338→340 páginas), index.md. Nota: "Cloud Academy" na transcrição interpretado como a plataforma de cursos da Anthropic (nome exato não confirmado); sem links na fonte.
+
+## [2026-12-17] ingest | 6 comandos de animação no Claude Code — @Gabriel Barbosa | IA & Marketing
+
+Fonte: `2026-12-02_gabriel_barbosa_ia_marketing_DgbWHpPK1gS.md`. Páginas criadas: wiki/sources/2026-12-02_gabriel-barbosa-comandos-animacao-claude-code.md, entities/gabriel-barbosa.md. Atualizado: entities/claude-skills.md (8→9), entities/claude-code.md (46→47), overview.md (143→144 fontes, 340→342 páginas), index.md. Nota: comandos são skills de terceiros entregues por direct, sem repositório citado; nome do 1º comando ilegível na transcrição ("Zec de filmes"); "Cloud Code" = Claude Code.

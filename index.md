@@ -1,6 +1,6 @@
 # index.md — Índice do Wiki IA Knowledge Base
 
-> Atualizado em: 2026-12-17 | Total de páginas: 340 | Fontes ingeridas: 143
+> Atualizado em: 2026-12-17 | Total de páginas: 342 | Fontes ingeridas: 144
 
 ---
 
@@ -151,6 +151,7 @@
 | [[wiki/sources/2026-11-14_antonio-louback-consulta-dados-pessoais]] | @Antonio Louback | 2026-11-14 | ⚠️ Fora do escopo IA — reel que promove serviço de consulta de dados de terceiros como "segurança pessoal"; sem endosso, lição defensiva |
 | [[wiki/sources/2026-10-24_antonio-louback-fazenda-de-celulares]] | @Antonio Louback | 2026-10-24 | ⚠️ Fora do escopo IA — reel que anuncia site de fazenda de celulares automatizada; sem demonstração, sem endosso |
 | [[wiki/sources/2026-11-27_nem-blagojevic-trilha-ai-engineer-sem-mestrado]] | @Nem Blagojevic | 2026-11-27 | Trilha de 4 recursos gratuitos para virar AI engineer sem mestrado: 3Blue1Brown → Karpathy Zero to Hero → fast.ai → cursos da Anthropic |
+| [[wiki/sources/2026-12-02_gabriel-barbosa-comandos-animacao-claude-code]] | @Gabriel Barbosa | 2026-12-02 | 6 comandos de barra (skills) que geram animações no Claude Code: vídeo 3D, minimal graphics, stick figure, breakdown, map route, graph |
 
 ---
 
@@ -195,7 +196,7 @@
 
 | Página | Tipo | Fontes | Descrição |
 |--------|------|--------|-----------|
-| [[wiki/entities/claude-code]] | tool | 39 | LLM da Anthropic — ferramenta central de todas as fontes |
+| [[wiki/entities/claude-code]] | tool | 47 | LLM da Anthropic — ferramenta central de todas as fontes |
 | [[wiki/entities/scroll-world]] | tool | 1 | Skill que gera landing page 3D navegável por scroll a partir de uma marca |
 | [[wiki/entities/gsd]] | tool | 2 | Framework "Get Shit Done": workflow de 5 fases (Discuss/Plan/Execute/Verify/Ship) para spec-driven development |
 | [[wiki/entities/graphify]] | tool | 2 | Skill de grafo de conhecimento para reduzir releitura de arquivos — agora com apoio Y Combinator confirmado |
@@ -210,7 +211,7 @@
 | [[wiki/entities/google-maps]] | platform | 6 | Fonte de dados para leads B2B + mercado de SEO local (agência GMB) + sweet spot pattern + funil de 5 ferramentas |
 | [[wiki/entities/linkedin]] | platform | 8 | Plataforma de otimização de perfil, busca de vagas, cold outreach direto para hiring manager e scraping via agente de IA |
 | [[wiki/entities/career-ops]] | tool | 2 | Sistema open-source de busca de emprego com Claude Code (plugin + terminal) |
-| [[wiki/entities/claude-skills]] | tool | 8 | Feature Anthropic: pacotes nomeados de comportamento (Feature Forge, The Fool, etc.) + stack oficial de automação (Skill Creator, Superpowers, GSD, Context Mode, Claude Mem) + skills de design de sites (Milkovalski Design, Impeccable Design, Taste Skill) + conflito de atenção entre skills concorrentes e protocolo de instalação incremental + confirmação cruzada via curadoria "top repos GitHub" (500k+ stars combinadas) |
+| [[wiki/entities/claude-skills]] | tool | 9 | Feature Anthropic: pacotes nomeados de comportamento (Feature Forge, The Fool, etc.) + stack oficial de automação (Skill Creator, Superpowers, GSD, Context Mode, Claude Mem) + skills de design de sites (Milkovalski Design, Impeccable Design, Taste Skill) + conflito de atenção entre skills concorrentes e protocolo de instalação incremental + confirmação cruzada via curadoria "top repos GitHub" (500k+ stars combinadas) |
 | [[wiki/entities/smithery]] | platform | 1 | Marketplace com 128k+ Claude Skills/MCPs |
 | [[wiki/entities/vibe-prospecting]] | tool | 1 | Conector Claude.ai para geração de leads por nicho/cargo/cidade |
 | [[wiki/entities/google-search-console]] | tool | 1 | Ferramenta gratuita Google de SEO — fonte de dados estruturados (queries, posição média, cliques) para pipelines com Claude |
@@ -277,6 +278,7 @@
 | [[wiki/entities/the-fox-hd]] | @The Fox HD | 2 | Criador de reels de "truques" de software/licenciamento — fora do escopo IA |
 | [[wiki/entities/ariacodez]] | @AriaCodez | 1 | Criador de reels de segurança/OSINT em tom de sátira — fora do escopo IA |
 | [[wiki/entities/antonio-louback]] | @Antonio Louback | 2 | Criador de reels de "segurança" que promovem consulta de dados de terceiros — fora do escopo IA |
+| [[wiki/entities/gabriel-barbosa]] | @Gabriel Barbosa | 1 | Criador BR de reels de IA e marketing — skills de animação no Claude Code |
 | [[wiki/entities/fabiano-carvalho]] | @Fabiano Carvalho | 1 | Curadoria crítica de Claude Skills — verificação manual de links + conflito de atenção entre skills concorrentes |
 | [[wiki/entities/wesley-lemes]] | @Wesley Lemes / Expert em IAs | 1 | Curadoria de repos GitHub open-source (economia/ferramentas) — 12ª confirmação do padrão "repos substituem SaaS" |
 

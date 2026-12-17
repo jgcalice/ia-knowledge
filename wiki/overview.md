@@ -2,7 +2,7 @@
 title: "Overview — IA Knowledge Base"
 type: overview
 last_updated: 2026-12-17
-source_count: 143
+source_count: 144
 
 ---
 
@@ -317,12 +317,12 @@ Fonte: ([[faria-lima-elevator]])
 
 | Tipo | Quantidade |
 |------|-----------|
-| Fontes ingeridas | 143 |
-| Páginas de fontes | 143 |
+| Fontes ingeridas | 144 |
+| Páginas de fontes | 144 |
 | Páginas de conceitos | 21 |
-| Páginas de entidades | 173 |
+| Páginas de entidades | 174 |
 | Páginas de síntese | 2 |
-| **Total de páginas** | **340** |
+| **Total de páginas** | **342** |
 
 ---
 
@@ -567,3 +567,8 @@ Fonte: ([[faria-lima-elevator]])
 
 - [[wiki/sources/2026-11-27_nem-blagojevic-trilha-ai-engineer-sem-mestrado]] — trilha de fundamentos em 4 etapas para AI engineer sem mestrado; o diploma só acrescenta prazos ([[nem-blagojevic]], [[andrej-karpathy]], [[aprendizado-com-ia]])
 - Status: 142→143 fontes, 338→340 páginas
+
+## Adições de 2026-12-17 (3)
+
+- [[wiki/sources/2026-12-02_gabriel-barbosa-comandos-animacao-claude-code]] — 6 skills de animação por comando de barra no Claude Code; primeira fonte de skills para vídeo/motion ([[gabriel-barbosa]], [[claude-skills]])
+- Status: 143→144 fontes, 340→342 páginas

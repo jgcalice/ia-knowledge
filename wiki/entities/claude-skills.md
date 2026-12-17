@@ -3,8 +3,8 @@ title: "Claude Skills"
 type: entity
 category: tool
 tags: [claude, anthropic, skills, agentes-ia, prompt-engineering, marketplace, design, vibecoding]
-source_count: 8
-last_updated: 2026-11-04
+source_count: 9
+last_updated: 2026-12-17
 ---
 
 # Claude Skills
@@ -147,6 +147,10 @@ Também documenta o **[[gsd]]** (5 fases com comandos dedicados, 64.642 estrelas
 
 Skill de aprendizado atribuída a "Matt PK": gera curso em arquivos individuais com quizzes; usada via Claude, Codex ou ChatGPT. Mostra skills como veículo de metodologia pedagógica, não só de produtividade/design. Ver [[aprendizado-com-ia]].
 
+## Skills de animação e vídeo explicativo (baseada em [[gabriel-barbosa]])
+
+[[2026-12-02_gabriel-barbosa-comandos-animacao-claude-code]] mostra seis comandos de barra que geram animações: vídeo 3D a partir de uma pergunta "e se…", `/minimal-graphics`, `/stick-figure`, `/breakdown` (desmonta um produto), `/map-route` (mapa 3D com rota) e `/graph` (gráfico animado). São skills distribuídas por direct, sem repositório citado; nomes conforme a transcrição automática.
+
 ## Fontes
 
 - [[2026-04-07_claude-skills-product-managers]]
@@ -157,3 +161,4 @@ Skill de aprendizado atribuída a "Matt PK": gera curso em arquivos individuais 
 - [[2026-09-07_skills-design-conflito-atencao]]
 - [[2026-08-26_neeraj-chemburkar-10-skills-claude]]
 - [[2026-11-01_gustavo-cerqueira-skill-teach-matt-pk]]
+- [[2026-12-02_gabriel-barbosa-comandos-animacao-claude-code]]

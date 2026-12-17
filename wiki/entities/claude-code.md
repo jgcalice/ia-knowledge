@@ -3,8 +3,8 @@ title: "Claude / Claude Code"
 type: entity
 category: tool
 tags: [llm, claude, anthropic, claude-code, ia, claude-managed-agents]
-source_count: 46
-last_updated: 2026-11-14
+source_count: 47
+last_updated: 2026-12-17
 ---
 
 # Claude / Claude Code
@@ -219,3 +219,7 @@ Documentado por [[lucas-garcia-pit]] em [[2026-04-15_lucas-garcia-pit-seguranca-
 ## Diagnóstico de Wi-Fi via Claude Code no Desktop (2026-11-14)
 
 [[2026-11-14_arshman-khalid-wifi-claude-code]]: um único prompt no Claude Code roda speed test, lista dispositivos, checa canais vizinhos e aplica correções só após aprovação (relato: 23 mudanças, velocidade dobrada; não verificado).
+
+## Animações por comando de barra (2026-12-02)
+
+[[2026-12-02_gabriel-barbosa-comandos-animacao-claude-code]]: seis skills transformam pergunta, ideia, produto, rota ou números em animação explicativa. Não são comandos nativos; detalhes em [[claude-skills]].
