@@ -1,6 +1,6 @@
 # index.md — Índice do Wiki IA Knowledge Base
 
-> Atualizado em: 2026-11-14 | Total de páginas: 337 | Fontes ingeridas: 141
+> Atualizado em: 2026-12-17 | Total de páginas: 338 | Fontes ingeridas: 142
 
 ---
 
@@ -149,6 +149,7 @@
 | [[wiki/sources/2026-09-15_the-fox-hd-drive-cursos-gratuitos]] | @The Fox HD | 2026-09-15 | ⚠️ Fora do escopo IA — Truques Pt 1: repositório de cursos pagos redistribuídos (direitos autorais; sem endosso) |
 | [[wiki/sources/2026-11-14_arshman-khalid-wifi-claude-code]] | @Arshman Khalid | 2026-11-14 | Claude Code no Desktop diagnostica e corrige Wi-Fi lento com aprovação (23 mudanças no teste) |
 | [[wiki/sources/2026-11-14_antonio-louback-consulta-dados-pessoais]] | @Antonio Louback | 2026-11-14 | ⚠️ Fora do escopo IA — reel que promove serviço de consulta de dados de terceiros como "segurança pessoal"; sem endosso, lição defensiva |
+| [[wiki/sources/2026-10-24_antonio-louback-fazenda-de-celulares]] | @Antonio Louback | 2026-10-24 | ⚠️ Fora do escopo IA — reel que anuncia site de fazenda de celulares automatizada; sem demonstração, sem endosso |
 
 ---
 
@@ -274,7 +275,7 @@
 | [[wiki/entities/travel-hacking-toolkit]] | Travel Hacking Toolkit | 1 | Plugin gratuito de Claude Code (40+ skills) para milhas e passagens; criador Borski |
 | [[wiki/entities/the-fox-hd]] | @The Fox HD | 2 | Criador de reels de "truques" de software/licenciamento — fora do escopo IA |
 | [[wiki/entities/ariacodez]] | @AriaCodez | 1 | Criador de reels de segurança/OSINT em tom de sátira — fora do escopo IA |
-| [[wiki/entities/antonio-louback]] | @Antonio Louback | 1 | Criador de reels de "segurança" que promovem consulta de dados de terceiros — fora do escopo IA |
+| [[wiki/entities/antonio-louback]] | @Antonio Louback | 2 | Criador de reels de "segurança" que promovem consulta de dados de terceiros — fora do escopo IA |
 | [[wiki/entities/fabiano-carvalho]] | @Fabiano Carvalho | 1 | Curadoria crítica de Claude Skills — verificação manual de links + conflito de atenção entre skills concorrentes |
 | [[wiki/entities/wesley-lemes]] | @Wesley Lemes / Expert em IAs | 1 | Curadoria de repos GitHub open-source (economia/ferramentas) — 12ª confirmação do padrão "repos substituem SaaS" |
 

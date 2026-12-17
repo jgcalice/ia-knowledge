@@ -1,8 +1,8 @@
 ---
 title: "Overview — IA Knowledge Base"
 type: overview
-last_updated: 2026-11-14
-source_count: 141
+last_updated: 2026-12-17
+source_count: 142
 
 ---
 
@@ -317,12 +317,12 @@ Fonte: ([[faria-lima-elevator]])
 
 | Tipo | Quantidade |
 |------|-----------|
-| Fontes ingeridas | 141 |
-| Páginas de fontes | 141 |
+| Fontes ingeridas | 142 |
+| Páginas de fontes | 142 |
 | Páginas de conceitos | 21 |
 | Páginas de entidades | 172 |
 | Páginas de síntese | 2 |
-| **Total de páginas** | **337** |
+| **Total de páginas** | **338** |
 
 ---
 
@@ -557,3 +557,8 @@ Fonte: ([[faria-lima-elevator]])
 - Status: 139→140 fontes, 334→335 páginas
 - [[wiki/sources/2026-11-14_antonio-louback-consulta-dados-pessoais]] — reel que promove serviço de consulta de dados de terceiros como "segurança pessoal"; fora do escopo de IA, sem endosso; lição defensiva em [[segurança-com-ia]] ([[antonio-louback]])
 - Status: 140→141 fontes, 335→337 páginas
+
+## Adições de 2026-12-17 (1)
+
+- [[wiki/sources/2026-10-24_antonio-louback-fazenda-de-celulares]] — ⚠️ fora do escopo IA: reel que anuncia site de fazenda de celulares automatizada; sem demonstração nem endosso ([[antonio-louback]])
+- Status: 141→142 fontes, 337→338 páginas
