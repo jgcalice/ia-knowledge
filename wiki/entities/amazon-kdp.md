@@ -3,8 +3,8 @@ title: "Amazon KDP"
 type: entity
 category: platform
 tags: [amazon, kdp, self-publishing, digital-products, distribuição]
-source_count: 3
-last_updated: 2026-05-27
+source_count: 4
+last_updated: 2026-12-17
 ---
 
 # Amazon KDP (Kindle Direct Publishing)
@@ -31,6 +31,7 @@ Camada de distribuição para o arquétipo **low-content digital products** docu
 - [[2026-04-23_drew-huibregtse-sistema-amazon-kdp]] — sistema de 4 passos; geração de imagem via Gemini/Leonardo/Freepik; case $21.626/30 dias
 - [[2026-05-09_drew-huibregtse-amazon-kdp]] — pipeline completo de 5 prompts Claude
 - [[2026-05-14_drew-huibregtse-livros-colorir-ia]] — foco em livros de colorir; ChatGPT + Nano Banana no interior; dashboard real $13.392/mês (abr/2026); Tiny Gardens $22.062/30 dias
+- [[2026-12-10_livros-de-colorir-kdp-chatgpt-capafy]] — ChatGPT escreve a história, ferramenta dedicada (Capafy / Color Koala) gera as páginas; expectativa rebaixada ("renda extra, não milionário"); royalty "até 60%" antes do custo de impressão
 
 ## Relacionado
 

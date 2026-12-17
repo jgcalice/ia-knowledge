@@ -2,7 +2,7 @@
 title: "Overview — IA Knowledge Base"
 type: overview
 last_updated: 2026-12-17
-source_count: 145
+source_count: 146
 
 ---
 
@@ -317,12 +317,12 @@ Fonte: ([[faria-lima-elevator]])
 
 | Tipo | Quantidade |
 |------|-----------|
-| Fontes ingeridas | 145 |
-| Páginas de fontes | 145 |
+| Fontes ingeridas | 146 |
+| Páginas de fontes | 146 |
 | Páginas de conceitos | 21 |
 | Páginas de entidades | 176 |
 | Páginas de síntese | 2 |
-| **Total de páginas** | **345** |
+| **Total de páginas** | **346** |
 
 ---
 
@@ -577,3 +577,8 @@ Fonte: ([[faria-lima-elevator]])
 
 - [[wiki/sources/2026-12-03_well-pires-cli-anything-claude-code]] — CLI gerada pelo agente para apps sem conector; confirma CLI/API sob demanda vs MCP em [[otimização-de-tokens]] ([[well-pires]], [[cli-anything]])
 - Status: 144→145 fontes, 342→345 páginas
+
+## Adições de 2026-12-17 (5)
+
+- [[wiki/sources/2026-12-10_livros-de-colorir-kdp-chatgpt-capafy]] — 4ª fonte de [[amazon-kdp]]: livros de colorir com ChatGPT e ferramenta dedicada; tom de expectativa rebaixada ([[estratégia-de-negócios-com-ia]])
+- Status: 145→146 fontes, 345→346 páginas
