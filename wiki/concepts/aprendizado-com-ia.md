@@ -2,8 +2,8 @@
 title: "Aprendizado com IA"
 type: concept
 tags: [aprendizado, claude, educação, cursos, certificação]
-source_count: 5
-last_updated: 2026-11-04
+source_count: 6
+last_updated: 2026-12-17
 ---
 
 # Aprendizado com IA
@@ -52,6 +52,10 @@ Padrão distinto do Prompt 1 de [[evolving-ai]] (tutor que ensina conteúdo): aq
 [[gustavo-cerqueira]] recomenda a skill Teach (atribuída a "Matt PK"): estrutura um curso em arquivos individuais por tópico + quizzes no ritmo do usuário, instalável em Claude/Codex/ChatGPT e posicionada como alternativa ao NotebookLM. Evolução do padrão de prompts de tutor para uma skill reutilizável ([[claude-skills]]). Nome do criador não verificado (transcrição ruidosa).
 → [[2026-11-01_gustavo-cerqueira-skill-teach-matt-pk]]
 
+### Trilha de fundamentos para AI engineer (sem mestrado)
+
+[[2026-11-27_nem-blagojevic-trilha-ai-engineer-sem-mestrado]] propõe quatro recursos gratuitos em ordem: vídeos de redes neurais do 3Blue1Brown, "Zero to Hero" de [[andrej-karpathy]] (GPT do zero em código), Practical Deep Learning da fast.ai e os cursos gratuitos da Anthropic (da API ao Claude Code). É a única trilha do wiki sobre como os modelos funcionam; as demais ensinam a usar ferramentas. Ressalva do autor: quem estuda sozinho precisa criar os próprios prazos.
+
 ## Fontes
 
 - [[2026-03-24_aprender-com-claude-6-prompts]]
@@ -59,3 +63,4 @@ Padrão distinto do Prompt 1 de [[evolving-ai]] (tutor que ensina conteúdo): aq
 - [[2026-04-22_7-youtubers-ia]]
 - [[2026-05-08_ai-fied-munger-5-prompts]]
 - [[2026-11-01_gustavo-cerqueira-skill-teach-matt-pk]]
+- [[2026-11-27_nem-blagojevic-trilha-ai-engineer-sem-mestrado]]

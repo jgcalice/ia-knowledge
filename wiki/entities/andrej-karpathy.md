@@ -3,8 +3,8 @@ title: "Andrej Karpathy"
 type: entity
 category: person
 tags: [ia, openai, tesla, vibe-coding, knowledge-graph, pesquisador]
-source_count: 2
-last_updated: 2026-05-20
+source_count: 3
+last_updated: 2026-12-17
 ---
 
 # Andrej Karpathy
@@ -23,3 +23,5 @@ Aparece como referência de autoridade no post de [[marc-cleroux]] sobre [[graph
 
 - [[2026-04-12_graphify-memoria-infinita-claude]] (referência indireta — knowledge graph metodológico)
 - [[2026-04-15_max-kelley-plugin-forrest-chang]] (referência indireta como "godfather of Vibe coding" que apontou os 3 problemas do Claude Code respondidos por [[forrest-chang]])
+
+- [[2026-11-27_nem-blagojevic-trilha-ai-engineer-sem-mestrado]] (curso "Zero to Hero" indicado como 2º passo da trilha para AI engineer: construir um GPT do zero)

@@ -2,7 +2,7 @@
 title: "Overview — IA Knowledge Base"
 type: overview
 last_updated: 2026-12-17
-source_count: 142
+source_count: 143
 
 ---
 
@@ -317,12 +317,12 @@ Fonte: ([[faria-lima-elevator]])
 
 | Tipo | Quantidade |
 |------|-----------|
-| Fontes ingeridas | 142 |
-| Páginas de fontes | 142 |
+| Fontes ingeridas | 143 |
+| Páginas de fontes | 143 |
 | Páginas de conceitos | 21 |
-| Páginas de entidades | 172 |
+| Páginas de entidades | 173 |
 | Páginas de síntese | 2 |
-| **Total de páginas** | **338** |
+| **Total de páginas** | **340** |
 
 ---
 
@@ -562,3 +562,8 @@ Fonte: ([[faria-lima-elevator]])
 
 - [[wiki/sources/2026-10-24_antonio-louback-fazenda-de-celulares]] — ⚠️ fora do escopo IA: reel que anuncia site de fazenda de celulares automatizada; sem demonstração nem endosso ([[antonio-louback]])
 - Status: 141→142 fontes, 337→338 páginas
+
+## Adições de 2026-12-17 (2)
+
+- [[wiki/sources/2026-11-27_nem-blagojevic-trilha-ai-engineer-sem-mestrado]] — trilha de fundamentos em 4 etapas para AI engineer sem mestrado; o diploma só acrescenta prazos ([[nem-blagojevic]], [[andrej-karpathy]], [[aprendizado-com-ia]])
+- Status: 142→143 fontes, 338→340 páginas

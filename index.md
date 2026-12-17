@@ -1,6 +1,6 @@
 # index.md — Índice do Wiki IA Knowledge Base
 
-> Atualizado em: 2026-12-17 | Total de páginas: 338 | Fontes ingeridas: 142
+> Atualizado em: 2026-12-17 | Total de páginas: 340 | Fontes ingeridas: 143
 
 ---
 
@@ -150,6 +150,7 @@
 | [[wiki/sources/2026-11-14_arshman-khalid-wifi-claude-code]] | @Arshman Khalid | 2026-11-14 | Claude Code no Desktop diagnostica e corrige Wi-Fi lento com aprovação (23 mudanças no teste) |
 | [[wiki/sources/2026-11-14_antonio-louback-consulta-dados-pessoais]] | @Antonio Louback | 2026-11-14 | ⚠️ Fora do escopo IA — reel que promove serviço de consulta de dados de terceiros como "segurança pessoal"; sem endosso, lição defensiva |
 | [[wiki/sources/2026-10-24_antonio-louback-fazenda-de-celulares]] | @Antonio Louback | 2026-10-24 | ⚠️ Fora do escopo IA — reel que anuncia site de fazenda de celulares automatizada; sem demonstração, sem endosso |
+| [[wiki/sources/2026-11-27_nem-blagojevic-trilha-ai-engineer-sem-mestrado]] | @Nem Blagojevic | 2026-11-27 | Trilha de 4 recursos gratuitos para virar AI engineer sem mestrado: 3Blue1Brown → Karpathy Zero to Hero → fast.ai → cursos da Anthropic |
 
 ---
 
@@ -160,11 +161,11 @@
 | [[wiki/concepts/geração-de-leads-com-ia]] | 3 | Uso de LLMs + scraping para prospecção B2B automatizada |
 | [[wiki/concepts/otimização-de-tokens]] | 13 | Técnicas para reduzir consumo de tokens no Claude; graphify agora com apoio Y Combinator confirmado |
 | [[wiki/concepts/prompt-engineering]] | 44 | Padrões de estruturação + palavras-gatilho + Claude Skills + "Act like a senior engineer" + substitutos de serviços profissionais (fitness, voos, finanças) + STAR como instrução explícita + Custom Instructions como modo persistente + prompts de geração de imagem com negative prompts + constraints de tom emocional + 20 códigos "/" com foco em anti-alucinação e portabilidade entre modelos |
-| [[wiki/concepts/carreira-com-ia]] | 23 | IA para aceleração de carreira, LinkedIn, renda, produtos próprios, performance em entrevistas e personal brand na era do headshot comoditizado + pipeline completo de 7 fases (cold outreach + follow-up) + auto-candidatura em massa (500 vagas com ChatGPT agente) |
+| [[wiki/concepts/carreira-com-ia]] | 24 | IA para aceleração de carreira, LinkedIn, renda, produtos próprios, performance em entrevistas e personal brand na era do headshot comoditizado + pipeline completo de 7 fases (cold outreach + follow-up) + auto-candidatura em massa (500 vagas com ChatGPT agente) |
 | [[wiki/concepts/design-de-estilo-de-vida]] | 6 | Frameworks Tim Ferriss (DEAL, 2 fontes), Naval Ravikant e Dan Koe aplicados com Claude |
 | [[wiki/concepts/agentes-ia]] | 31 | Arquitetura de agentes, multi-agent, delegação, AIaaS e Claude Skills; 20 agentes em paralelo + MCP como camada de conexão + Agent Browser (automação de Chrome) + pipeline multi-agente de gestão de conteúdo (Postiz) + CamoFox confirmado para extração de leads sem bloqueio + OpenWA como canal de comunicação bidirecional via WhatsApp para agentes + conflito de atenção entre skills concorrentes + integração cross-lab OpenAI/Anthropic (codex-plugin-cc) + mecânica interna do GSD + Langflow (builder visual) e awesome-mcp-servers (catálogo de MCPs) |
 | [[wiki/concepts/estratégia-de-negócios-com-ia]] | 46 | 12 confirmações do padrão repos open-source (inclui CRM/Salesforce, WhatsApp/OpenWA, voz/TTS, scraping vs. Apify e meta-listas/catálogos de descoberta) + 16 arquétipos de negócio com IA (consultoria, infoproduto, mini web app, AI agency, white-label SaaS, Amazon KDP, custo zero, AI side-hustle, Startup AI-Native YC, landing page 3D, vídeo vertical automático) + stack para criadores de conteúdo + Postiz (distribuição cross-platform) + Founder Thinking Mode + YC Request for Startups 2026 (mapa de setores: agro, saúde, defesa, espaço, hardware) + ⚠️ hype de "GPT-6 Astra" (modelo não verificável) como isca de marketing + funil de 5 ferramentas GMB Optimization Agency (GS Location Changer, Google Maps, Loom, Search Atlas, Stripe) |
-| [[wiki/concepts/aprendizado-com-ia]] | 5 | Claude como tutor + curadoria de cursos e YouTubers |
+| [[wiki/concepts/aprendizado-com-ia]] | 6 | Claude como tutor + curadoria de cursos e YouTubers |
 | [[wiki/concepts/segurança-com-ia]] | 11 | Segurança no desenvolvimento de apps com LLMs + OSINT/privacidade + Shadow AI/governança + auditoria red team para vibecoding + remoção ativa de pegada digital + checklist jurídico-técnica pré-lançamento (GDPR/CCPA, RLS, OWASP) + segurança front-end (env vars, LocalStorage, cookies HTTP-only, CORS/CSP) |
 | [[wiki/concepts/vibecoding]] | 6 | Desenvolvimento acelerado com LLMs: produtividade vs risco de segurança; abordagens preventiva (back-end), detective, jurídico-técnica (pré-lançamento) e front-end específica; stack de ferramentas para vibe coders iOS (ShadCN, 10X, 21st Dev), web (Watermelon UI, Motion Primitives, Menace, Hyke) e stack nativo Claude Skills + MCP para sites (Figma, Playwright) |
 | [[wiki/concepts/adoção-empresarial-de-ia]] | 2 | Playbook empresarial: 11 capítulos sobre como organizações passam de piloto a ROI real + contraste com YC Playbook (greenfield vs. incumbente) |
@@ -389,6 +390,7 @@
 | [[wiki/entities/jack-dorsey]] | Jack Dorsey | 1 | Co-fundador Twitter/Square — referência para os 3 arquétipos de funcionário: IC, DRI, AI founder |
 | [[wiki/entities/think-entrepreneurs]] | @thinkentrepreneurs | 1 | Criador Internacional — carreira, negócios e psicologia; a Regra dos 75% para scoring de candidaturas com Claude |
 | [[wiki/entities/cooper-simson]] | @Cooper Simson | 1 | Criador Internacional — série "actual AI" (99+ dias); 7 repos open-source que substituem $6.500/mês em SaaS |
+| [[wiki/entities/nem-blagojevic]] | @Nem Blagojevic | 1 | Criador Internacional — AI engineer; trilha de estudo de fundamentos sem mestrado |
 | [[wiki/entities/tim-ferriss]] | Tim Ferriss | 2 | Referência externa — "The 4-Hour Workweek"; framework DEAL (Definir/Eliminar/Automatizar/Liberar) + Fear-Setting; 2 fontes independentes no wiki |
 
 ---

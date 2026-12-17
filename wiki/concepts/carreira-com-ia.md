@@ -2,8 +2,8 @@
 title: "Carreira e Negócios com IA"
 type: concept
 tags: [carreira, negócios, linkedin, ia, recrutamento, oportunidades, renda, transição-de-carreira, ats, currículo, cover-letter, odyssey-plan, longevidade-profissional, entrevista, star-method, personal-brand, image-generation, chatgpt, candidatura-em-massa]
-source_count: 23
-last_updated: 2026-06-20
+source_count: 24
+last_updated: 2026-12-17
 ---
 
 # Carreira e Negócios com IA
@@ -230,6 +230,10 @@ A marca pessoal migra de **estética visual** para **reputação de nicho + audi
 
 Há **convergência temática clara**: múltiplos criadores internacionais reforçam que combinar skills existentes + IA é mais valioso que uma skill isolada. A direção não é "aprenda IA do zero", mas "use IA para ampliar o que você já faz bem."
 
+## Virar AI engineer sem diploma formal (@Nem Blagojevic)
+
+[[2026-11-27_nem-blagojevic-trilha-ai-engineer-sem-mestrado]]: um engenheiro com mestrado em IA afirma que o diploma é dispensável e que a diferença real é a cobrança por prazos. A trilha de estudo está detalhada em [[aprendizado-com-ia]].
+
 ## Fontes
 
 - [[2026-04-11_transformacao-linkedin-ia]]
@@ -253,3 +257,4 @@ Há **convergência temática clara**: múltiplos criadores internacionais refor
 - [[2026-06-02_artificial-intelligence-ai-headshots]]
 - [[2026-06-15_hollyfield-la-7-prompts-emprego]]
 - [[2026-06-18_rafa-grandi-candidaturas-emprego-ia]]
+- [[2026-11-27_nem-blagojevic-trilha-ai-engineer-sem-mestrado]]
