@@ -563,3 +563,7 @@ Fonte: `2026-12-10_57537850141_DgxoCyGB0V8.md`. Páginas criadas: wiki/sources/2
 ## [2026-12-17] ingest | Site agregador de "truques" (dados fictícios, e-mail temporário) — @Antonio Louback
 
 Fonte: `2026-12-10_antonio_louback_DgyNvLRhGJ8.md`. Páginas criadas: wiki/sources/2026-12-10_antonio-louback-site-geradores-dados-ficticios.md. Atualizado: entities/antonio-louback.md (2→3), concepts/segurança-com-ia.md (11→12), overview.md (146→147 fontes, 346→347 páginas), index.md. Nota editorial: fora do escopo de IA; endereço do site não registrado; uso de identidade/cartão gerado para obter serviço é fraude; aproveitamento apenas defensivo (e-mail descartável).
+
+## [2026-12-17] ingest | 6 Claude Skills que "parecem ilegais" — @Max | Ai Everyday
+
+Fonte: `2026-12-11_max_ai_everyday_Dg07hmbuTea.md`. Páginas criadas: wiki/sources/2026-12-11_max-ai-everyday-6-claude-skills-parecem-ilegais.md, entities/max-ai-everyday.md. Atualizado: entities/claude-skills.md (9→10), concepts/segurança-com-ia.md (12→13), concepts/geração-de-leads-com-ia.md (7→8), overview.md (147→148 fontes, 347→349 páginas), index.md. Nota: repositórios e links ausentes; "gratuitas e open source" não verificado; limites de uso por skill registrados na página de fonte.

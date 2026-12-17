@@ -2,7 +2,7 @@
 title: "Overview — IA Knowledge Base"
 type: overview
 last_updated: 2026-12-17
-source_count: 147
+source_count: 148
 
 ---
 
@@ -317,12 +317,12 @@ Fonte: ([[faria-lima-elevator]])
 
 | Tipo | Quantidade |
 |------|-----------|
-| Fontes ingeridas | 147 |
-| Páginas de fontes | 147 |
+| Fontes ingeridas | 148 |
+| Páginas de fontes | 148 |
 | Páginas de conceitos | 21 |
-| Páginas de entidades | 176 |
+| Páginas de entidades | 177 |
 | Páginas de síntese | 2 |
-| **Total de páginas** | **347** |
+| **Total de páginas** | **349** |
 
 ---
 
@@ -587,3 +587,8 @@ Fonte: ([[faria-lima-elevator]])
 
 - [[wiki/sources/2026-12-10_antonio-louback-site-geradores-dados-ficticios]] — ⚠️ fora do escopo IA: site agregador de geradores de dados fictícios e consultas; sem endosso; lição defensiva em [[segurança-com-ia]] ([[antonio-louback]])
 - Status: 146→147 fontes, 346→347 páginas
+
+## Adições de 2026-12-17 (7)
+
+- [[wiki/sources/2026-12-11_max-ai-everyday-6-claude-skills-parecem-ilegais]] — 6 skills (remoção de pegada digital, prospecção no Reddit, geolocalização de fotos, entre outras) com limites de uso ([[max-ai-everyday]], [[claude-skills]], [[segurança-com-ia]])
+- Status: 147→148 fontes, 347→349 páginas
