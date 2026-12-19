@@ -1,8 +1,8 @@
 ---
 title: "Overview — IA Knowledge Base"
 type: overview
-last_updated: 2026-12-17
-source_count: 150
+last_updated: 2026-12-19
+source_count: 151
 
 ---
 
@@ -602,3 +602,8 @@ Fonte: ([[faria-lima-elevator]])
 
 - [[wiki/sources/2026-12-15_bruno-folle-agente-de-voz-sdr-julia]] — primeiro agente de voz do wiki: liga após o formulário, qualifica e agenda; roteiro de qualificação reaproveitável ([[bruno-folle]], [[agentes-ia]], [[geração-de-leads-com-ia]])
 - Status: 148→149 fontes, 349→351 páginas
+
+## Adições de 2026-12-19 (1)
+
+- [[wiki/sources/2026-12-13_kelviorocha-echo-dot-assist-claude]] — Claude ou GPT num Echo Dot antigo via [[home-assistant]]; primeiro caso de LLM controlando a casa por voz ([[echo-dot-assist]], [[agentes-ia]], [[segurança-com-ia]])
+- Status: 150→151 fontes, 354→358 páginas

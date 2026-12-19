@@ -575,3 +575,7 @@ Fonte: `2026-12-15_bruno_folle_vendas_ia_Dg-7U6kh_o-.md`. Páginas criadas: wiki
 ## [2026-12-17] ingest | AI Real Estate: skill de avaliação imobiliária — @Danilo Brisola
 
 Fonte: `2026-12-17_danilo_brisola_DhDBZ4BDXBp.md`. Páginas criadas: wiki/sources/2026-12-17_danilo-brisola-ai-real-estate-avaliador.md, entities/danilo-brisola.md, entities/ai-real-estate.md. Atualizado: entities/claude-skills.md (10→11), entities/claude-code.md (48→49), concepts/agentes-ia.md (33→34), overview.md (149→150 fontes, 351→354 páginas), index.md. Nota: repositório não citado; ferramenta feita para os EUA, no Brasil só estimativa; "200 estrelas" não verificado.
+
+## [2026-12-19] ingest | Echo Dot Assist: Claude no lugar da Alexa — @kelviorocha
+
+Fonte: `2026-12-13_kelviorocha_ZSGqvtxAs.md`. Páginas criadas: wiki/sources/2026-12-13_kelviorocha-echo-dot-assist-claude.md, entities/kelviorocha.md, entities/echo-dot-assist.md, entities/home-assistant.md. Atualizado: entities/claude-code.md (49→50), concepts/agentes-ia.md (34→35), concepts/segurança-com-ia.md (13→14), overview.md (150→151 fontes, 354→358 páginas), index.md. Nota: repositório e modelos compatíveis não informados; nada verificado.

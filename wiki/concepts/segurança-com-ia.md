@@ -2,8 +2,8 @@
 title: "Segurança com IA"
 type: concept
 tags: [segurança, claude-code, desenvolvimento, api, backend, supabase, osint, privacidade, shadow-ai, governança, vibecoding, red-team, investigação, pegada-digital, data-brokers, gdpr, ccpa, pré-lançamento, jurídico, front-end, local-storage, cookies, cors, csp]
-source_count: 13
-last_updated: 2026-12-17
+source_count: 14
+last_updated: 2026-12-19
 ---
 
 # Segurança com IA
@@ -329,3 +329,5 @@ A Dimensão 1 ([[lucas-garcia-pit]]) e a Dimensão 7 ([[gustavo-sextaro]]) forma
 > ⚠️ Nota de 2026-12-17: [[2026-12-10_antonio-louback-site-geradores-dados-ficticios]] apresenta um site agregador com geradores de identidade e cartão fictícios, e-mail e telefone temporários e consultas de dados de pessoas. O wiki não registra o endereço. Aproveitamento defensivo: e-mail descartável ou alias em cadastros de baixo valor (Dimensão 5). Usar identidade ou cartão gerado para obter serviço é fraude, não privacidade.
 
 > Nota de 2026-12-17: [[2026-12-11_max-ai-everyday-6-claude-skills-parecem-ilegais]] cita uma skill (Digital Footprint Eraser) que automatiza os pedidos de remoção em sites de busca de pessoas, reforçando a Dimensão 5. A mesma lista inclui uma skill de geolocalização de fotos (Geo Sleuth): uma foto externa publicada pode revelar a rua onde foi tirada.
+
+> Nota de 2026-12-19: [[2026-12-13_kelviorocha-echo-dot-assist-claude]] propõe um LLM controlando a casa, inclusive a porta. Cuidados sugeridos pelo wiki (não pela fonte): deixar fechaduras e alarmes fora do que o assistente pode acionar ou exigir confirmação; revisar o código do firmware de terceiros antes de instalar; lembrar que os comandos podem ser enviados a serviços em nuvem.

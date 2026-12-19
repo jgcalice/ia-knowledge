@@ -3,8 +3,8 @@ title: "Claude / Claude Code"
 type: entity
 category: tool
 tags: [llm, claude, anthropic, claude-code, ia, claude-managed-agents]
-source_count: 49
-last_updated: 2026-12-17
+source_count: 50
+last_updated: 2026-12-19
 ---
 
 # Claude / Claude Code
@@ -227,3 +227,7 @@ Documentado por [[lucas-garcia-pit]] em [[2026-04-15_lucas-garcia-pit-seguranca-
 ## Integração de qualquer aplicativo via CLI gerada (2026-12-03)
 
 [[2026-12-03_well-pires-cli-anything-claude-code]]: com o repositório [[cli-anything]], o comando `/cli-anything` gera uma linha de comando para aplicativos sem conector (locais ou logados no navegador). Alegação do autor, não medida: usa menos tokens que MCP.
+
+## Claude num Echo Dot (2026-12-13)
+
+[[2026-12-13_kelviorocha-echo-dot-assist-claude]]: no projeto [[echo-dot-assist]], o Claude Code baixa e conduz a instalação, e o Claude passa a responder por voz via [[home-assistant]].

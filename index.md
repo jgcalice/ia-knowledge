@@ -1,6 +1,6 @@
 # index.md — Índice do Wiki IA Knowledge Base
 
-> Atualizado em: 2026-12-17 | Total de páginas: 351 | Fontes ingeridas: 149
+> Atualizado em: 2026-12-19 | Total de páginas: 358 | Fontes ingeridas: 151
 
 ---
 
@@ -158,6 +158,7 @@
 | [[wiki/sources/2026-12-11_max-ai-everyday-6-claude-skills-parecem-ilegais]] | @Max \| Ai Everyday | 2026-12-11 | 6 Claude Skills "que parecem ilegais": watermark remover, ad spy, Reddit buyer hunter, footprint eraser, geo sleuth, replica; com limites de uso |
 | [[wiki/sources/2026-12-15_bruno-folle-agente-de-voz-sdr-julia]] | @Bruno Folle | 2026-12-15 | Agente de voz "Julia": recepcionista + SDR que liga após o formulário, qualifica, contorna preço e agenda reunião; demonstração do vendedor |
 | [[wiki/sources/2026-12-17_danilo-brisola-ai-real-estate-avaliador]] | @Danilo Brisola | 2026-12-17 | AI Real Estate: 15 skills e 5 agentes para Claude Code avaliam imóvel por endereço (nota 0-100 e PDF); dados dos EUA |
+| [[wiki/sources/2026-12-13_kelviorocha-echo-dot-assist-claude]] | @kelviorocha | 2026-12-13 | Echo Dot Assist: Claude no lugar da Alexa via Home Assistant |
 
 ---
 
@@ -170,10 +171,10 @@
 | [[wiki/concepts/prompt-engineering]] | 44 | Padrões de estruturação + palavras-gatilho + Claude Skills + "Act like a senior engineer" + substitutos de serviços profissionais (fitness, voos, finanças) + STAR como instrução explícita + Custom Instructions como modo persistente + prompts de geração de imagem com negative prompts + constraints de tom emocional + 20 códigos "/" com foco em anti-alucinação e portabilidade entre modelos |
 | [[wiki/concepts/carreira-com-ia]] | 24 | IA para aceleração de carreira, LinkedIn, renda, produtos próprios, performance em entrevistas e personal brand na era do headshot comoditizado + pipeline completo de 7 fases (cold outreach + follow-up) + auto-candidatura em massa (500 vagas com ChatGPT agente) |
 | [[wiki/concepts/design-de-estilo-de-vida]] | 6 | Frameworks Tim Ferriss (DEAL, 2 fontes), Naval Ravikant e Dan Koe aplicados com Claude |
-| [[wiki/concepts/agentes-ia]] | 34 | Arquitetura de agentes, multi-agent, delegação, AIaaS e Claude Skills; 20 agentes em paralelo + MCP como camada de conexão + Agent Browser (automação de Chrome) + pipeline multi-agente de gestão de conteúdo (Postiz) + CamoFox confirmado para extração de leads sem bloqueio + OpenWA como canal de comunicação bidirecional via WhatsApp para agentes + conflito de atenção entre skills concorrentes + integração cross-lab OpenAI/Anthropic (codex-plugin-cc) + mecânica interna do GSD + Langflow (builder visual) e awesome-mcp-servers (catálogo de MCPs) |
+| [[wiki/concepts/agentes-ia]] | 35 | Arquitetura de agentes, multi-agent, delegação, AIaaS e Claude Skills; 20 agentes em paralelo + MCP como camada de conexão + Agent Browser (automação de Chrome) + pipeline multi-agente de gestão de conteúdo (Postiz) + CamoFox confirmado para extração de leads sem bloqueio + OpenWA como canal de comunicação bidirecional via WhatsApp para agentes + conflito de atenção entre skills concorrentes + integração cross-lab OpenAI/Anthropic (codex-plugin-cc) + mecânica interna do GSD + Langflow (builder visual) e awesome-mcp-servers (catálogo de MCPs) |
 | [[wiki/concepts/estratégia-de-negócios-com-ia]] | 47 | 12 confirmações do padrão repos open-source (inclui CRM/Salesforce, WhatsApp/OpenWA, voz/TTS, scraping vs. Apify e meta-listas/catálogos de descoberta) + 16 arquétipos de negócio com IA (consultoria, infoproduto, mini web app, AI agency, white-label SaaS, Amazon KDP, custo zero, AI side-hustle, Startup AI-Native YC, landing page 3D, vídeo vertical automático) + stack para criadores de conteúdo + Postiz (distribuição cross-platform) + Founder Thinking Mode + YC Request for Startups 2026 (mapa de setores: agro, saúde, defesa, espaço, hardware) + ⚠️ hype de "GPT-6 Astra" (modelo não verificável) como isca de marketing + funil de 5 ferramentas GMB Optimization Agency (GS Location Changer, Google Maps, Loom, Search Atlas, Stripe) |
 | [[wiki/concepts/aprendizado-com-ia]] | 6 | Claude como tutor + curadoria de cursos e YouTubers |
-| [[wiki/concepts/segurança-com-ia]] | 13 | Segurança no desenvolvimento de apps com LLMs + OSINT/privacidade + Shadow AI/governança + auditoria red team para vibecoding + remoção ativa de pegada digital + checklist jurídico-técnica pré-lançamento (GDPR/CCPA, RLS, OWASP) + segurança front-end (env vars, LocalStorage, cookies HTTP-only, CORS/CSP) |
+| [[wiki/concepts/segurança-com-ia]] | 14 | Segurança no desenvolvimento de apps com LLMs + OSINT/privacidade + Shadow AI/governança + auditoria red team para vibecoding + remoção ativa de pegada digital + checklist jurídico-técnica pré-lançamento (GDPR/CCPA, RLS, OWASP) + segurança front-end (env vars, LocalStorage, cookies HTTP-only, CORS/CSP) |
 | [[wiki/concepts/vibecoding]] | 6 | Desenvolvimento acelerado com LLMs: produtividade vs risco de segurança; abordagens preventiva (back-end), detective, jurídico-técnica (pré-lançamento) e front-end específica; stack de ferramentas para vibe coders iOS (ShadCN, 10X, 21st Dev), web (Watermelon UI, Motion Primitives, Menace, Hyke) e stack nativo Claude Skills + MCP para sites (Figma, Playwright) |
 | [[wiki/concepts/adoção-empresarial-de-ia]] | 2 | Playbook empresarial: 11 capítulos sobre como organizações passam de piloto a ROI real + contraste com YC Playbook (greenfield vs. incumbente) |
 | [[wiki/concepts/dados-como-moat]] | 1 | Dados proprietários como vantagem competitiva durável; 47% das empresas explicitamente o citam como moat |
@@ -202,7 +203,7 @@
 
 | Página | Tipo | Fontes | Descrição |
 |--------|------|--------|-----------|
-| [[wiki/entities/claude-code]] | tool | 49 | LLM da Anthropic — ferramenta central de todas as fontes |
+| [[wiki/entities/claude-code]] | tool | 50 | LLM da Anthropic — ferramenta central de todas as fontes |
 | [[wiki/entities/scroll-world]] | tool | 1 | Skill que gera landing page 3D navegável por scroll a partir de uma marca |
 | [[wiki/entities/gsd]] | tool | 2 | Framework "Get Shit Done": workflow de 5 fases (Discuss/Plan/Execute/Verify/Ship) para spec-driven development |
 | [[wiki/entities/graphify]] | tool | 2 | Skill de grafo de conhecimento para reduzir releitura de arquivos — agora com apoio Y Combinator confirmado |
@@ -256,6 +257,8 @@
 | [[wiki/entities/search-atlas]] | tool | 1 | Automação de SEO conectada ao Google Business Profile — posts, keywords, respostas a avaliações |
 | [[wiki/entities/stripe]] | tool | 1 | Plataforma de pagamentos — cobrança recorrente automatizada para retainers de agência |
 | [[wiki/entities/cli-anything]] | tool | 1 | Repositório GitHub que gera CLIs para qualquer aplicativo dentro do Claude Code — alternativa a MCP |
+| [[wiki/entities/echo-dot-assist]] | tool | 1 | Projeto GitHub que troca a Alexa por Claude ou GPT em alguns Echo Dot |
+| [[wiki/entities/home-assistant]] | platform | 1 | Automação residencial — ponte entre o LLM e os dispositivos |
 
 ### Pessoas / Criadores (Brasil)
 
@@ -289,6 +292,7 @@
 | [[wiki/entities/well-pires]] | @Well Pires | 1 | Criador BR de reels sobre Claude Code — integrações e repositórios |
 | [[wiki/entities/bruno-folle]] | @Bruno Folle | 1 | Criador BR de vendas e IA — agentes de voz para atendimento e pré-venda |
 | [[wiki/entities/danilo-brisola]] | @Danilo Brisola | 1 | Criador BR — ferramentas do Claude Code; AI Real Estate |
+| [[wiki/entities/kelviorocha]] | @kelviorocha | 1 | Criador BR de reels de IA — Echo Dot com Claude |
 | [[wiki/entities/ai-real-estate]] | AI Real Estate | 1 | Ferramenta open source (MIT) com 15 skills e 5 agentes para avaliação imobiliária no Claude Code |
 | [[wiki/entities/fabiano-carvalho]] | @Fabiano Carvalho | 1 | Curadoria crítica de Claude Skills — verificação manual de links + conflito de atenção entre skills concorrentes |
 | [[wiki/entities/wesley-lemes]] | @Wesley Lemes / Expert em IAs | 1 | Curadoria de repos GitHub open-source (economia/ferramentas) — 12ª confirmação do padrão "repos substituem SaaS" |
