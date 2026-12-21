@@ -2,8 +2,8 @@
 title: "Agentes de IA"
 type: concept
 tags: [agentes-ia, claude-code, automação, multi-agent, subagentes, tokens, ia-empresarial, claude-managed-agents, agent-teams, git-worktrees, hooks, plugins, skills, comportamento-default]
-source_count: 35
-last_updated: 2026-12-19
+source_count: 36
+last_updated: 2026-12-21
 ---
 
 # Agentes de IA
@@ -419,6 +419,10 @@ Duas ferramentas novas cobrem extremos complementares do ciclo de vida de um age
 
 [[2026-12-17_danilo-brisola-ai-real-estate-avaliador]]: cinco agentes (comparáveis, aluguel, bairro, cenários, mercado) produzem insumos que são consolidados numa nota 0-100 e num PDF. Limitação: dados dos EUA; no Brasil é estimativa.
 
+## Avaliação contínua (evals)
+
+Agentes e skills em produção precisam de avaliação contínua para melhorar; ver [[evals-de-agentes]] e o caso [[uber]] (5 mil+ skills) em [[2026-12-21_bernardo-precht-evals-agentes-uber]].
+
 ## Fontes
 
 - [[2026-08-30_wesley-lemes-repos-github-economia]]
@@ -452,3 +456,4 @@ Duas ferramentas novas cobrem extremos complementares do ciclo de vida de um age
 - [[2026-12-15_bruno-folle-agente-de-voz-sdr-julia]] — agente de voz inbound/outbound que qualifica e agenda
 
 - [[2026-12-13_kelviorocha-echo-dot-assist-claude]] — assistente de voz doméstico: LLM num Echo Dot controlando dispositivos via [[home-assistant]]
+- [[2026-12-21_bernardo-precht-evals-agentes-uber]] — evals como diferencial: loop de avaliação e melhoria de skills

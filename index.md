@@ -1,6 +1,6 @@
 # index.md — Índice do Wiki IA Knowledge Base
 
-> Atualizado em: 2026-12-19 | Total de páginas: 358 | Fontes ingeridas: 151
+> Atualizado em: 2026-12-21 | Total de páginas: 362 | Fontes ingeridas: 152
 
 ---
 
@@ -159,6 +159,7 @@
 | [[wiki/sources/2026-12-15_bruno-folle-agente-de-voz-sdr-julia]] | @Bruno Folle | 2026-12-15 | Agente de voz "Julia": recepcionista + SDR que liga após o formulário, qualifica, contorna preço e agenda reunião; demonstração do vendedor |
 | [[wiki/sources/2026-12-17_danilo-brisola-ai-real-estate-avaliador]] | @Danilo Brisola | 2026-12-17 | AI Real Estate: 15 skills e 5 agentes para Claude Code avaliam imóvel por endereço (nota 0-100 e PDF); dados dos EUA |
 | [[wiki/sources/2026-12-13_kelviorocha-echo-dot-assist-claude]] | @kelviorocha | 2026-12-13 | Echo Dot Assist: Claude no lugar da Alexa via Home Assistant |
+| [[wiki/sources/2026-12-21_bernardo-precht-evals-agentes-uber]] | @Bernardo Precht | 2026-12-21 | Evals: avaliação contínua de agentes como habilidade-chave; caso Uber (5 mil+ skills) |
 
 ---
 
@@ -166,6 +167,7 @@
 
 | Página | Fontes | Descrição |
 |--------|--------|-----------|
+| [[wiki/concepts/evals-de-agentes]] | 1 | Avaliação contínua de agentes e skills em loop de melhoria |
 | [[wiki/concepts/geração-de-leads-com-ia]] | 9 | Uso de LLMs + scraping para prospecção B2B automatizada |
 | [[wiki/concepts/otimização-de-tokens]] | 14 | Técnicas para reduzir consumo de tokens no Claude; graphify agora com apoio Y Combinator confirmado |
 | [[wiki/concepts/prompt-engineering]] | 44 | Padrões de estruturação + palavras-gatilho + Claude Skills + "Act like a senior engineer" + substitutos de serviços profissionais (fitness, voos, finanças) + STAR como instrução explícita + Custom Instructions como modo persistente + prompts de geração de imagem com negative prompts + constraints de tom emocional + 20 códigos "/" com foco em anti-alucinação e portabilidade entre modelos |
@@ -292,6 +294,8 @@
 | [[wiki/entities/well-pires]] | @Well Pires | 1 | Criador BR de reels sobre Claude Code — integrações e repositórios |
 | [[wiki/entities/bruno-folle]] | @Bruno Folle | 1 | Criador BR de vendas e IA — agentes de voz para atendimento e pré-venda |
 | [[wiki/entities/danilo-brisola]] | @Danilo Brisola | 1 | Criador BR — ferramentas do Claude Code; AI Real Estate |
+| [[wiki/entities/bernardo-precht]] | @Bernardo Precht | 1 | Criador BR — evals de agentes |
+| [[wiki/entities/uber]] | company | 1 | Caso de 5 mil+ skills de agentes avaliadas em escala (dado de segunda mão) |
 | [[wiki/entities/kelviorocha]] | @kelviorocha | 1 | Criador BR de reels de IA — Echo Dot com Claude |
 | [[wiki/entities/ai-real-estate]] | AI Real Estate | 1 | Ferramenta open source (MIT) com 15 skills e 5 agentes para avaliação imobiliária no Claude Code |
 | [[wiki/entities/fabiano-carvalho]] | @Fabiano Carvalho | 1 | Curadoria crítica de Claude Skills — verificação manual de links + conflito de atenção entre skills concorrentes |

@@ -2,7 +2,7 @@
 title: "Overview — IA Knowledge Base"
 type: overview
 last_updated: 2026-12-19
-source_count: 151
+source_count: 152
 
 ---
 
@@ -607,3 +607,8 @@ Fonte: ([[faria-lima-elevator]])
 
 - [[wiki/sources/2026-12-13_kelviorocha-echo-dot-assist-claude]] — Claude ou GPT num Echo Dot antigo via [[home-assistant]]; primeiro caso de LLM controlando a casa por voz ([[echo-dot-assist]], [[agentes-ia]], [[segurança-com-ia]])
 - Status: 150→151 fontes, 354→358 páginas
+
+## Adições de 2026-12-21 (1)
+
+- [[wiki/sources/2026-12-21_bernardo-precht-evals-agentes-uber]] — evals (avaliação contínua) como diferencial de agentes; caso Uber com 5 mil+ skills, números não verificados ([[bernardo-precht]], [[uber]], [[evals-de-agentes]], [[claude-skills]])
+- Status: 151→152 fontes, 358→362 páginas

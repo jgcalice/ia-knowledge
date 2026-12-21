@@ -3,8 +3,8 @@ title: "Claude Skills"
 type: entity
 category: tool
 tags: [claude, anthropic, skills, agentes-ia, prompt-engineering, marketplace, design, vibecoding]
-source_count: 11
-last_updated: 2026-12-17
+source_count: 12
+last_updated: 2026-12-21
 ---
 
 # Claude Skills
@@ -171,3 +171,4 @@ Skill de aprendizado atribuída a "Matt PK": gera curso em arquivos individuais 
 - [[2026-11-01_gustavo-cerqueira-skill-teach-matt-pk]]
 - [[2026-12-02_gabriel-barbosa-comandos-animacao-claude-code]]
 - [[2026-12-11_max-ai-everyday-6-claude-skills-parecem-ilegais]]
+- [[2026-12-21_bernardo-precht-evals-agentes-uber]]

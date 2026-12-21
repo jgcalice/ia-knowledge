@@ -579,3 +579,7 @@ Fonte: `2026-12-17_danilo_brisola_DhDBZ4BDXBp.md`. Páginas criadas: wiki/source
 ## [2026-12-19] ingest | Echo Dot Assist: Claude no lugar da Alexa — @kelviorocha
 
 Fonte: `2026-12-13_kelviorocha_ZSGqvtxAs.md`. Páginas criadas: wiki/sources/2026-12-13_kelviorocha-echo-dot-assist-claude.md, entities/kelviorocha.md, entities/echo-dot-assist.md, entities/home-assistant.md. Atualizado: entities/claude-code.md (49→50), concepts/agentes-ia.md (34→35), concepts/segurança-com-ia.md (13→14), overview.md (150→151 fontes, 354→358 páginas), index.md. Nota: repositório e modelos compatíveis não informados; nada verificado.
+
+## [2026-12-21] ingest | Evals: a habilidade mais importante em IA para 2027 — @Bernardo Precht
+
+Fonte: `2026-12-21_bernardo_precht_DhNUh4UvHfK.md`. Páginas criadas: wiki/sources/2026-12-21_bernardo-precht-evals-agentes-uber.md, entities/bernardo-precht.md, entities/uber.md, concepts/evals-de-agentes.md. Atualizado: entities/claude-skills.md (11→12), concepts/agentes-ia.md (35→36), overview.md (151→152 fontes, 358→362 páginas), index.md. Nota: números da Uber vêm do autor, artigo não verificado; transcrição com "Evolves"/"2025" divergente da caption (Evals/2027); método prático só no vídeo do YouTube.
