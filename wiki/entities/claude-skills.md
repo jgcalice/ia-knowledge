@@ -3,8 +3,8 @@ title: "Claude Skills"
 type: entity
 category: tool
 tags: [claude, anthropic, skills, agentes-ia, prompt-engineering, marketplace, design, vibecoding]
-source_count: 12
-last_updated: 2026-12-21
+source_count: 13
+last_updated: 2026-12-22
 ---
 
 # Claude Skills
@@ -159,6 +159,10 @@ Skill de aprendizado atribuída a "Matt PK": gera curso em arquivos individuais 
 
 [[ai-real-estate]]: 15 skills e 5 agentes que avaliam um imóvel a partir do endereço e geram nota 0-100 e PDF. Feita para os EUA; no Brasil, só estimativa. Fonte: [[2026-12-17_danilo-brisola-ai-real-estate-avaliador]].
 
+## Ranking de skills em alta no GitHub (baseada em [[eu-claude-codex]])
+
+[[2026-12-13_eu-claude-codex-5-skills-gratuitas-github]] lista Hallmark (design sem cara de IA), Ponytail (código mínimo), Impeccable (revisão de design), Matt Pocock (hábitos de engenheiro) e [[cloudflare-security-audit]] (segurança). Estrelas e repositórios não verificados.
+
 ## Fontes
 
 - [[2026-04-07_claude-skills-product-managers]]
@@ -172,3 +176,4 @@ Skill de aprendizado atribuída a "Matt PK": gera curso em arquivos individuais 
 - [[2026-12-02_gabriel-barbosa-comandos-animacao-claude-code]]
 - [[2026-12-11_max-ai-everyday-6-claude-skills-parecem-ilegais]]
 - [[2026-12-21_bernardo-precht-evals-agentes-uber]]
+- [[2026-12-13_eu-claude-codex-5-skills-gratuitas-github]]

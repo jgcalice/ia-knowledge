@@ -2,7 +2,7 @@
 title: "Overview — IA Knowledge Base"
 type: overview
 last_updated: 2026-12-19
-source_count: 152
+source_count: 153
 
 ---
 
@@ -612,3 +612,8 @@ Fonte: ([[faria-lima-elevator]])
 
 - [[wiki/sources/2026-12-21_bernardo-precht-evals-agentes-uber]] — evals (avaliação contínua) como diferencial de agentes; caso Uber com 5 mil+ skills, números não verificados ([[bernardo-precht]], [[uber]], [[evals-de-agentes]], [[claude-skills]])
 - Status: 151→152 fontes, 358→362 páginas
+
+## Adições de 2026-12-22 (1)
+
+- [[wiki/sources/2026-12-13_eu-claude-codex-5-skills-gratuitas-github]] — ranking de 5 skills gratuitas em alta no GitHub; destaque para auditoria de segurança da Cloudflare ([[eu-claude-codex]], [[cloudflare-security-audit]], [[claude-skills]], [[segurança-com-ia]])
+- Status: 152→153 fontes, 362→365 páginas

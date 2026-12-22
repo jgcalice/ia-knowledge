@@ -2,8 +2,8 @@
 title: "Segurança com IA"
 type: concept
 tags: [segurança, claude-code, desenvolvimento, api, backend, supabase, osint, privacidade, shadow-ai, governança, vibecoding, red-team, investigação, pegada-digital, data-brokers, gdpr, ccpa, pré-lançamento, jurídico, front-end, local-storage, cookies, cors, csp]
-source_count: 14
-last_updated: 2026-12-19
+source_count: 15
+last_updated: 2026-12-22
 ---
 
 # Segurança com IA
@@ -331,3 +331,5 @@ A Dimensão 1 ([[lucas-garcia-pit]]) e a Dimensão 7 ([[gustavo-sextaro]]) forma
 > Nota de 2026-12-17: [[2026-12-11_max-ai-everyday-6-claude-skills-parecem-ilegais]] cita uma skill (Digital Footprint Eraser) que automatiza os pedidos de remoção em sites de busca de pessoas, reforçando a Dimensão 5. A mesma lista inclui uma skill de geolocalização de fotos (Geo Sleuth): uma foto externa publicada pode revelar a rua onde foi tirada.
 
 > Nota de 2026-12-19: [[2026-12-13_kelviorocha-echo-dot-assist-claude]] propõe um LLM controlando a casa, inclusive a porta. Cuidados sugeridos pelo wiki (não pela fonte): deixar fechaduras e alarmes fora do que o assistente pode acionar ou exigir confirmação; revisar o código do firmware de terceiros antes de instalar; lembrar que os comandos podem ser enviados a serviços em nuvem.
+
+> Nota de 2026-12-22: [[2026-12-13_eu-claude-codex-5-skills-gratuitas-github]] cita a [[cloudflare-security-audit]], skill que audita código de apps feitos com IA e reconfere cada achado. Promessa de "zero alarme falso" não verificada; use como segunda camada, não substituto de revisão humana.

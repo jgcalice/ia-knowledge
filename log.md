@@ -583,3 +583,7 @@ Fonte: `2026-12-13_kelviorocha_ZSGqvtxAs.md`. Páginas criadas: wiki/sources/202
 ## [2026-12-21] ingest | Evals: a habilidade mais importante em IA para 2027 — @Bernardo Precht
 
 Fonte: `2026-12-21_bernardo_precht_DhNUh4UvHfK.md`. Páginas criadas: wiki/sources/2026-12-21_bernardo-precht-evals-agentes-uber.md, entities/bernardo-precht.md, entities/uber.md, concepts/evals-de-agentes.md. Atualizado: entities/claude-skills.md (11→12), concepts/agentes-ia.md (35→36), overview.md (151→152 fontes, 358→362 páginas), index.md. Nota: números da Uber vêm do autor, artigo não verificado; transcrição com "Evolves"/"2025" divergente da caption (Evals/2027); método prático só no vídeo do YouTube.
+
+## [2026-12-22] ingest | As 5 skills gratuitas do Claude em alta no GitHub — @Eu Claude Codex | Claude Code
+
+Fonte: `2026-12-13_eu_claude_codex_claude_code_Dg58x3IhlRh.md`. Páginas criadas: wiki/sources/2026-12-13_eu-claude-codex-5-skills-gratuitas-github.md, entities/eu-claude-codex.md, entities/cloudflare-security-audit.md. Atualizado: entities/claude-skills.md (12→13), concepts/segurança-com-ia.md (14→15), overview.md (152→153 fontes, 362→365 páginas), index.md. Nota: estrelas, autoria da Cloudflare e repositórios não verificados; nomes na transcrição distorcidos; links só por direct.

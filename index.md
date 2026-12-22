@@ -1,6 +1,6 @@
 # index.md — Índice do Wiki IA Knowledge Base
 
-> Atualizado em: 2026-12-21 | Total de páginas: 362 | Fontes ingeridas: 152
+> Atualizado em: 2026-12-22 | Total de páginas: 365 | Fontes ingeridas: 153
 
 ---
 
@@ -159,6 +159,7 @@
 | [[wiki/sources/2026-12-15_bruno-folle-agente-de-voz-sdr-julia]] | @Bruno Folle | 2026-12-15 | Agente de voz "Julia": recepcionista + SDR que liga após o formulário, qualifica, contorna preço e agenda reunião; demonstração do vendedor |
 | [[wiki/sources/2026-12-17_danilo-brisola-ai-real-estate-avaliador]] | @Danilo Brisola | 2026-12-17 | AI Real Estate: 15 skills e 5 agentes para Claude Code avaliam imóvel por endereço (nota 0-100 e PDF); dados dos EUA |
 | [[wiki/sources/2026-12-13_kelviorocha-echo-dot-assist-claude]] | @kelviorocha | 2026-12-13 | Echo Dot Assist: Claude no lugar da Alexa via Home Assistant |
+| [[wiki/sources/2026-12-13_eu-claude-codex-5-skills-gratuitas-github]] | @Eu Claude Codex | 2026-12-13 | 5 skills gratuitas em alta no GitHub: Hallmark, Ponytail, Impeccable, Matt Pocock, Cloudflare Security Audit; estrelas não verificadas |
 | [[wiki/sources/2026-12-21_bernardo-precht-evals-agentes-uber]] | @Bernardo Precht | 2026-12-21 | Evals: avaliação contínua de agentes como habilidade-chave; caso Uber (5 mil+ skills) |
 
 ---
@@ -294,6 +295,8 @@
 | [[wiki/entities/well-pires]] | @Well Pires | 1 | Criador BR de reels sobre Claude Code — integrações e repositórios |
 | [[wiki/entities/bruno-folle]] | @Bruno Folle | 1 | Criador BR de vendas e IA — agentes de voz para atendimento e pré-venda |
 | [[wiki/entities/danilo-brisola]] | @Danilo Brisola | 1 | Criador BR — ferramentas do Claude Code; AI Real Estate |
+| [[wiki/entities/eu-claude-codex]] | @Eu Claude Codex | 1 | Criador BR — curadoria de skills do Claude |
+| [[wiki/entities/cloudflare-security-audit]] | Cloudflare Security Audit | 1 | Skill de auditoria de segurança (alegada nº 1 em estrelas) |
 | [[wiki/entities/bernardo-precht]] | @Bernardo Precht | 1 | Criador BR — evals de agentes |
 | [[wiki/entities/uber]] | company | 1 | Caso de 5 mil+ skills de agentes avaliadas em escala (dado de segunda mão) |
 | [[wiki/entities/kelviorocha]] | @kelviorocha | 1 | Criador BR de reels de IA — Echo Dot com Claude |
