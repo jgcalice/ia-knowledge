@@ -2,7 +2,7 @@
 title: "Overview — IA Knowledge Base"
 type: overview
 last_updated: 2026-12-19
-source_count: 153
+source_count: 154
 
 ---
 
@@ -617,3 +617,8 @@ Fonte: ([[faria-lima-elevator]])
 
 - [[wiki/sources/2026-12-13_eu-claude-codex-5-skills-gratuitas-github]] — ranking de 5 skills gratuitas em alta no GitHub; destaque para auditoria de segurança da Cloudflare ([[eu-claude-codex]], [[cloudflare-security-audit]], [[claude-skills]], [[segurança-com-ia]])
 - Status: 152→153 fontes, 362→365 páginas
+
+## Adições de 2026-12-24 (1)
+
+- [[wiki/sources/2026-12-24_hamza-sghir-auditoria-setup-claude]] — skill gratuita que audita e limpa o setup do Claude Code; alegações de "oficial" não verificadas ([[hamza-sghir]], [[claude-skills]], [[otimização-de-tokens]])
+- Status: 153→154 fontes, 365→367 páginas

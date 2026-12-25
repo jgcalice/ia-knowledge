@@ -3,8 +3,8 @@ title: "Claude Skills"
 type: entity
 category: tool
 tags: [claude, anthropic, skills, agentes-ia, prompt-engineering, marketplace, design, vibecoding]
-source_count: 13
-last_updated: 2026-12-22
+source_count: 14
+last_updated: 2026-12-24
 ---
 
 # Claude Skills
@@ -177,3 +177,7 @@ Skill de aprendizado atribuída a "Matt PK": gera curso em arquivos individuais 
 - [[2026-12-11_max-ai-everyday-6-claude-skills-parecem-ilegais]]
 - [[2026-12-21_bernardo-precht-evals-agentes-uber]]
 - [[2026-12-13_eu-claude-codex-5-skills-gratuitas-github]]
+
+## Auditoria de setup (2026-12-24)
+
+[[2026-12-24_hamza-sghir-auditoria-setup-claude]]: skill supostamente oficial que audita o setup do Claude Code e remove excessos. Alegação do autor, não verificada.

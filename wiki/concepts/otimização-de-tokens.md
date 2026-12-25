@@ -2,8 +2,8 @@
 title: "Otimização de Tokens no Claude"
 type: concept
 tags: [tokens, otimização, claude, pdf, markdown, contexto, modelo, sessão, context-rot, mcp, api, y-combinator]
-source_count: 14
-last_updated: 2026-12-17
+source_count: 15
+last_updated: 2026-12-24
 ---
 
 # Otimização de Tokens no Claude
@@ -212,3 +212,7 @@ A camada de orquestração [[ruflo]] (`ruvnet/ruflo`) implementa automaticamente
 - [[2026-04-27_nate-herk-32-hacks-claude-code]]
 - [[2026-05-03_nate-herk-6-habilidades-claude-code]]
 - [[2026-12-03_well-pires-cli-anything-claude-code]]
+
+## Auditoria de setup (2026-12-24)
+
+[[2026-12-24_hamza-sghir-auditoria-setup-claude]]: prompts inchados e regras desatualizadas pioram o modelo; skill automatiza a limpeza. Alegação não verificada.

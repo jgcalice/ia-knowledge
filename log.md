@@ -587,3 +587,7 @@ Fonte: `2026-12-21_bernardo_precht_DhNUh4UvHfK.md`. Páginas criadas: wiki/sourc
 ## [2026-12-22] ingest | As 5 skills gratuitas do Claude em alta no GitHub — @Eu Claude Codex | Claude Code
 
 Fonte: `2026-12-13_eu_claude_codex_claude_code_Dg58x3IhlRh.md`. Páginas criadas: wiki/sources/2026-12-13_eu-claude-codex-5-skills-gratuitas-github.md, entities/eu-claude-codex.md, entities/cloudflare-security-audit.md. Atualizado: entities/claude-skills.md (12→13), concepts/segurança-com-ia.md (14→15), overview.md (152→153 fontes, 362→365 páginas), index.md. Nota: estrelas, autoria da Cloudflare e repositórios não verificados; nomes na transcrição distorcidos; links só por direct.
+
+## [2026-12-24] ingest | Audite seu setup do Claude com nova ferramenta gratuita — @Hamza Sghir
+
+Fonte: `2026-12-24_hamza_sghir_DhVayFsq9ly.md`. Páginas criadas: wiki/sources/2026-12-24_hamza-sghir-auditoria-setup-claude.md, entities/hamza-sghir.md. Atualizado: entities/claude-skills.md (13→14), entities/claude-code.md (50→51), concepts/otimização-de-tokens.md (14→15), overview.md (153→154 fontes, 365→367 páginas), index.md. Nota: skill sem nome nem link; "oficial da Anthropic", data e 25 mil devs não verificados.

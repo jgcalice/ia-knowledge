@@ -1,6 +1,6 @@
 # index.md — Índice do Wiki IA Knowledge Base
 
-> Atualizado em: 2026-12-22 | Total de páginas: 365 | Fontes ingeridas: 153
+> Atualizado em: 2026-12-24 | Total de páginas: 367 | Fontes ingeridas: 154
 
 ---
 
@@ -161,6 +161,7 @@
 | [[wiki/sources/2026-12-13_kelviorocha-echo-dot-assist-claude]] | @kelviorocha | 2026-12-13 | Echo Dot Assist: Claude no lugar da Alexa via Home Assistant |
 | [[wiki/sources/2026-12-13_eu-claude-codex-5-skills-gratuitas-github]] | @Eu Claude Codex | 2026-12-13 | 5 skills gratuitas em alta no GitHub: Hallmark, Ponytail, Impeccable, Matt Pocock, Cloudflare Security Audit; estrelas não verificadas |
 | [[wiki/sources/2026-12-21_bernardo-precht-evals-agentes-uber]] | @Bernardo Precht | 2026-12-21 | Evals: avaliação contínua de agentes como habilidade-chave; caso Uber (5 mil+ skills) |
+| [[wiki/sources/2026-12-24_hamza-sghir-auditoria-setup-claude]] | @Hamza Sghir | 2026-12-24 | Skill gratuita que audita e limpa o setup do Claude Code; "oficial" não verificado |
 
 ---
 
@@ -298,6 +299,7 @@
 | [[wiki/entities/eu-claude-codex]] | @Eu Claude Codex | 1 | Criador BR — curadoria de skills do Claude |
 | [[wiki/entities/cloudflare-security-audit]] | Cloudflare Security Audit | 1 | Skill de auditoria de segurança (alegada nº 1 em estrelas) |
 | [[wiki/entities/bernardo-precht]] | @Bernardo Precht | 1 | Criador BR — evals de agentes |
+| [[wiki/entities/hamza-sghir]] | @Hamza Sghir | 1 | Criador — auditoria de setup do Claude |
 | [[wiki/entities/uber]] | company | 1 | Caso de 5 mil+ skills de agentes avaliadas em escala (dado de segunda mão) |
 | [[wiki/entities/kelviorocha]] | @kelviorocha | 1 | Criador BR de reels de IA — Echo Dot com Claude |
 | [[wiki/entities/ai-real-estate]] | AI Real Estate | 1 | Ferramenta open source (MIT) com 15 skills e 5 agentes para avaliação imobiliária no Claude Code |

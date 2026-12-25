@@ -3,8 +3,8 @@ title: "Claude / Claude Code"
 type: entity
 category: tool
 tags: [llm, claude, anthropic, claude-code, ia, claude-managed-agents]
-source_count: 50
-last_updated: 2026-12-19
+source_count: 51
+last_updated: 2026-12-24
 ---
 
 # Claude / Claude Code
@@ -231,3 +231,7 @@ Documentado por [[lucas-garcia-pit]] em [[2026-04-15_lucas-garcia-pit-seguranca-
 ## Claude num Echo Dot (2026-12-13)
 
 [[2026-12-13_kelviorocha-echo-dot-assist-claude]]: no projeto [[echo-dot-assist]], o Claude Code baixa e conduz a instalação, e o Claude passa a responder por voz via [[home-assistant]].
+
+## Auditoria de setup (2026-12-24)
+
+[[2026-12-24_hamza-sghir-auditoria-setup-claude]]: skill que roda no Claude Code, checa todo o setup e limpa prompts, regras e ferramentas obsoletas. Não verificado.
