@@ -2,7 +2,7 @@
 title: "Overview — IA Knowledge Base"
 type: overview
 last_updated: 2026-12-19
-source_count: 154
+source_count: 155
 
 ---
 
@@ -622,3 +622,8 @@ Fonte: ([[faria-lima-elevator]])
 
 - [[wiki/sources/2026-12-24_hamza-sghir-auditoria-setup-claude]] — skill gratuita que audita e limpa o setup do Claude Code; alegações de "oficial" não verificadas ([[hamza-sghir]], [[claude-skills]], [[otimização-de-tokens]])
 - Status: 153→154 fontes, 365→367 páginas
+
+## Adições de 2026-12-25 (1)
+
+- [[wiki/sources/2026-12-08_rick-morty-tech-rederive-entender-projeto-ia]] — Rederive: skill open-source que desafia o dev a explicar as decisões do próprio projeto gerado por IA; ângulo de carreira/entrevista, nada verificado ([[rederive]], [[rick-morty-tech]], [[vibecoding]], [[aprendizado-com-ia]])
+- Status: 154→155 fontes, 367→370 páginas

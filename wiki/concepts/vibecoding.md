@@ -2,8 +2,8 @@
 title: "Vibecoding"
 type: concept
 tags: [vibecoding, desenvolvimento, llm, segurança, produtividade, claude-code, jurídico, gdpr, pré-lançamento, front-end, local-storage, cookies, ios, ferramentas, stack, ui, animação, svg, mcp, claude-skills, design]
-source_count: 6
-last_updated: 2026-08-19
+source_count: 7
+last_updated: 2026-12-25
 ---
 
 # Vibecoding
@@ -131,3 +131,4 @@ Vibecoding é a face prática de usar LLMs para desenvolvimento — a mesma velo
 - [[2026-06-28_joaquin-fernandez-ferramentas-vibecoding-ios]] — stack de 5 ferramentas para vibe coders iOS: ShadCN + 10X + 21st Dev + Animista + Phosphor Icons
 - [[2026-08-05_aleeshh-ferramentas-vibecore]] — stack de 4 ferramentas visuais para vibe coders web: Watermelon UI + Motion Primitives + Menace + Hyke
 - [[2026-08-19_vinicius-delmonego-sites-claude]] — stack nativo Claude para sites profissionais: 3 Skills (Milkovalski Design, Impeccable Design, Taste Skill) + 2 MCPs (Figma, Playwright)
+- [[2026-12-08_rick-morty-tech-rederive-entender-projeto-ia]] — risco de não entender o código gerado por IA; Rederive como treino de compreensão

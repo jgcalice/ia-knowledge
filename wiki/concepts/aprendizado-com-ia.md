@@ -2,8 +2,8 @@
 title: "Aprendizado com IA"
 type: concept
 tags: [aprendizado, claude, educação, cursos, certificação]
-source_count: 6
-last_updated: 2026-12-17
+source_count: 7
+last_updated: 2026-12-25
 ---
 
 # Aprendizado com IA
@@ -64,3 +64,4 @@ Padrão distinto do Prompt 1 de [[evolving-ai]] (tutor que ensina conteúdo): aq
 - [[2026-05-08_ai-fied-munger-5-prompts]]
 - [[2026-11-01_gustavo-cerqueira-skill-teach-matt-pk]]
 - [[2026-11-27_nem-blagojevic-trilha-ai-engineer-sem-mestrado]]
+- [[2026-12-08_rick-morty-tech-rederive-entender-projeto-ia]] — Rederive: skill que treina o dev a explicar o código gerado por IA (entrevistas técnicas)

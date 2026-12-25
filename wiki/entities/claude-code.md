@@ -3,8 +3,8 @@ title: "Claude / Claude Code"
 type: entity
 category: tool
 tags: [llm, claude, anthropic, claude-code, ia, claude-managed-agents]
-source_count: 51
-last_updated: 2026-12-24
+source_count: 52
+last_updated: 2026-12-25
 ---
 
 # Claude / Claude Code
@@ -235,3 +235,7 @@ Documentado por [[lucas-garcia-pit]] em [[2026-04-15_lucas-garcia-pit-seguranca-
 ## Auditoria de setup (2026-12-24)
 
 [[2026-12-24_hamza-sghir-auditoria-setup-claude]]: skill que roda no Claude Code, checa todo o setup e limpa prompts, regras e ferramentas obsoletas. Não verificado.
+
+## Rederive (2026-12-08)
+
+[[2026-12-08_rick-morty-tech-rederive-entender-projeto-ia]]: skill [[rederive]] para entender e defender projetos construídos com Claude Code. Não verificado.

@@ -1,6 +1,6 @@
 # index.md — Índice do Wiki IA Knowledge Base
 
-> Atualizado em: 2026-12-24 | Total de páginas: 367 | Fontes ingeridas: 154
+> Atualizado em: 2026-12-25 | Total de páginas: 370 | Fontes ingeridas: 155
 
 ---
 
@@ -162,6 +162,7 @@
 | [[wiki/sources/2026-12-13_eu-claude-codex-5-skills-gratuitas-github]] | @Eu Claude Codex | 2026-12-13 | 5 skills gratuitas em alta no GitHub: Hallmark, Ponytail, Impeccable, Matt Pocock, Cloudflare Security Audit; estrelas não verificadas |
 | [[wiki/sources/2026-12-21_bernardo-precht-evals-agentes-uber]] | @Bernardo Precht | 2026-12-21 | Evals: avaliação contínua de agentes como habilidade-chave; caso Uber (5 mil+ skills) |
 | [[wiki/sources/2026-12-24_hamza-sghir-auditoria-setup-claude]] | @Hamza Sghir | 2026-12-24 | Skill gratuita que audita e limpa o setup do Claude Code; "oficial" não verificado |
+| [[wiki/sources/2026-12-08_rick-morty-tech-rederive-entender-projeto-ia]] | @Rick & Morty Tech | 2026-12-08 | Rederive: skill que treina o dev a explicar o projeto gerado por IA; nada verificado |
 
 ---
 
@@ -177,9 +178,9 @@
 | [[wiki/concepts/design-de-estilo-de-vida]] | 6 | Frameworks Tim Ferriss (DEAL, 2 fontes), Naval Ravikant e Dan Koe aplicados com Claude |
 | [[wiki/concepts/agentes-ia]] | 35 | Arquitetura de agentes, multi-agent, delegação, AIaaS e Claude Skills; 20 agentes em paralelo + MCP como camada de conexão + Agent Browser (automação de Chrome) + pipeline multi-agente de gestão de conteúdo (Postiz) + CamoFox confirmado para extração de leads sem bloqueio + OpenWA como canal de comunicação bidirecional via WhatsApp para agentes + conflito de atenção entre skills concorrentes + integração cross-lab OpenAI/Anthropic (codex-plugin-cc) + mecânica interna do GSD + Langflow (builder visual) e awesome-mcp-servers (catálogo de MCPs) |
 | [[wiki/concepts/estratégia-de-negócios-com-ia]] | 47 | 12 confirmações do padrão repos open-source (inclui CRM/Salesforce, WhatsApp/OpenWA, voz/TTS, scraping vs. Apify e meta-listas/catálogos de descoberta) + 16 arquétipos de negócio com IA (consultoria, infoproduto, mini web app, AI agency, white-label SaaS, Amazon KDP, custo zero, AI side-hustle, Startup AI-Native YC, landing page 3D, vídeo vertical automático) + stack para criadores de conteúdo + Postiz (distribuição cross-platform) + Founder Thinking Mode + YC Request for Startups 2026 (mapa de setores: agro, saúde, defesa, espaço, hardware) + ⚠️ hype de "GPT-6 Astra" (modelo não verificável) como isca de marketing + funil de 5 ferramentas GMB Optimization Agency (GS Location Changer, Google Maps, Loom, Search Atlas, Stripe) |
-| [[wiki/concepts/aprendizado-com-ia]] | 6 | Claude como tutor + curadoria de cursos e YouTubers |
+| [[wiki/concepts/aprendizado-com-ia]] | 7 | Claude como tutor + curadoria de cursos e YouTubers |
 | [[wiki/concepts/segurança-com-ia]] | 14 | Segurança no desenvolvimento de apps com LLMs + OSINT/privacidade + Shadow AI/governança + auditoria red team para vibecoding + remoção ativa de pegada digital + checklist jurídico-técnica pré-lançamento (GDPR/CCPA, RLS, OWASP) + segurança front-end (env vars, LocalStorage, cookies HTTP-only, CORS/CSP) |
-| [[wiki/concepts/vibecoding]] | 6 | Desenvolvimento acelerado com LLMs: produtividade vs risco de segurança; abordagens preventiva (back-end), detective, jurídico-técnica (pré-lançamento) e front-end específica; stack de ferramentas para vibe coders iOS (ShadCN, 10X, 21st Dev), web (Watermelon UI, Motion Primitives, Menace, Hyke) e stack nativo Claude Skills + MCP para sites (Figma, Playwright) |
+| [[wiki/concepts/vibecoding]] | 7 | Desenvolvimento acelerado com LLMs: produtividade vs risco de segurança; abordagens preventiva (back-end), detective, jurídico-técnica (pré-lançamento) e front-end específica; stack de ferramentas para vibe coders iOS (ShadCN, 10X, 21st Dev), web (Watermelon UI, Motion Primitives, Menace, Hyke) e stack nativo Claude Skills + MCP para sites (Figma, Playwright) |
 | [[wiki/concepts/adoção-empresarial-de-ia]] | 2 | Playbook empresarial: 11 capítulos sobre como organizações passam de piloto a ROI real + contraste com YC Playbook (greenfield vs. incumbente) |
 | [[wiki/concepts/dados-como-moat]] | 1 | Dados proprietários como vantagem competitiva durável; 47% das empresas explicitamente o citam como moat |
 | [[wiki/concepts/escolha-de-modelo-fundacional]] | 1 | Comoditização parcial (42% commodity); multi-model + abstraction layer como vantagem |
@@ -207,7 +208,7 @@
 
 | Página | Tipo | Fontes | Descrição |
 |--------|------|--------|-----------|
-| [[wiki/entities/claude-code]] | tool | 50 | LLM da Anthropic — ferramenta central de todas as fontes |
+| [[wiki/entities/claude-code]] | tool | 52 | LLM da Anthropic — ferramenta central de todas as fontes |
 | [[wiki/entities/scroll-world]] | tool | 1 | Skill que gera landing page 3D navegável por scroll a partir de uma marca |
 | [[wiki/entities/gsd]] | tool | 2 | Framework "Get Shit Done": workflow de 5 fases (Discuss/Plan/Execute/Verify/Ship) para spec-driven development |
 | [[wiki/entities/graphify]] | tool | 2 | Skill de grafo de conhecimento para reduzir releitura de arquivos — agora com apoio Y Combinator confirmado |
@@ -300,6 +301,8 @@
 | [[wiki/entities/cloudflare-security-audit]] | Cloudflare Security Audit | 1 | Skill de auditoria de segurança (alegada nº 1 em estrelas) |
 | [[wiki/entities/bernardo-precht]] | @Bernardo Precht | 1 | Criador BR — evals de agentes |
 | [[wiki/entities/hamza-sghir]] | @Hamza Sghir | 1 | Criador — auditoria de setup do Claude |
+| [[wiki/entities/rick-morty-tech]] | @Rick & Morty Tech | 1 | Criador — Rederive para entender projetos de IA |
+| [[wiki/entities/rederive]] | tool | 1 | Skill open-source que treina o dev a defender decisões do próprio código |
 | [[wiki/entities/uber]] | company | 1 | Caso de 5 mil+ skills de agentes avaliadas em escala (dado de segunda mão) |
 | [[wiki/entities/kelviorocha]] | @kelviorocha | 1 | Criador BR de reels de IA — Echo Dot com Claude |
 | [[wiki/entities/ai-real-estate]] | AI Real Estate | 1 | Ferramenta open source (MIT) com 15 skills e 5 agentes para avaliação imobiliária no Claude Code |

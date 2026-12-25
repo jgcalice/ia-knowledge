@@ -591,3 +591,7 @@ Fonte: `2026-12-13_eu_claude_codex_claude_code_Dg58x3IhlRh.md`. Páginas criadas
 ## [2026-12-24] ingest | Audite seu setup do Claude com nova ferramenta gratuita — @Hamza Sghir
 
 Fonte: `2026-12-24_hamza_sghir_DhVayFsq9ly.md`. Páginas criadas: wiki/sources/2026-12-24_hamza-sghir-auditoria-setup-claude.md, entities/hamza-sghir.md. Atualizado: entities/claude-skills.md (13→14), entities/claude-code.md (50→51), concepts/otimização-de-tokens.md (14→15), overview.md (153→154 fontes, 365→367 páginas), index.md. Nota: skill sem nome nem link; "oficial da Anthropic", data e 25 mil devs não verificados.
+
+## [2026-12-25] ingest | Rederive: entenda o projeto que a IA escreveu — @Rick & Morty Tech
+
+Fonte: `2026-12-08_rick_morty_tech_DgsAi-XM5_x.md`. Páginas criadas: wiki/sources/2026-12-08_rick-morty-tech-rederive-entender-projeto-ia.md, entities/rederive.md, entities/rick-morty-tech.md. Atualizado: entities/claude-code.md (51→52), concepts/aprendizado-com-ia.md (6→7), concepts/vibecoding.md (6→7), overview.md (154→155 fontes, 367→370 páginas), index.md. Nota: repositório, autoria e funcionamento não verificados; nome do autor do repo distorcido na transcrição.
