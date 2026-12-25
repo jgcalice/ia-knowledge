@@ -1,6 +1,6 @@
 # index.md — Índice do Wiki IA Knowledge Base
 
-> Atualizado em: 2026-12-25 | Total de páginas: 376 | Fontes ingeridas: 157
+> Atualizado em: 2026-12-25 | Total de páginas: 379 | Fontes ingeridas: 158
 
 ---
 
@@ -165,6 +165,7 @@
 | [[wiki/sources/2026-12-08_rick-morty-tech-rederive-entender-projeto-ia]] | @Rick & Morty Tech | 2026-12-08 | Rederive: skill que treina o dev a explicar o projeto gerado por IA; nada verificado |
 | [[wiki/sources/2026-10-30_tunde-alao-handy-ditado-open-source]] | @Tunde Alao | 2026-10-30 | Handy: ditado por voz open-source vs WhisperFlow; nada verificado |
 | [[wiki/sources/2026-10-22_tunde-alao-slash-brag-video-lancamento]] | @Tunde Alao | 2026-10-22 | Slash Brag: skill gera vídeo de lançamento de 20 s; ~10 min e ~US$ 6 em tokens; nada verificado |
+| [[wiki/sources/2026-12-25_rafael-valdes-brites-claude-liga-celular-bland]] | @Rafael Valdes Brites | 2026-12-25 | Claude liga ao celular via Bland: esperas, reservas e aviso ao travar; nada verificado |
 
 ---
 
@@ -308,6 +309,8 @@
 | [[wiki/entities/whisperflow]] | tool | 1 | App de ditado usado como referência na comparação com o Handy |
 | [[wiki/entities/tunde-alao]] | @Tunde Alao | 2 | Criador — demos do Handy e do Slash Brag |
 | [[wiki/entities/slash-brag]] | tool | 1 | Skill que gera vídeo de lançamento de 20 s a partir de um side project (~US$ 6/execução) |
+| [[wiki/entities/bland]] | platform | 1 | Plataforma de chamadas por IA usada para dar telefone ao Claude Code |
+| [[wiki/entities/rafael-valdes-brites]] | @Rafael Valdes Brites | 1 | Criador — demo do Claude ligando ao celular |
 | [[wiki/entities/rederive]] | tool | 1 | Skill open-source que treina o dev a defender decisões do próprio código |
 | [[wiki/entities/uber]] | company | 1 | Caso de 5 mil+ skills de agentes avaliadas em escala (dado de segunda mão) |
 | [[wiki/entities/kelviorocha]] | @kelviorocha | 1 | Criador BR de reels de IA — Echo Dot com Claude |

@@ -3,7 +3,7 @@ title: "Claude / Claude Code"
 type: entity
 category: tool
 tags: [llm, claude, anthropic, claude-code, ia, claude-managed-agents]
-source_count: 54
+source_count: 55
 last_updated: 2026-12-25
 ---
 
@@ -247,3 +247,7 @@ Documentado por [[lucas-garcia-pit]] em [[2026-04-15_lucas-garcia-pit-seguranca-
 ## Slash Brag (2026-10-22)
 
 [[2026-10-22_tunde-alao-slash-brag-video-lancamento]]: skill [[slash-brag]] para vídeo de lançamento; ambiente inferido. Não verificado.
+
+## Chamadas telefônicas via Bland (2026-12-25)
+
+[[2026-12-25_rafael-valdes-brites-claude-liga-celular-bland]]: integração com a [[bland]] para o Claude ligar ao celular do usuário, esperar em filas e reservar mesas. Integração de terceiros, não verificada.

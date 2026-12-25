@@ -637,3 +637,8 @@ Fonte: ([[faria-lima-elevator]])
 
 - [[wiki/sources/2026-10-22_tunde-alao-slash-brag-video-lancamento]] — Slash Brag: skill que gera vídeo de lançamento de 20 s; ~US$ 6 por execução, nada verificado ([[slash-brag]], [[tunde-alao]], [[claude-skills]], [[otimização-de-tokens]])
 - Status: 156→157 fontes, 374→376 páginas
+
+## Adições de 2026-12-25 (4)
+
+- [[wiki/sources/2026-12-25_rafael-valdes-brites-claude-liga-celular-bland]] — Claude Code com número de telefone via Bland: liga ao usuário, espera em filas, reserva mesas; integração de terceiros, nada verificado ([[bland]], [[rafael-valdes-brites]], [[claude-code]], [[agentes-ia]])
+- Status: 157→158 fontes, 376→379 páginas

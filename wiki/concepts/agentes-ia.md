@@ -2,8 +2,8 @@
 title: "Agentes de IA"
 type: concept
 tags: [agentes-ia, claude-code, automação, multi-agent, subagentes, tokens, ia-empresarial, claude-managed-agents, agent-teams, git-worktrees, hooks, plugins, skills, comportamento-default]
-source_count: 36
-last_updated: 2026-12-21
+source_count: 37
+last_updated: 2026-12-25
 ---
 
 # Agentes de IA
@@ -457,3 +457,7 @@ Agentes e skills em produção precisam de avaliação contínua para melhorar; 
 
 - [[2026-12-13_kelviorocha-echo-dot-assist-claude]] — assistente de voz doméstico: LLM num Echo Dot controlando dispositivos via [[home-assistant]]
 - [[2026-12-21_bernardo-precht-evals-agentes-uber]] — evals como diferencial: loop de avaliação e melhoria de skills
+
+### Agente que liga (2026-12-25)
+
+[[2026-12-25_rafael-valdes-brites-claude-liga-celular-bland]]: via [[bland]], o agente faz chamadas reais — espera em filas, reserva mesas e liga ao usuário quando trava numa tarefa longa (human-in-the-loop por voz). Não verificado.

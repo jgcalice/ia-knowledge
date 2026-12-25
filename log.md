@@ -603,3 +603,7 @@ Fonte: `2026-10-30_tunde_alao_DfIM7fyIZXI.md`. Páginas criadas: wiki/sources/20
 ## [2026-12-25] ingest | Slash Brag: vídeo de lançamento com skill — @Tunde Alao
 
 Fonte: `2026-10-22_tunde_alao_Dezc4qeimex.md`. Páginas criadas: wiki/sources/2026-10-22_tunde-alao-slash-brag-video-lancamento.md, entities/slash-brag.md. Atualizado: entities/tunde-alao.md (1→2), claude-skills.md (14→15), claude-code.md (53→54), concepts/otimização-de-tokens.md (15→16), overview.md (156→157 fontes, 374→376 páginas), index.md. Nota: repo, funcionamento e qualidade do vídeo não verificados; nome oficial da skill ("/brag") inferido da transcrição.
+
+## [2026-12-25] ingest | Claude agora liga para o seu celular via Bland — @Rafael Valdes Brites
+
+Fonte: `2026-12-25_rafael_valdes_brites_DhXuV5ch5jd.md`. Páginas criadas: wiki/sources/2026-12-25_rafael-valdes-brites-claude-liga-celular-bland.md, entities/bland.md, entities/rafael-valdes-brites.md. Atualizado: entities/claude-code.md (54→55), concepts/agentes-ia.md (36→37), overview.md (157→158 fontes, 376→379 páginas), index.md. Nota: linha de instalação, custos, limites e riscos de privacidade não verificados; "Blend" na transcrição = Bland.
