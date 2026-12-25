@@ -3,7 +3,7 @@ title: "Claude / Claude Code"
 type: entity
 category: tool
 tags: [llm, claude, anthropic, claude-code, ia, claude-managed-agents]
-source_count: 53
+source_count: 54
 last_updated: 2026-12-25
 ---
 
@@ -243,3 +243,7 @@ Documentado por [[lucas-garcia-pit]] em [[2026-04-15_lucas-garcia-pit-seguranca-
 ## Handy (2026-10-30)
 
 [[2026-10-30_tunde-alao-handy-ditado-open-source]]: Claude Code usado para instalar o app [[handy]] por linguagem natural. Não verificado.
+
+## Slash Brag (2026-10-22)
+
+[[2026-10-22_tunde-alao-slash-brag-video-lancamento]]: skill [[slash-brag]] para vídeo de lançamento; ambiente inferido. Não verificado.

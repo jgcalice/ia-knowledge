@@ -599,3 +599,7 @@ Fonte: `2026-12-08_rick_morty_tech_DgsAi-XM5_x.md`. Páginas criadas: wiki/sourc
 ## [2026-12-25] ingest | Handy: alternativa open-source ao WhisperFlow — @Tunde Alao
 
 Fonte: `2026-10-30_tunde_alao_DfIM7fyIZXI.md`. Páginas criadas: wiki/sources/2026-10-30_tunde-alao-handy-ditado-open-source.md, entities/handy.md, entities/whisperflow.md, entities/tunde-alao.md. Atualizado: entities/claude-code.md (52→53), concepts/ia-local.md (3→4), overview.md (155→156 fontes, 370→374 páginas), index.md. Nota: estrelas, idiomas e hipótese dos contatos não verificados; resumo da captura confunde Handy com WhisperFlow.
+
+## [2026-12-25] ingest | Slash Brag: vídeo de lançamento com skill — @Tunde Alao
+
+Fonte: `2026-10-22_tunde_alao_Dezc4qeimex.md`. Páginas criadas: wiki/sources/2026-10-22_tunde-alao-slash-brag-video-lancamento.md, entities/slash-brag.md. Atualizado: entities/tunde-alao.md (1→2), claude-skills.md (14→15), claude-code.md (53→54), concepts/otimização-de-tokens.md (15→16), overview.md (156→157 fontes, 374→376 páginas), index.md. Nota: repo, funcionamento e qualidade do vídeo não verificados; nome oficial da skill ("/brag") inferido da transcrição.

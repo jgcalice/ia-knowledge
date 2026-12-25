@@ -2,7 +2,7 @@
 title: "Otimização de Tokens no Claude"
 type: concept
 tags: [tokens, otimização, claude, pdf, markdown, contexto, modelo, sessão, context-rot, mcp, api, y-combinator]
-source_count: 15
+source_count: 16
 last_updated: 2026-12-24
 ---
 
@@ -216,3 +216,7 @@ A camada de orquestração [[ruflo]] (`ruvnet/ruflo`) implementa automaticamente
 ## Auditoria de setup (2026-12-24)
 
 [[2026-12-24_hamza-sghir-auditoria-setup-claude]]: prompts inchados e regras desatualizadas pioram o modelo; skill automatiza a limpeza. Alegação não verificada.
+
+## Custo de skill de vídeo (2026-10-22)
+
+[[2026-10-22_tunde-alao-slash-brag-video-lancamento]]: uma execução de [[slash-brag]] consumiu ~61 mil tokens de saída (~US$ 6) — exemplo de skill cara por uso.

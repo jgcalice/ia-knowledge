@@ -1,6 +1,6 @@
 # index.md — Índice do Wiki IA Knowledge Base
 
-> Atualizado em: 2026-12-25 | Total de páginas: 374 | Fontes ingeridas: 156
+> Atualizado em: 2026-12-25 | Total de páginas: 376 | Fontes ingeridas: 157
 
 ---
 
@@ -164,6 +164,7 @@
 | [[wiki/sources/2026-12-24_hamza-sghir-auditoria-setup-claude]] | @Hamza Sghir | 2026-12-24 | Skill gratuita que audita e limpa o setup do Claude Code; "oficial" não verificado |
 | [[wiki/sources/2026-12-08_rick-morty-tech-rederive-entender-projeto-ia]] | @Rick & Morty Tech | 2026-12-08 | Rederive: skill que treina o dev a explicar o projeto gerado por IA; nada verificado |
 | [[wiki/sources/2026-10-30_tunde-alao-handy-ditado-open-source]] | @Tunde Alao | 2026-10-30 | Handy: ditado por voz open-source vs WhisperFlow; nada verificado |
+| [[wiki/sources/2026-10-22_tunde-alao-slash-brag-video-lancamento]] | @Tunde Alao | 2026-10-22 | Slash Brag: skill gera vídeo de lançamento de 20 s; ~10 min e ~US$ 6 em tokens; nada verificado |
 
 ---
 
@@ -173,7 +174,7 @@
 |--------|--------|-----------|
 | [[wiki/concepts/evals-de-agentes]] | 1 | Avaliação contínua de agentes e skills em loop de melhoria |
 | [[wiki/concepts/geração-de-leads-com-ia]] | 9 | Uso de LLMs + scraping para prospecção B2B automatizada |
-| [[wiki/concepts/otimização-de-tokens]] | 14 | Técnicas para reduzir consumo de tokens no Claude; graphify agora com apoio Y Combinator confirmado |
+| [[wiki/concepts/otimização-de-tokens]] | 16 | Técnicas para reduzir consumo de tokens no Claude; graphify agora com apoio Y Combinator confirmado |
 | [[wiki/concepts/prompt-engineering]] | 44 | Padrões de estruturação + palavras-gatilho + Claude Skills + "Act like a senior engineer" + substitutos de serviços profissionais (fitness, voos, finanças) + STAR como instrução explícita + Custom Instructions como modo persistente + prompts de geração de imagem com negative prompts + constraints de tom emocional + 20 códigos "/" com foco em anti-alucinação e portabilidade entre modelos |
 | [[wiki/concepts/carreira-com-ia]] | 24 | IA para aceleração de carreira, LinkedIn, renda, produtos próprios, performance em entrevistas e personal brand na era do headshot comoditizado + pipeline completo de 7 fases (cold outreach + follow-up) + auto-candidatura em massa (500 vagas com ChatGPT agente) |
 | [[wiki/concepts/design-de-estilo-de-vida]] | 6 | Frameworks Tim Ferriss (DEAL, 2 fontes), Naval Ravikant e Dan Koe aplicados com Claude |
@@ -305,7 +306,8 @@
 | [[wiki/entities/rick-morty-tech]] | @Rick & Morty Tech | 1 | Criador — Rederive para entender projetos de IA |
 | [[wiki/entities/handy]] | tool | 1 | App open-source de ditado por voz (alternativa ao WhisperFlow) |
 | [[wiki/entities/whisperflow]] | tool | 1 | App de ditado usado como referência na comparação com o Handy |
-| [[wiki/entities/tunde-alao]] | @Tunde Alao | 1 | Criador — demo do Handy |
+| [[wiki/entities/tunde-alao]] | @Tunde Alao | 2 | Criador — demos do Handy e do Slash Brag |
+| [[wiki/entities/slash-brag]] | tool | 1 | Skill que gera vídeo de lançamento de 20 s a partir de um side project (~US$ 6/execução) |
 | [[wiki/entities/rederive]] | tool | 1 | Skill open-source que treina o dev a defender decisões do próprio código |
 | [[wiki/entities/uber]] | company | 1 | Caso de 5 mil+ skills de agentes avaliadas em escala (dado de segunda mão) |
 | [[wiki/entities/kelviorocha]] | @kelviorocha | 1 | Criador BR de reels de IA — Echo Dot com Claude |

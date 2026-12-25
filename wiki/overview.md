@@ -632,3 +632,8 @@ Fonte: ([[faria-lima-elevator]])
 
 - [[wiki/sources/2026-10-30_tunde-alao-handy-ditado-open-source]] — Handy: app open-source de ditado por voz instalado via Claude e comparado ao WhisperFlow; teste anedótico, nada verificado ([[handy]], [[whisperflow]], [[tunde-alao]], [[ia-local]])
 - Status: 155→156 fontes, 370→374 páginas
+
+## Adições de 2026-12-25 (3)
+
+- [[wiki/sources/2026-10-22_tunde-alao-slash-brag-video-lancamento]] — Slash Brag: skill que gera vídeo de lançamento de 20 s; ~US$ 6 por execução, nada verificado ([[slash-brag]], [[tunde-alao]], [[claude-skills]], [[otimização-de-tokens]])
+- Status: 156→157 fontes, 374→376 páginas

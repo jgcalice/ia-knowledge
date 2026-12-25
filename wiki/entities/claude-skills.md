@@ -3,7 +3,7 @@ title: "Claude Skills"
 type: entity
 category: tool
 tags: [claude, anthropic, skills, agentes-ia, prompt-engineering, marketplace, design, vibecoding]
-source_count: 14
+source_count: 15
 last_updated: 2026-12-24
 ---
 
@@ -181,3 +181,7 @@ Skill de aprendizado atribuída a "Matt PK": gera curso em arquivos individuais 
 ## Auditoria de setup (2026-12-24)
 
 [[2026-12-24_hamza-sghir-auditoria-setup-claude]]: skill supostamente oficial que audita o setup do Claude Code e remove excessos. Alegação do autor, não verificada.
+
+## Slash Brag (2026-10-22)
+
+[[2026-10-22_tunde-alao-slash-brag-video-lancamento]]: skill /brag gera vídeo de lançamento de 20 s (~US$ 6 em tokens). Relato do autor, não verificado.
