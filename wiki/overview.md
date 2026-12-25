@@ -627,3 +627,8 @@ Fonte: ([[faria-lima-elevator]])
 
 - [[wiki/sources/2026-12-08_rick-morty-tech-rederive-entender-projeto-ia]] — Rederive: skill open-source que desafia o dev a explicar as decisões do próprio projeto gerado por IA; ângulo de carreira/entrevista, nada verificado ([[rederive]], [[rick-morty-tech]], [[vibecoding]], [[aprendizado-com-ia]])
 - Status: 154→155 fontes, 367→370 páginas
+
+## Adições de 2026-12-25 (2)
+
+- [[wiki/sources/2026-10-30_tunde-alao-handy-ditado-open-source]] — Handy: app open-source de ditado por voz instalado via Claude e comparado ao WhisperFlow; teste anedótico, nada verificado ([[handy]], [[whisperflow]], [[tunde-alao]], [[ia-local]])
+- Status: 155→156 fontes, 370→374 páginas

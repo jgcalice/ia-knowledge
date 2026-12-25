@@ -3,7 +3,7 @@ title: "Claude / Claude Code"
 type: entity
 category: tool
 tags: [llm, claude, anthropic, claude-code, ia, claude-managed-agents]
-source_count: 52
+source_count: 53
 last_updated: 2026-12-25
 ---
 
@@ -239,3 +239,7 @@ Documentado por [[lucas-garcia-pit]] em [[2026-04-15_lucas-garcia-pit-seguranca-
 ## Rederive (2026-12-08)
 
 [[2026-12-08_rick-morty-tech-rederive-entender-projeto-ia]]: skill [[rederive]] para entender e defender projetos construídos com Claude Code. Não verificado.
+
+## Handy (2026-10-30)
+
+[[2026-10-30_tunde-alao-handy-ditado-open-source]]: Claude Code usado para instalar o app [[handy]] por linguagem natural. Não verificado.

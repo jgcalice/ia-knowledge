@@ -1,6 +1,6 @@
 # index.md — Índice do Wiki IA Knowledge Base
 
-> Atualizado em: 2026-12-25 | Total de páginas: 370 | Fontes ingeridas: 155
+> Atualizado em: 2026-12-25 | Total de páginas: 374 | Fontes ingeridas: 156
 
 ---
 
@@ -163,6 +163,7 @@
 | [[wiki/sources/2026-12-21_bernardo-precht-evals-agentes-uber]] | @Bernardo Precht | 2026-12-21 | Evals: avaliação contínua de agentes como habilidade-chave; caso Uber (5 mil+ skills) |
 | [[wiki/sources/2026-12-24_hamza-sghir-auditoria-setup-claude]] | @Hamza Sghir | 2026-12-24 | Skill gratuita que audita e limpa o setup do Claude Code; "oficial" não verificado |
 | [[wiki/sources/2026-12-08_rick-morty-tech-rederive-entender-projeto-ia]] | @Rick & Morty Tech | 2026-12-08 | Rederive: skill que treina o dev a explicar o projeto gerado por IA; nada verificado |
+| [[wiki/sources/2026-10-30_tunde-alao-handy-ditado-open-source]] | @Tunde Alao | 2026-10-30 | Handy: ditado por voz open-source vs WhisperFlow; nada verificado |
 
 ---
 
@@ -190,7 +191,7 @@
 | [[wiki/concepts/bem-estar-com-ia]] | 2 | Prompts parametrizados substituindo serviços profissionais de fitness — inputs de anamnese → protocolo de nível profissional |
 | [[wiki/concepts/busca-de-emprego-com-ia]] | 9 | Busca de emprego automatizada com Career Ops, ATS, candidaturas personalizadas, preparação para entrevistas, score de compatibilidade 0-100, pipeline completo com cold outreach e follow-up + auto-candidatura em massa via ChatGPT agente (500 vagas) |
 | [[wiki/concepts/seo-com-ia]] | 4 | SEO com IA: quatro abordagens — arquivos técnicos (llms.txt), otimização via GSC, guia oficial Google e engenharia reversa do concorrente #1 (pageaudit.com + ChatGPT) |
-| [[wiki/concepts/ia-local]] | 3 | Execução de LLMs sem nuvem: Ollama + LM Studio, RAM guide, quantização Q4_K_M, API OpenAI-compatível local; 3ª confirmação de Ollama via curadoria de repos GitHub |
+| [[wiki/concepts/ia-local]] | 4 | Execução de LLMs sem nuvem: Ollama + LM Studio, RAM guide, quantização Q4_K_M, API OpenAI-compatível local; 3ª confirmação de Ollama via curadoria de repos GitHub |
 | [[wiki/concepts/viagem-com-ia]] | 2 | Prompts para análise profissional de preços de voos: hidden routes, geo-pricing, fare rules, timing, airline vs OTA |
 
 ---
@@ -208,7 +209,7 @@
 
 | Página | Tipo | Fontes | Descrição |
 |--------|------|--------|-----------|
-| [[wiki/entities/claude-code]] | tool | 52 | LLM da Anthropic — ferramenta central de todas as fontes |
+| [[wiki/entities/claude-code]] | tool | 53 | LLM da Anthropic — ferramenta central de todas as fontes |
 | [[wiki/entities/scroll-world]] | tool | 1 | Skill que gera landing page 3D navegável por scroll a partir de uma marca |
 | [[wiki/entities/gsd]] | tool | 2 | Framework "Get Shit Done": workflow de 5 fases (Discuss/Plan/Execute/Verify/Ship) para spec-driven development |
 | [[wiki/entities/graphify]] | tool | 2 | Skill de grafo de conhecimento para reduzir releitura de arquivos — agora com apoio Y Combinator confirmado |
@@ -302,6 +303,9 @@
 | [[wiki/entities/bernardo-precht]] | @Bernardo Precht | 1 | Criador BR — evals de agentes |
 | [[wiki/entities/hamza-sghir]] | @Hamza Sghir | 1 | Criador — auditoria de setup do Claude |
 | [[wiki/entities/rick-morty-tech]] | @Rick & Morty Tech | 1 | Criador — Rederive para entender projetos de IA |
+| [[wiki/entities/handy]] | tool | 1 | App open-source de ditado por voz (alternativa ao WhisperFlow) |
+| [[wiki/entities/whisperflow]] | tool | 1 | App de ditado usado como referência na comparação com o Handy |
+| [[wiki/entities/tunde-alao]] | @Tunde Alao | 1 | Criador — demo do Handy |
 | [[wiki/entities/rederive]] | tool | 1 | Skill open-source que treina o dev a defender decisões do próprio código |
 | [[wiki/entities/uber]] | company | 1 | Caso de 5 mil+ skills de agentes avaliadas em escala (dado de segunda mão) |
 | [[wiki/entities/kelviorocha]] | @kelviorocha | 1 | Criador BR de reels de IA — Echo Dot com Claude |
