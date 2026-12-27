@@ -3,8 +3,8 @@ title: "Claude Skills"
 type: entity
 category: tool
 tags: [claude, anthropic, skills, agentes-ia, prompt-engineering, marketplace, design, vibecoding]
-source_count: 15
-last_updated: 2026-12-24
+source_count: 17
+last_updated: 2026-12-27
 ---
 
 # Claude Skills
@@ -185,3 +185,10 @@ Skill de aprendizado atribuída a "Matt PK": gera curso em arquivos individuais 
 ## Slash Brag (2026-10-22)
 
 [[2026-10-22_tunde-alao-slash-brag-video-lancamento]]: skill /brag gera vídeo de lançamento de 20 s (~US$ 6 em tokens). Relato do autor, não verificado.
+
+## Catálogos de extensões (2026-12-27)
+
+60 itens (skills, MCPs, subagents) em 10 equipes e uma lista de 25 plugins (5 mostrados).
+
+- [[2026-12-19_matheus-hunoff-100-coisas-instalar-claude]]
+- [[2026-12-26_louis-lee-25-plugins-claude-code]]

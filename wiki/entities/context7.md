@@ -3,8 +3,8 @@ title: "Context7 MCP"
 type: entity
 category: tool
 tags: [mcp, documentação, claude-code, context-window, libraries]
-source_count: 1
-last_updated: 2026-04-29
+source_count: 2
+last_updated: 2026-12-27
 ---
 
 # Context7 MCP
@@ -35,3 +35,9 @@ Documentação de até 8 versões por biblioteca de milhares de libs populares, 
 ## Fontes no wiki
 
 - [[2026-04-27_nate-herk-32-hacks-claude-code]] — hack #32
+
+## Citado em catálogo (2026-12-27)
+
+Listado na equipe de pesquisa.
+
+- [[2026-12-19_matheus-hunoff-100-coisas-instalar-claude]]

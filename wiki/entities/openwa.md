@@ -3,8 +3,8 @@ title: "OpenWA"
 type: entity
 category: tool
 tags: [whatsapp, open-source, self-hosted, api, webhooks, docker, automação]
-source_count: 1
-last_updated: 2026-06-28
+source_count: 2
+last_updated: 2026-12-27
 ---
 
 # OpenWA
@@ -42,3 +42,9 @@ O OpenWA é o primeiro representante no wiki de automação de WhatsApp. Combina
 ## Fontes no wiki
 
 - [[2026-06-14_marc-kaz-openwa-api-whatsapp]] — apresentação inicial por [[marc-kaz]]
+
+## Lote de 2026-12-27
+
+Comparação com o conector atribuído à Meta.
+
+- [[2026-12-26_alexandre-broggio-mcp-whatsapp-meta]]

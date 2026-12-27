@@ -2,8 +2,8 @@
 title: "Finanças com IA"
 type: concept
 tags: [finanças-com-ia, investimentos, análise-financeira, prompt-engineering, llm, trading]
-source_count: 6
-last_updated: 2026-05-17
+source_count: 7
+last_updated: 2026-12-27
 ---
 
 # Finanças com IA
@@ -191,3 +191,9 @@ Domínio com 6 fontes. Seis ângulos distintos: análise financeira instituciona
 - [[2026-05-08_ai-fied-munger-5-prompts]] — prompt DIY de análise de ações com template ROLE/TASK/STEPS/RULES/OUTPUT + primeiro prompt de planejamento fiscal do wiki
 - [[2026-05-01_artificial-intelligence-business-analise-acoes]] — 10 prompts sequenciais para análise institucional completa: Kickoff → Earnings → Bull/Bear → Forensic → Valuation → Comparison → Summary → Stress Test → Quality
 - [[2026-04-14_roman-khaneichuk-claude-portfolio]] — Claude como gestor autônomo: $50K, 30 agentes bull/bear, portfólio de 15 ações, execução automática via Autopilot (sem supervisão humana)
+
+## Finanças pessoais em 10 prompts (2026-12-27)
+
+Primeira cobertura de finanças do dia a dia: dívidas, gastos, poupança, negociação salarial e painel pessoal.
+
+- [[2026-12-26_technology-10-prompts-financas-claude]]

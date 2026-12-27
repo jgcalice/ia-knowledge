@@ -2,8 +2,8 @@
 title: "Bem-estar e Fitness com IA"
 type: concept
 tags: [fitness, bem-estar, personalização, prompt-engineering, saúde]
-source_count: 2
-last_updated: 2026-11-07
+source_count: 3
+last_updated: 2026-12-27
 ---
 
 # Bem-estar e Fitness com IA
@@ -64,3 +64,9 @@ A lógica de "inputs profissionais → outputs profissionais via LLM" não é ex
 
 - [[2026-04-14_arising-ai-fitness-7-prompts]] — 7 prompts para fitness pessoal; lançamento do conceito no wiki
 - [[2026-11-05_igor-henrique-app-academia-gratuito-github]] — app de academia open source com treinador de IA, hospedagem própria e 5 mil+ exercícios; variante "produto pronto" em vez de prompts
+
+## openGym (2026-12-27)
+
+[[opengym]]: provável nome do app já registrado em novembro.
+
+- [[2026-12-26_lucas-valente-opengym-app-treino]]

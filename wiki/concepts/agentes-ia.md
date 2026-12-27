@@ -2,8 +2,8 @@
 title: "Agentes de IA"
 type: concept
 tags: [agentes-ia, claude-code, automação, multi-agent, subagentes, tokens, ia-empresarial, claude-managed-agents, agent-teams, git-worktrees, hooks, plugins, skills, comportamento-default]
-source_count: 37
-last_updated: 2026-12-25
+source_count: 39
+last_updated: 2026-12-27
 ---
 
 # Agentes de IA
@@ -461,3 +461,10 @@ Agentes e skills em produção precisam de avaliação contínua para melhorar; 
 ### Agente que liga (2026-12-25)
 
 [[2026-12-25_rafael-valdes-brites-claude-liga-celular-bland]]: via [[bland]], o agente faz chamadas reais — espera em filas, reserva mesas e liga ao usuário quando trava numa tarefa longa (human-in-the-loop por voz). Não verificado.
+
+## Extensões e canais para agentes (2026-12-27)
+
+Subagents e MCPs organizados por função; conector do WhatsApp Business atribuído à Meta.
+
+- [[2026-12-19_matheus-hunoff-100-coisas-instalar-claude]]
+- [[2026-12-26_alexandre-broggio-mcp-whatsapp-meta]]

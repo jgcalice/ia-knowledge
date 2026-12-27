@@ -2,8 +2,8 @@
 title: "Otimização de Tokens no Claude"
 type: concept
 tags: [tokens, otimização, claude, pdf, markdown, contexto, modelo, sessão, context-rot, mcp, api, y-combinator]
-source_count: 16
-last_updated: 2026-12-24
+source_count: 17
+last_updated: 2026-12-27
 ---
 
 # Otimização de Tokens no Claude
@@ -220,3 +220,9 @@ A camada de orquestração [[ruflo]] (`ruvnet/ruflo`) implementa automaticamente
 ## Custo de skill de vídeo (2026-10-22)
 
 [[2026-10-22_tunde-alao-slash-brag-video-lancamento]]: uma execução de [[slash-brag]] consumiu ~61 mil tokens de saída (~US$ 6) — exemplo de skill cara por uso.
+
+## Menos código, menos tokens (2026-12-27)
+
+[[ponytail]] apresentado como forma de fazer o limite durar mais.
+
+- [[2026-12-26_louis-lee-25-plugins-claude-code]]

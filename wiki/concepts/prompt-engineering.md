@@ -2,8 +2,8 @@
 title: "Prompt Engineering"
 type: concept
 tags: [prompt-engineering, prompts, llm, claude, técnicas, plan-mode, self-checking, custom-instructions, image-generation, negative-prompt]
-source_count: 45
-last_updated: 2026-11-14
+source_count: 46
+last_updated: 2026-12-27
 ---
 
 # Prompt Engineering
@@ -423,3 +423,9 @@ Extensão do padrão "Output Constraints" aplicada ao **registro emocional**, n�
 ## Prompts com restrição de aprovação (2026-11-09)
 
 [[2026-11-09_harish-bhatt-7-prompts-wifi-claude]]: 7 prompts de diagnóstico de rede para Claude Desktop, cada um terminando com "não altere/não envie sem minha aprovação" e usando placeholders como `[X Mbps]`. Padrão human-in-the-loop para prompts agênticos.
+
+## Lote de 2026-12-27
+
+10 prompts de finanças com campos entre colchetes para dados reais.
+
+- [[2026-12-26_technology-10-prompts-financas-claude]]

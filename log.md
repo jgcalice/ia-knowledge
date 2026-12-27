@@ -607,3 +607,29 @@ Fonte: `2026-10-22_tunde_alao_Dezc4qeimex.md`. Páginas criadas: wiki/sources/20
 ## [2026-12-25] ingest | Claude agora liga para o seu celular via Bland — @Rafael Valdes Brites
 
 Fonte: `2026-12-25_rafael_valdes_brites_DhXuV5ch5jd.md`. Páginas criadas: wiki/sources/2026-12-25_rafael-valdes-brites-claude-liga-celular-bland.md, entities/bland.md, entities/rafael-valdes-brites.md. Atualizado: entities/claude-code.md (54→55), concepts/agentes-ia.md (36→37), overview.md (157→158 fontes, 376→379 páginas), index.md. Nota: linha de instalação, custos, limites e riscos de privacidade não verificados; "Blend" na transcrição = Bland.
+
+## [2026-12-27] ingest | 100 coisas que você precisa instalar no Claude — @Matheus Hunoff
+
+Fonte: `2026-12-19_matheushunoff_DhJWjqMIyMH.md` (capturada na nuvem a partir do link, salva em `posts/`). Página: wiki/sources/2026-12-19_matheus-hunoff-100-coisas-instalar-claude.md. Nota: alegações do autor não verificadas.
+
+## [2026-12-27] ingest | 10 prompts para organizar as finanças com Claude em um fim de semana — @Technology
+
+Fonte: `2026-12-26_technology_DhbWOAhG0v6.md` (capturada na nuvem a partir do link, salva em `posts/`). Página: wiki/sources/2026-12-26_technology-10-prompts-financas-claude.md. Nota: alegações do autor não verificadas.
+
+## [2026-12-27] ingest | Voice Studio: alternativa local e open source ao ElevenLabs — @itstundeanthony
+
+Fonte: `2026-10-23_itstundeanthony_De1zlGniBQp.md` (capturada na nuvem a partir do link, salva em `posts/`). Página: wiki/sources/2026-10-23_tunde-anthony-voice-studio-local.md. Nota: alegações do autor não verificadas.
+
+## [2026-12-27] ingest | MCP do WhatsApp Business da Meta no Claude — @Alexandre Broggio
+
+Fonte: `2026-12-26_alexandrebroggio_DhbKZsDBMr_.md` (capturada na nuvem a partir do link, salva em `posts/`). Página: wiki/sources/2026-12-26_alexandre-broggio-mcp-whatsapp-meta.md. Nota: alegações do autor não verificadas.
+
+## [2026-12-27] ingest | 25 plugins gratuitos para o Claude Code (5 mostrados) — @Louis Lee (@louis_rlee)
+
+Fonte: `2026-12-26_louis_rlee_DhapyP4gqHL.md` (capturada na nuvem a partir do link, salva em `posts/`). Página: wiki/sources/2026-12-26_louis-lee-25-plugins-claude-code.md. Nota: alegações do autor não verificadas.
+
+## [2026-12-27] ingest | openGym: app de academia gratuito e open source — @Lucas Valente (@lucasvalente.ia)
+
+Fonte: `2026-12-26_lucasvalente.ia_DhZOTnpt53I.md` (capturada na nuvem a partir do link, salva em `posts/`). Página: wiki/sources/2026-12-26_lucas-valente-opengym-app-treino.md. Nota: alegações do autor não verificadas.
+
+Do lote de 2026-12-27: entidades criadas: matheus-hunoff, technology, itstundeanthony, alexandre-broggio, louis-rlee, lucas-valente, voice-studio, whatsapp-mcp, opengym, ponytail, agent-reach. Totais: 164 fontes, 396 páginas.

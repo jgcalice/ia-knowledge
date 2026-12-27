@@ -1,8 +1,8 @@
 ---
 title: "Overview — IA Knowledge Base"
 type: overview
-last_updated: 2026-12-19
-source_count: 155
+last_updated: 2026-12-27
+source_count: 164
 
 ---
 
@@ -642,3 +642,13 @@ Fonte: ([[faria-lima-elevator]])
 
 - [[wiki/sources/2026-12-25_rafael-valdes-brites-claude-liga-celular-bland]] — Claude Code com número de telefone via Bland: liga ao usuário, espera em filas, reserva mesas; integração de terceiros, nada verificado ([[bland]], [[rafael-valdes-brites]], [[claude-code]], [[agentes-ia]])
 - Status: 157→158 fontes, 376→379 páginas
+
+## Adições de 2026-12-27
+
+- [[wiki/sources/2026-12-19_matheus-hunoff-100-coisas-instalar-claude]] — Carrossel com 10 "equipes" de 6 ferramentas (skills, MCPs e subagents) para o Claude; mostra 60 das 100 prometidas.
+- [[wiki/sources/2026-12-26_technology-10-prompts-financas-claude]] — Dez prompts parametrizados de finanças pessoais: renda, dívidas, gastos, negociação salarial, poupança, renda extra, painel e mentalidade.
+- [[wiki/sources/2026-10-23_tunde-anthony-voice-studio-local]] — App gratuito que roda no próprio computador para clonar voz, dublar e transcrever, instalado colando um prompt no Claude Code.
+- [[wiki/sources/2026-12-26_alexandre-broggio-mcp-whatsapp-meta]] — Segundo o autor, a Meta liberou um MCP oficial do WhatsApp Business que se conecta ao Claude como conector personalizado.
+- [[wiki/sources/2026-12-26_louis-lee-25-plugins-claude-code]] — Cinco plugins do GitHub para o Claude Code: código mais curto, visual menos genérico, revisão de plano, leitura da web e recomendação de setup.
+- [[wiki/sources/2026-12-26_lucas-valente-opengym-app-treino]] — App de treino gratuito e de código aberto, com mais de 5 mil exercícios e treinador com IA; o autor diz que a licença permite uso comercial.
+- Status: 158→164 fontes, 379→396 páginas

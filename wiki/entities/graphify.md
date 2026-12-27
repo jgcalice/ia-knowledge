@@ -3,8 +3,8 @@ title: "Graphify"
 type: entity
 category: tool
 tags: [claude-code, tokens, knowledge-graph, skill, otimização, obsidian, y-combinator]
-source_count: 2
-last_updated: 2026-08-26
+source_count: 3
+last_updated: 2026-12-27
 ---
 
 # Graphify
@@ -54,3 +54,9 @@ Padrão recomendado para instruir o Claude a usar o grafo:
 
 - [[2026-04-12_graphify-memoria-infinita-claude]]
 - [[2026-08-26_neeraj-chemburkar-10-skills-claude]]
+
+## Lote de 2026-12-27
+
+Citado no catálogo de ferramentas.
+
+- [[2026-12-19_matheus-hunoff-100-coisas-instalar-claude]]

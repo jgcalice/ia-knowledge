@@ -3,8 +3,8 @@ title: "Claude / Claude Code"
 type: entity
 category: tool
 tags: [llm, claude, anthropic, claude-code, ia, claude-managed-agents]
-source_count: 55
-last_updated: 2026-12-25
+source_count: 60
+last_updated: 2026-12-27
 ---
 
 # Claude / Claude Code
@@ -251,3 +251,13 @@ Documentado por [[lucas-garcia-pit]] em [[2026-04-15_lucas-garcia-pit-seguranca-
 ## Chamadas telefônicas via Bland (2026-12-25)
 
 [[2026-12-25_rafael-valdes-brites-claude-liga-celular-bland]]: integração com a [[bland]] para o Claude ligar ao celular do usuário, esperar em filas e reservar mesas. Integração de terceiros, não verificada.
+
+## Catálogos, finanças e conectores (2026-12-27)
+
+Catálogo de 60 extensões, prompts de finanças pessoais, instalação de app de voz, conector do WhatsApp e 5 plugins. Nada verificado.
+
+- [[2026-12-19_matheus-hunoff-100-coisas-instalar-claude]]
+- [[2026-12-26_technology-10-prompts-financas-claude]]
+- [[2026-10-23_tunde-anthony-voice-studio-local]]
+- [[2026-12-26_alexandre-broggio-mcp-whatsapp-meta]]
+- [[2026-12-26_louis-lee-25-plugins-claude-code]]

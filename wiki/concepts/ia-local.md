@@ -2,8 +2,8 @@
 title: "IA Local — Execução de LLMs sem Nuvem"
 type: concept
 tags: [ia-local, ollama, lm-studio, open-source, ferramentas-ia, custo-zero, quantização, llm]
-source_count: 4
-last_updated: 2026-12-25
+source_count: 5
+last_updated: 2026-12-27
 ---
 
 # IA Local — Execução de LLMs sem Nuvem
@@ -76,3 +76,9 @@ Ver também [[otimização-de-tokens]]: IA local elimina custo de tokens complet
 - [[2026-05-21_harish-bhatt-repos-ilegais]] — Ollama mencionado como substituto da OpenAI API ($500/mês → $0) para devs; framing "destroem $50B em receita corporativa"
 - [[2026-08-30_wesley-lemes-repos-github-economia]] — 3ª confirmação: "roda Llama, Mistral e DeepSeek na sua máquina com um comando, sem conta de API e sem limite de requisição"
 - [[2026-10-30_tunde-alao-handy-ditado-open-source]] — [[handy]], app de ditado open-source no lugar do WhisperFlow; execução local não confirmada na fonte
+
+## Voz local (2026-12-27)
+
+[[voice-studio]]: clonagem e dublagem de voz no próprio computador.
+
+- [[2026-10-23_tunde-anthony-voice-studio-local]]

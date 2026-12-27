@@ -1,6 +1,6 @@
 # index.md — Índice do Wiki IA Knowledge Base
 
-> Atualizado em: 2026-12-25 | Total de páginas: 379 | Fontes ingeridas: 158
+> Atualizado em: 2026-12-27 | Total de páginas: 396 | Fontes ingeridas: 164
 
 ---
 
@@ -166,6 +166,12 @@
 | [[wiki/sources/2026-10-30_tunde-alao-handy-ditado-open-source]] | @Tunde Alao | 2026-10-30 | Handy: ditado por voz open-source vs WhisperFlow; nada verificado |
 | [[wiki/sources/2026-10-22_tunde-alao-slash-brag-video-lancamento]] | @Tunde Alao | 2026-10-22 | Slash Brag: skill gera vídeo de lançamento de 20 s; ~10 min e ~US$ 6 em tokens; nada verificado |
 | [[wiki/sources/2026-12-25_rafael-valdes-brites-claude-liga-celular-bland]] | @Rafael Valdes Brites | 2026-12-25 | Claude liga ao celular via Bland: esperas, reservas e aviso ao travar; nada verificado |
+| [[wiki/sources/2026-12-19_matheus-hunoff-100-coisas-instalar-claude]] | @Matheus Hunoff | 2026-12-19 | 100 coisas que você precisa instalar no Claude |
+| [[wiki/sources/2026-12-26_technology-10-prompts-financas-claude]] | @Technology | 2026-12-26 | 10 prompts para organizar as finanças com Claude em um fim de semana |
+| [[wiki/sources/2026-10-23_tunde-anthony-voice-studio-local]] | @itstundeanthony | 2026-10-23 | Voice Studio: alternativa local e open source ao ElevenLabs |
+| [[wiki/sources/2026-12-26_alexandre-broggio-mcp-whatsapp-meta]] | @Alexandre Broggio | 2026-12-26 | MCP do WhatsApp Business da Meta no Claude |
+| [[wiki/sources/2026-12-26_louis-lee-25-plugins-claude-code]] | @Louis Lee | 2026-12-26 | 25 plugins gratuitos para o Claude Code (5 mostrados) |
+| [[wiki/sources/2026-12-26_lucas-valente-opengym-app-treino]] | @Lucas Valente | 2026-12-26 | openGym: app de academia gratuito e open source |
 
 ---
 
@@ -175,25 +181,25 @@
 |--------|--------|-----------|
 | [[wiki/concepts/evals-de-agentes]] | 1 | Avaliação contínua de agentes e skills em loop de melhoria |
 | [[wiki/concepts/geração-de-leads-com-ia]] | 9 | Uso de LLMs + scraping para prospecção B2B automatizada |
-| [[wiki/concepts/otimização-de-tokens]] | 16 | Técnicas para reduzir consumo de tokens no Claude; graphify agora com apoio Y Combinator confirmado |
-| [[wiki/concepts/prompt-engineering]] | 44 | Padrões de estruturação + palavras-gatilho + Claude Skills + "Act like a senior engineer" + substitutos de serviços profissionais (fitness, voos, finanças) + STAR como instrução explícita + Custom Instructions como modo persistente + prompts de geração de imagem com negative prompts + constraints de tom emocional + 20 códigos "/" com foco em anti-alucinação e portabilidade entre modelos |
+| [[wiki/concepts/otimização-de-tokens]] | 17 | Técnicas para reduzir consumo de tokens no Claude; graphify agora com apoio Y Combinator confirmado |
+| [[wiki/concepts/prompt-engineering]] | 45 | Padrões de estruturação + palavras-gatilho + Claude Skills + "Act like a senior engineer" + substitutos de serviços profissionais (fitness, voos, finanças) + STAR como instrução explícita + Custom Instructions como modo persistente + prompts de geração de imagem com negative prompts + constraints de tom emocional + 20 códigos "/" com foco em anti-alucinação e portabilidade entre modelos |
 | [[wiki/concepts/carreira-com-ia]] | 24 | IA para aceleração de carreira, LinkedIn, renda, produtos próprios, performance em entrevistas e personal brand na era do headshot comoditizado + pipeline completo de 7 fases (cold outreach + follow-up) + auto-candidatura em massa (500 vagas com ChatGPT agente) |
 | [[wiki/concepts/design-de-estilo-de-vida]] | 6 | Frameworks Tim Ferriss (DEAL, 2 fontes), Naval Ravikant e Dan Koe aplicados com Claude |
-| [[wiki/concepts/agentes-ia]] | 35 | Arquitetura de agentes, multi-agent, delegação, AIaaS e Claude Skills; 20 agentes em paralelo + MCP como camada de conexão + Agent Browser (automação de Chrome) + pipeline multi-agente de gestão de conteúdo (Postiz) + CamoFox confirmado para extração de leads sem bloqueio + OpenWA como canal de comunicação bidirecional via WhatsApp para agentes + conflito de atenção entre skills concorrentes + integração cross-lab OpenAI/Anthropic (codex-plugin-cc) + mecânica interna do GSD + Langflow (builder visual) e awesome-mcp-servers (catálogo de MCPs) |
-| [[wiki/concepts/estratégia-de-negócios-com-ia]] | 47 | 12 confirmações do padrão repos open-source (inclui CRM/Salesforce, WhatsApp/OpenWA, voz/TTS, scraping vs. Apify e meta-listas/catálogos de descoberta) + 16 arquétipos de negócio com IA (consultoria, infoproduto, mini web app, AI agency, white-label SaaS, Amazon KDP, custo zero, AI side-hustle, Startup AI-Native YC, landing page 3D, vídeo vertical automático) + stack para criadores de conteúdo + Postiz (distribuição cross-platform) + Founder Thinking Mode + YC Request for Startups 2026 (mapa de setores: agro, saúde, defesa, espaço, hardware) + ⚠️ hype de "GPT-6 Astra" (modelo não verificável) como isca de marketing + funil de 5 ferramentas GMB Optimization Agency (GS Location Changer, Google Maps, Loom, Search Atlas, Stripe) |
+| [[wiki/concepts/agentes-ia]] | 37 | Arquitetura de agentes, multi-agent, delegação, AIaaS e Claude Skills; 20 agentes em paralelo + MCP como camada de conexão + Agent Browser (automação de Chrome) + pipeline multi-agente de gestão de conteúdo (Postiz) + CamoFox confirmado para extração de leads sem bloqueio + OpenWA como canal de comunicação bidirecional via WhatsApp para agentes + conflito de atenção entre skills concorrentes + integração cross-lab OpenAI/Anthropic (codex-plugin-cc) + mecânica interna do GSD + Langflow (builder visual) e awesome-mcp-servers (catálogo de MCPs) |
+| [[wiki/concepts/estratégia-de-negócios-com-ia]] | 48 | 12 confirmações do padrão repos open-source (inclui CRM/Salesforce, WhatsApp/OpenWA, voz/TTS, scraping vs. Apify e meta-listas/catálogos de descoberta) + 16 arquétipos de negócio com IA (consultoria, infoproduto, mini web app, AI agency, white-label SaaS, Amazon KDP, custo zero, AI side-hustle, Startup AI-Native YC, landing page 3D, vídeo vertical automático) + stack para criadores de conteúdo + Postiz (distribuição cross-platform) + Founder Thinking Mode + YC Request for Startups 2026 (mapa de setores: agro, saúde, defesa, espaço, hardware) + ⚠️ hype de "GPT-6 Astra" (modelo não verificável) como isca de marketing + funil de 5 ferramentas GMB Optimization Agency (GS Location Changer, Google Maps, Loom, Search Atlas, Stripe) |
 | [[wiki/concepts/aprendizado-com-ia]] | 7 | Claude como tutor + curadoria de cursos e YouTubers |
-| [[wiki/concepts/segurança-com-ia]] | 14 | Segurança no desenvolvimento de apps com LLMs + OSINT/privacidade + Shadow AI/governança + auditoria red team para vibecoding + remoção ativa de pegada digital + checklist jurídico-técnica pré-lançamento (GDPR/CCPA, RLS, OWASP) + segurança front-end (env vars, LocalStorage, cookies HTTP-only, CORS/CSP) |
-| [[wiki/concepts/vibecoding]] | 7 | Desenvolvimento acelerado com LLMs: produtividade vs risco de segurança; abordagens preventiva (back-end), detective, jurídico-técnica (pré-lançamento) e front-end específica; stack de ferramentas para vibe coders iOS (ShadCN, 10X, 21st Dev), web (Watermelon UI, Motion Primitives, Menace, Hyke) e stack nativo Claude Skills + MCP para sites (Figma, Playwright) |
+| [[wiki/concepts/segurança-com-ia]] | 17 | Segurança no desenvolvimento de apps com LLMs + OSINT/privacidade + Shadow AI/governança + auditoria red team para vibecoding + remoção ativa de pegada digital + checklist jurídico-técnica pré-lançamento (GDPR/CCPA, RLS, OWASP) + segurança front-end (env vars, LocalStorage, cookies HTTP-only, CORS/CSP) |
+| [[wiki/concepts/vibecoding]] | 8 | Desenvolvimento acelerado com LLMs: produtividade vs risco de segurança; abordagens preventiva (back-end), detective, jurídico-técnica (pré-lançamento) e front-end específica; stack de ferramentas para vibe coders iOS (ShadCN, 10X, 21st Dev), web (Watermelon UI, Motion Primitives, Menace, Hyke) e stack nativo Claude Skills + MCP para sites (Figma, Playwright) |
 | [[wiki/concepts/adoção-empresarial-de-ia]] | 2 | Playbook empresarial: 11 capítulos sobre como organizações passam de piloto a ROI real + contraste com YC Playbook (greenfield vs. incumbente) |
 | [[wiki/concepts/dados-como-moat]] | 1 | Dados proprietários como vantagem competitiva durável; 47% das empresas explicitamente o citam como moat |
 | [[wiki/concepts/escolha-de-modelo-fundacional]] | 1 | Comoditização parcial (42% commodity); multi-model + abstraction layer como vantagem |
 | [[wiki/concepts/mudança-organizacional-com-ia]] | 1 | Change management como 35% da resistência; sponsorship continuado através da falha; iteração em 100% dos sucessos |
 | [[wiki/concepts/produtividade-e-emprego-com-ia]] | 1 | 45% reduzem headcount; 55% redeployment ou hiring avoided; "canários" em workers 22-25 expostos |
-| [[wiki/concepts/finanças-com-ia]] | 6 | Análise de investimentos de nível institucional com LLMs — 6 ângulos: ROLE institucional, riqueza individual, screening funil, DIY estruturado, pipeline sequencial completo, gestor autônomo com dinheiro real |
-| [[wiki/concepts/bem-estar-com-ia]] | 2 | Prompts parametrizados substituindo serviços profissionais de fitness — inputs de anamnese → protocolo de nível profissional |
+| [[wiki/concepts/finanças-com-ia]] | 7 | Análise de investimentos de nível institucional com LLMs — 6 ângulos: ROLE institucional, riqueza individual, screening funil, DIY estruturado, pipeline sequencial completo, gestor autônomo com dinheiro real |
+| [[wiki/concepts/bem-estar-com-ia]] | 3 | Prompts parametrizados substituindo serviços profissionais de fitness — inputs de anamnese → protocolo de nível profissional |
 | [[wiki/concepts/busca-de-emprego-com-ia]] | 9 | Busca de emprego automatizada com Career Ops, ATS, candidaturas personalizadas, preparação para entrevistas, score de compatibilidade 0-100, pipeline completo com cold outreach e follow-up + auto-candidatura em massa via ChatGPT agente (500 vagas) |
 | [[wiki/concepts/seo-com-ia]] | 4 | SEO com IA: quatro abordagens — arquivos técnicos (llms.txt), otimização via GSC, guia oficial Google e engenharia reversa do concorrente #1 (pageaudit.com + ChatGPT) |
-| [[wiki/concepts/ia-local]] | 4 | Execução de LLMs sem nuvem: Ollama + LM Studio, RAM guide, quantização Q4_K_M, API OpenAI-compatível local; 3ª confirmação de Ollama via curadoria de repos GitHub |
+| [[wiki/concepts/ia-local]] | 5 | Execução de LLMs sem nuvem: Ollama + LM Studio, RAM guide, quantização Q4_K_M, API OpenAI-compatível local; 3ª confirmação de Ollama via curadoria de repos GitHub |
 | [[wiki/concepts/viagem-com-ia]] | 2 | Prompts para análise profissional de preços de voos: hidden routes, geo-pricing, fare rules, timing, airline vs OTA |
 
 ---
@@ -211,6 +217,11 @@
 
 | Página | Tipo | Fontes | Descrição |
 |--------|------|--------|-----------|
+| [[wiki/entities/voice-studio]] | Voice Studio | 1 | Voice Studio — voz, ia-local, open-source |
+| [[wiki/entities/whatsapp-mcp]] | MCP do WhatsApp Business (Meta) | 1 | MCP do WhatsApp Business (Meta) — mcp, whatsapp, automação |
+| [[wiki/entities/opengym]] | openGym | 1 | App de treino de código aberto com treinador de IA e hospedagem própria |
+| [[wiki/entities/ponytail]] | Ponytail | 2 | Ponytail — claude-code, skills, tokens |
+| [[wiki/entities/agent-reach]] | Agent Reach | 2 | Agent Reach — claude-code, pesquisa |
 | [[wiki/entities/claude-code]] | tool | 53 | LLM da Anthropic — ferramenta central de todas as fontes |
 | [[wiki/entities/scroll-world]] | tool | 1 | Skill que gera landing page 3D navegável por scroll a partir de uma marca |
 | [[wiki/entities/gsd]] | tool | 2 | Framework "Get Shit Done": workflow de 5 fases (Discuss/Plan/Execute/Verify/Ship) para spec-driven development |
@@ -272,6 +283,9 @@
 
 | Página | Handle | Fontes | Foco |
 |--------|--------|--------|------|
+| [[wiki/entities/matheus-hunoff]] | @Matheus Hunoff | 1 | Criador brasileiro que cataloga ferramentas para o Claude e distribui guias por direct. |
+| [[wiki/entities/alexandre-broggio]] | @Alexandre Broggio | 1 | Criador brasileiro com dicas de IA para gestores de tráfego. |
+| [[wiki/entities/lucas-valente]] | @Lucas Valente | 1 | Criador brasileiro (@lucasvalente.ia) de reels sobre ferramentas de IA. |
 | [[wiki/entities/lucas-garcia-pit]] | @Lucas Garcia Pit | 2 | IA & Negócios, leads + segurança com Claude Code |
 | [[wiki/entities/hudson-brendon]] | @Hudson Brendon | 1 | Automação com IA para negócios, prospecção B2B |
 | [[wiki/entities/bruno-souza]] | @real_bruno_souza | 2 | LinkedIn + IA, negócios com implementação de IA; sistema de 5 passos para AI Side-Hustle |
@@ -403,6 +417,9 @@
 
 | Página | Handle | Fontes | Foco |
 |--------|--------|--------|------|
+| [[wiki/entities/technology]] | @Technology | 1 | Perfil em inglês de carrosséis sobre tecnologia |
+| [[wiki/entities/itstundeanthony]] | @itstundeanthony | 1 | Criador em inglês que testa ferramentas de IA em reels. |
+| [[wiki/entities/louis-rlee]] | @Louis Lee (@louis_rlee) | 1 | Criador em inglês de listas de plugins para o Claude Code. |
 | [[wiki/entities/bert-no-chase]] | @Bert \| No-Chase Swing Trading for 9-5s | 1 | Trader e educador de swing trading — pipeline de 3 prompts IA para screening de ações |
 | [[wiki/entities/prakash-kumar]] | @Prakash Kumar (@startup.snack) | 1 | Founder Thinking Mode: Custom Instructions como co-fundador permanente no Claude |
 | [[wiki/entities/duncan-rogoff]] | @Duncan Rogoff \| AI for Personal Brands | 1 | Criador Internacional — Ruflo como camada de orquestração para Claude Code |

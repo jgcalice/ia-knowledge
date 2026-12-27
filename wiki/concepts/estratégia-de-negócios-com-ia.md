@@ -2,8 +2,8 @@
 title: "Estratégia de Negócios com IA"
 type: concept
 tags: [negócios, estratégia, claude, prompt-engineering, mercado, founders, distribuição, seo, reddit, google-maps, seo-local, one-person-business, dan-koe, lovable, quepo, outreach, amazon, e-commerce, amazon-kdp, topical-authority, low-content-products, open-source, custo-zero, criação-de-conteúdo, y-combinator, startups, ia-nativa, custom-instructions, founder-mode, crm, whatsapp, scraping, voz]
-source_count: 47
-last_updated: 2026-12-17
+source_count: 48
+last_updated: 2026-12-27
 ---
 
 # Estratégia de Negócios com IA
@@ -692,3 +692,9 @@ Reel curto (69s) no mesmo template consolidado — "N repos GitHub substituem Sa
 - [[2026-06-01_cooper-simson-7-repos-substituem-saas]]
 - [[2026-06-07_stics-ai-10-repos-renda-passiva]]
 - [[2026-12-10_livros-de-colorir-kdp-chatgpt-capafy]]
+
+## Negócio sobre código aberto (2026-12-27)
+
+Revender um app open source, se a licença permitir.
+
+- [[2026-12-26_lucas-valente-opengym-app-treino]]
