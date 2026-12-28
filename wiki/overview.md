@@ -2,7 +2,7 @@
 title: "Overview — IA Knowledge Base"
 type: overview
 last_updated: 2026-12-28
-source_count: 165
+source_count: 166
 
 ---
 
@@ -657,3 +657,5 @@ Fonte: ([[faria-lima-elevator]])
 
 - [[wiki/sources/2026-12-23_nic-mauro-metodo-viral-mckeaveney-claude]] — método de vídeos curtos com o Claude como revisor (curso de 12 módulos; o autor é cofundador do [[virlo]])
 - Status: 164→165 fontes, 396→400 páginas
+- [[wiki/sources/2026-12-25_curso-stanford-engenharia-de-agentes-cs329z]] — curso aberto de Stanford sobre agentes, conferido na página oficial
+- Status: 165→166 fontes, 400→402 páginas

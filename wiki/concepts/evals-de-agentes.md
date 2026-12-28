@@ -2,8 +2,8 @@
 title: "Evals de Agentes"
 type: concept
 tags: [llm, automação, claude, ferramentas-ia, agentes-ia]
-source_count: 1
-last_updated: 2026-12-21
+source_count: 2
+last_updated: 2026-12-28
 ---
 
 # Evals de Agentes
@@ -22,3 +22,7 @@ Fonte única e promocional ([[2026-12-21_bernardo-precht-evals-agentes-uber]]); 
 
 ## Relacionados
 [[agentes-ia]], [[claude-skills]], [[bernardo-precht]]
+
+## Curso de Stanford CS329Z (2026-12)
+
+Aulas abertas sobre construção de agentes, de RAG e ferramentas até avaliação e segurança. Ver [[2026-12-25_curso-stanford-engenharia-de-agentes-cs329z]].

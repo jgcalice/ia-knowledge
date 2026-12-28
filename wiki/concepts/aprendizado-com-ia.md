@@ -2,8 +2,8 @@
 title: "Aprendizado com IA"
 type: concept
 tags: [aprendizado, claude, educação, cursos, certificação]
-source_count: 7
-last_updated: 2026-12-25
+source_count: 8
+last_updated: 2026-12-28
 ---
 
 # Aprendizado com IA
@@ -65,3 +65,7 @@ Padrão distinto do Prompt 1 de [[evolving-ai]] (tutor que ensina conteúdo): aq
 - [[2026-11-01_gustavo-cerqueira-skill-teach-matt-pk]]
 - [[2026-11-27_nem-blagojevic-trilha-ai-engineer-sem-mestrado]]
 - [[2026-12-08_rick-morty-tech-rederive-entender-projeto-ia]] — Rederive: skill que treina o dev a explicar o código gerado por IA (entrevistas técnicas)
+
+## Curso de Stanford CS329Z (2026-12)
+
+Aulas abertas sobre construção de agentes, de RAG e ferramentas até avaliação e segurança. Ver [[2026-12-25_curso-stanford-engenharia-de-agentes-cs329z]].

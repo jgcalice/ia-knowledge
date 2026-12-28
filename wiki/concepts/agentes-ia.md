@@ -2,8 +2,8 @@
 title: "Agentes de IA"
 type: concept
 tags: [agentes-ia, claude-code, automação, multi-agent, subagentes, tokens, ia-empresarial, claude-managed-agents, agent-teams, git-worktrees, hooks, plugins, skills, comportamento-default]
-source_count: 39
-last_updated: 2026-12-27
+source_count: 40
+last_updated: 2026-12-28
 ---
 
 # Agentes de IA
@@ -468,3 +468,7 @@ Subagents e MCPs organizados por função; conector do WhatsApp Business atribu�
 
 - [[2026-12-19_matheus-hunoff-100-coisas-instalar-claude]]
 - [[2026-12-26_alexandre-broggio-mcp-whatsapp-meta]]
+
+## Curso de Stanford CS329Z (2026-12)
+
+Aulas abertas sobre construção de agentes, de RAG e ferramentas até avaliação e segurança. Ver [[2026-12-25_curso-stanford-engenharia-de-agentes-cs329z]].

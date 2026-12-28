@@ -641,3 +641,7 @@ Fonte: `2026-12-23_Nicmauro_2135770157330919452.md` (link do X). Captura parcial
 ## [2026-12-28] ingest | 1M seguidores no Instagram com Claude, curso completado por gravação de tela — @Nicmauro
 
 Atualiza a entrada anterior (captura parcial). Lido o artigo inteiro em uma gravação de tela; prompts resumidos porque as linhas saem cortadas na tela. Nova entidade: virlo. Totais: 165 fontes, 400 páginas.
+
+## [2026-12-28] ingest | Curso gratuito de Stanford sobre engenharia de agentes de IA (CS329Z) — @orodrigospinola
+
+Fonte: `2026-12-25_orodrigospinola_DhYLNhqOfRD.md` (link de reel). Curso conferido em cs329z.stanford.edu. Totais: 166 fontes, 402 páginas.
