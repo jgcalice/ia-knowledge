@@ -1,6 +1,6 @@
 # index.md — Índice do Wiki IA Knowledge Base
 
-> Atualizado em: 2026-12-28 | Total de páginas: 399 | Fontes ingeridas: 165
+> Atualizado em: 2026-12-28 | Total de páginas: 400 | Fontes ingeridas: 165
 
 ---
 
@@ -172,7 +172,7 @@
 | [[wiki/sources/2026-12-26_alexandre-broggio-mcp-whatsapp-meta]] | @Alexandre Broggio | 2026-12-26 | MCP do WhatsApp Business da Meta no Claude |
 | [[wiki/sources/2026-12-26_louis-lee-25-plugins-claude-code]] | @Louis Lee | 2026-12-26 | 25 plugins gratuitos para o Claude Code (5 mostrados) |
 | [[wiki/sources/2026-12-26_lucas-valente-opengym-app-treino]] | @Lucas Valente | 2026-12-26 | openGym: app de academia gratuito e open source |
-| [[wiki/sources/2026-12-23_nic-mauro-metodo-viral-mckeaveney-claude]] | @Nicmauro | 2026-12-23 | How to Get 1M Instagram Followers in 4 Months with Claude (curso, captura parcial) |
+| [[wiki/sources/2026-12-23_nic-mauro-metodo-viral-mckeaveney-claude]] | @Nicmauro | 2026-12-23 | How to Get 1M Instagram Followers in 4 Months with Claude (curso) |
 
 ---
 
@@ -419,6 +419,7 @@
 | Página | Handle | Fontes | Foco |
 |--------|--------|--------|------|
 | [[wiki/entities/nicmauro]] | @Nicmauro | 1 | Artigos no X sobre marketing com Claude |
+| [[wiki/entities/virlo]] | Virlo | 1 | Busca de vídeos virais conectável ao Claude |
 | [[wiki/entities/robert-mckeaveney]] | Robert McKeaveney | 1 | Método de vídeos curtos da marca Wants and Needs |
 | [[wiki/entities/technology]] | @Technology | 1 | Perfil em inglês de carrosséis sobre tecnologia |
 | [[wiki/entities/itstundeanthony]] | @itstundeanthony | 1 | Criador em inglês que testa ferramentas de IA em reels. |

@@ -637,3 +637,7 @@ Do lote de 2026-12-27: entidades criadas: matheus-hunoff, technology, itstundean
 ## [2026-12-28] ingest | How to Get 1M Instagram Followers in 4 Months with Claude (curso, captura parcial) — @Nicmauro
 
 Fonte: `2026-12-23_Nicmauro_2135770157330919452.md` (link do X). Captura parcial: sem o texto corrido do artigo. Totais: 165 fontes, 399 páginas.
+
+## [2026-12-28] ingest | 1M seguidores no Instagram com Claude, curso completado por gravação de tela — @Nicmauro
+
+Atualiza a entrada anterior (captura parcial). Lido o artigo inteiro em uma gravação de tela; prompts resumidos porque as linhas saem cortadas na tela. Nova entidade: virlo. Totais: 165 fontes, 400 páginas.

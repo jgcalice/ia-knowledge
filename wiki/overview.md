@@ -655,5 +655,5 @@ Fonte: ([[faria-lima-elevator]])
 
 ## Adições de 2026-12-28
 
-- [[wiki/sources/2026-12-23_nic-mauro-metodo-viral-mckeaveney-claude]] — método de vídeos curtos com o Claude como revisor (captura parcial)
-- Status: 164→165 fontes, 396→399 páginas
+- [[wiki/sources/2026-12-23_nic-mauro-metodo-viral-mckeaveney-claude]] — método de vídeos curtos com o Claude como revisor (curso de 12 módulos; o autor é cofundador do [[virlo]])
+- Status: 164→165 fontes, 396→400 páginas
