@@ -3,8 +3,8 @@ title: "Claude / Claude Code"
 type: entity
 category: tool
 tags: [llm, claude, anthropic, claude-code, ia, claude-managed-agents]
-source_count: 60
-last_updated: 2026-12-27
+source_count: 61
+last_updated: 2026-12-28
 ---
 
 # Claude / Claude Code
@@ -261,3 +261,9 @@ Catálogo de 60 extensões, prompts de finanças pessoais, instalação de app d
 - [[2026-10-23_tunde-anthony-voice-studio-local]]
 - [[2026-12-26_alexandre-broggio-mcp-whatsapp-meta]]
 - [[2026-12-26_louis-lee-25-plugins-claude-code]]
+
+## Revisor de vídeos curtos (2026-12-28)
+
+Claude planeja a semana e confere quadros a partir de um bloco de instruções.
+
+- [[2026-12-23_nic-mauro-metodo-viral-mckeaveney-claude]]

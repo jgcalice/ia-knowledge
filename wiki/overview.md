@@ -1,8 +1,8 @@
 ---
 title: "Overview — IA Knowledge Base"
 type: overview
-last_updated: 2026-12-27
-source_count: 164
+last_updated: 2026-12-28
+source_count: 165
 
 ---
 
@@ -652,3 +652,8 @@ Fonte: ([[faria-lima-elevator]])
 - [[wiki/sources/2026-12-26_louis-lee-25-plugins-claude-code]] — Cinco plugins do GitHub para o Claude Code: código mais curto, visual menos genérico, revisão de plano, leitura da web e recomendação de setup.
 - [[wiki/sources/2026-12-26_lucas-valente-opengym-app-treino]] — App de treino gratuito e de código aberto, com mais de 5 mil exercícios e treinador com IA; o autor diz que a licença permite uso comercial.
 - Status: 158→164 fontes, 379→396 páginas
+
+## Adições de 2026-12-28
+
+- [[wiki/sources/2026-12-23_nic-mauro-metodo-viral-mckeaveney-claude]] — método de vídeos curtos com o Claude como revisor (captura parcial)
+- Status: 164→165 fontes, 396→399 páginas

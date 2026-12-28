@@ -633,3 +633,7 @@ Fonte: `2026-12-26_louis_rlee_DhapyP4gqHL.md` (capturada na nuvem a partir do li
 Fonte: `2026-12-26_lucasvalente.ia_DhZOTnpt53I.md` (capturada na nuvem a partir do link, salva em `posts/`). Página: wiki/sources/2026-12-26_lucas-valente-opengym-app-treino.md. Nota: alegações do autor não verificadas.
 
 Do lote de 2026-12-27: entidades criadas: matheus-hunoff, technology, itstundeanthony, alexandre-broggio, louis-rlee, lucas-valente, voice-studio, whatsapp-mcp, opengym, ponytail, agent-reach. Totais: 164 fontes, 396 páginas.
+
+## [2026-12-28] ingest | How to Get 1M Instagram Followers in 4 Months with Claude (curso, captura parcial) — @Nicmauro
+
+Fonte: `2026-12-23_Nicmauro_2135770157330919452.md` (link do X). Captura parcial: sem o texto corrido do artigo. Totais: 165 fontes, 399 páginas.

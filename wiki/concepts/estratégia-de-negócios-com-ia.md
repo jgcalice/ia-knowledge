@@ -2,8 +2,8 @@
 title: "Estratégia de Negócios com IA"
 type: concept
 tags: [negócios, estratégia, claude, prompt-engineering, mercado, founders, distribuição, seo, reddit, google-maps, seo-local, one-person-business, dan-koe, lovable, quepo, outreach, amazon, e-commerce, amazon-kdp, topical-authority, low-content-products, open-source, custo-zero, criação-de-conteúdo, y-combinator, startups, ia-nativa, custom-instructions, founder-mode, crm, whatsapp, scraping, voz]
-source_count: 48
-last_updated: 2026-12-27
+source_count: 49
+last_updated: 2026-12-28
 ---
 
 # Estratégia de Negócios com IA
@@ -698,3 +698,9 @@ Reel curto (69s) no mesmo template consolidado — "N repos GitHub substituem Sa
 Revender um app open source, se a licença permitir.
 
 - [[2026-12-26_lucas-valente-opengym-app-treino]]
+
+## Vídeos curtos como distribuição (2026-12-28)
+
+Formatos validados, leitura de retenção, trial reels e funil atenção/venda.
+
+- [[2026-12-23_nic-mauro-metodo-viral-mckeaveney-claude]]

@@ -1,6 +1,6 @@
 # index.md — Índice do Wiki IA Knowledge Base
 
-> Atualizado em: 2026-12-27 | Total de páginas: 396 | Fontes ingeridas: 164
+> Atualizado em: 2026-12-28 | Total de páginas: 399 | Fontes ingeridas: 165
 
 ---
 
@@ -172,6 +172,7 @@
 | [[wiki/sources/2026-12-26_alexandre-broggio-mcp-whatsapp-meta]] | @Alexandre Broggio | 2026-12-26 | MCP do WhatsApp Business da Meta no Claude |
 | [[wiki/sources/2026-12-26_louis-lee-25-plugins-claude-code]] | @Louis Lee | 2026-12-26 | 25 plugins gratuitos para o Claude Code (5 mostrados) |
 | [[wiki/sources/2026-12-26_lucas-valente-opengym-app-treino]] | @Lucas Valente | 2026-12-26 | openGym: app de academia gratuito e open source |
+| [[wiki/sources/2026-12-23_nic-mauro-metodo-viral-mckeaveney-claude]] | @Nicmauro | 2026-12-23 | How to Get 1M Instagram Followers in 4 Months with Claude (curso, captura parcial) |
 
 ---
 
@@ -186,7 +187,7 @@
 | [[wiki/concepts/carreira-com-ia]] | 24 | IA para aceleração de carreira, LinkedIn, renda, produtos próprios, performance em entrevistas e personal brand na era do headshot comoditizado + pipeline completo de 7 fases (cold outreach + follow-up) + auto-candidatura em massa (500 vagas com ChatGPT agente) |
 | [[wiki/concepts/design-de-estilo-de-vida]] | 6 | Frameworks Tim Ferriss (DEAL, 2 fontes), Naval Ravikant e Dan Koe aplicados com Claude |
 | [[wiki/concepts/agentes-ia]] | 37 | Arquitetura de agentes, multi-agent, delegação, AIaaS e Claude Skills; 20 agentes em paralelo + MCP como camada de conexão + Agent Browser (automação de Chrome) + pipeline multi-agente de gestão de conteúdo (Postiz) + CamoFox confirmado para extração de leads sem bloqueio + OpenWA como canal de comunicação bidirecional via WhatsApp para agentes + conflito de atenção entre skills concorrentes + integração cross-lab OpenAI/Anthropic (codex-plugin-cc) + mecânica interna do GSD + Langflow (builder visual) e awesome-mcp-servers (catálogo de MCPs) |
-| [[wiki/concepts/estratégia-de-negócios-com-ia]] | 48 | 12 confirmações do padrão repos open-source (inclui CRM/Salesforce, WhatsApp/OpenWA, voz/TTS, scraping vs. Apify e meta-listas/catálogos de descoberta) + 16 arquétipos de negócio com IA (consultoria, infoproduto, mini web app, AI agency, white-label SaaS, Amazon KDP, custo zero, AI side-hustle, Startup AI-Native YC, landing page 3D, vídeo vertical automático) + stack para criadores de conteúdo + Postiz (distribuição cross-platform) + Founder Thinking Mode + YC Request for Startups 2026 (mapa de setores: agro, saúde, defesa, espaço, hardware) + ⚠️ hype de "GPT-6 Astra" (modelo não verificável) como isca de marketing + funil de 5 ferramentas GMB Optimization Agency (GS Location Changer, Google Maps, Loom, Search Atlas, Stripe) |
+| [[wiki/concepts/estratégia-de-negócios-com-ia]] | 49 | 12 confirmações do padrão repos open-source (inclui CRM/Salesforce, WhatsApp/OpenWA, voz/TTS, scraping vs. Apify e meta-listas/catálogos de descoberta) + 16 arquétipos de negócio com IA (consultoria, infoproduto, mini web app, AI agency, white-label SaaS, Amazon KDP, custo zero, AI side-hustle, Startup AI-Native YC, landing page 3D, vídeo vertical automático) + stack para criadores de conteúdo + Postiz (distribuição cross-platform) + Founder Thinking Mode + YC Request for Startups 2026 (mapa de setores: agro, saúde, defesa, espaço, hardware) + ⚠️ hype de "GPT-6 Astra" (modelo não verificável) como isca de marketing + funil de 5 ferramentas GMB Optimization Agency (GS Location Changer, Google Maps, Loom, Search Atlas, Stripe) |
 | [[wiki/concepts/aprendizado-com-ia]] | 7 | Claude como tutor + curadoria de cursos e YouTubers |
 | [[wiki/concepts/segurança-com-ia]] | 17 | Segurança no desenvolvimento de apps com LLMs + OSINT/privacidade + Shadow AI/governança + auditoria red team para vibecoding + remoção ativa de pegada digital + checklist jurídico-técnica pré-lançamento (GDPR/CCPA, RLS, OWASP) + segurança front-end (env vars, LocalStorage, cookies HTTP-only, CORS/CSP) |
 | [[wiki/concepts/vibecoding]] | 8 | Desenvolvimento acelerado com LLMs: produtividade vs risco de segurança; abordagens preventiva (back-end), detective, jurídico-técnica (pré-lançamento) e front-end específica; stack de ferramentas para vibe coders iOS (ShadCN, 10X, 21st Dev), web (Watermelon UI, Motion Primitives, Menace, Hyke) e stack nativo Claude Skills + MCP para sites (Figma, Playwright) |
@@ -417,6 +418,8 @@
 
 | Página | Handle | Fontes | Foco |
 |--------|--------|--------|------|
+| [[wiki/entities/nicmauro]] | @Nicmauro | 1 | Artigos no X sobre marketing com Claude |
+| [[wiki/entities/robert-mckeaveney]] | Robert McKeaveney | 1 | Método de vídeos curtos da marca Wants and Needs |
 | [[wiki/entities/technology]] | @Technology | 1 | Perfil em inglês de carrosséis sobre tecnologia |
 | [[wiki/entities/itstundeanthony]] | @itstundeanthony | 1 | Criador em inglês que testa ferramentas de IA em reels. |
 | [[wiki/entities/louis-rlee]] | @Louis Lee (@louis_rlee) | 1 | Criador em inglês de listas de plugins para o Claude Code. |
