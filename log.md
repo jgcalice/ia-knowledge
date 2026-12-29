@@ -645,3 +645,7 @@ Atualiza a entrada anterior (captura parcial). Lido o artigo inteiro em uma grav
 ## [2026-12-28] ingest | Curso gratuito de Stanford sobre engenharia de agentes de IA (CS329Z) — @orodrigospinola
 
 Fonte: `2026-12-25_orodrigospinola_DhYLNhqOfRD.md` (link de reel). Curso conferido em cs329z.stanford.edu. Totais: 166 fontes, 402 páginas.
+
+## [2026-12-29] ingest | Revender cartão de fidelidade digital white label para negócios locais — @dan_sells_loyalty
+
+Fonte: `2026-12-29_dan_sells_loyalty_Dhio9JBvu1h.md` (link de reel). Totais: 167 fontes, 404 páginas.

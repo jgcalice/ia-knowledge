@@ -2,8 +2,8 @@
 title: "Geração de Leads com IA"
 type: concept
 tags: [leads, prospecção, automação, google-maps, ia, b2b, conectores, vibe-prospecting, seo-local]
-source_count: 9
-last_updated: 2026-12-17
+source_count: 10
+last_updated: 2026-12-29
 ---
 
 # Geração de Leads com IA
@@ -112,3 +112,7 @@ Maps (sweet spot filter) → Claude (diagnóstico + brief + mensagem <70 palavra
 - [[2026-05-11_derek-gray-setores-tier-agentes-ia]]
 - [[2026-12-11_max-ai-everyday-6-claude-skills-parecem-ilegais]]
 - [[2026-12-15_bruno-folle-agente-de-voz-sdr-julia]]
+
+## Cartão de fidelidade white label (2026-12-29)
+
+Prospecção no Google Maps com uma amostra pronta do cartão do próprio comércio. Sem uso de IA no post. Ver [[2026-12-29_revenda-cartao-fidelidade-digital]].

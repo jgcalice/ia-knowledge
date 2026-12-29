@@ -2,8 +2,8 @@
 title: "Estratégia de Negócios com IA"
 type: concept
 tags: [negócios, estratégia, claude, prompt-engineering, mercado, founders, distribuição, seo, reddit, google-maps, seo-local, one-person-business, dan-koe, lovable, quepo, outreach, amazon, e-commerce, amazon-kdp, topical-authority, low-content-products, open-source, custo-zero, criação-de-conteúdo, y-combinator, startups, ia-nativa, custom-instructions, founder-mode, crm, whatsapp, scraping, voz]
-source_count: 49
-last_updated: 2026-12-28
+source_count: 50
+last_updated: 2026-12-29
 ---
 
 # Estratégia de Negócios com IA
@@ -704,3 +704,7 @@ Revender um app open source, se a licença permitir.
 Formatos validados, leitura de retenção, trial reels e funil atenção/venda.
 
 - [[2026-12-23_nic-mauro-metodo-viral-mckeaveney-claude]]
+
+## Cartão de fidelidade white label (2026-12-29)
+
+Revenda white label com assinatura mensal para negócios locais. Sem uso de IA no post; alegações não verificadas. Ver [[2026-12-29_revenda-cartao-fidelidade-digital]].

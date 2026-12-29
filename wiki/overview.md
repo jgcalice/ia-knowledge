@@ -1,8 +1,8 @@
 ---
 title: "Overview — IA Knowledge Base"
 type: overview
-last_updated: 2026-12-28
-source_count: 166
+last_updated: 2026-12-29
+source_count: 167
 
 ---
 
@@ -659,3 +659,8 @@ Fonte: ([[faria-lima-elevator]])
 - Status: 164→165 fontes, 396→400 páginas
 - [[wiki/sources/2026-12-25_curso-stanford-engenharia-de-agentes-cs329z]] — curso aberto de Stanford sobre agentes, conferido na página oficial
 - Status: 165→166 fontes, 400→402 páginas
+
+## Adições de 2026-12-29
+
+- [[wiki/sources/2026-12-29_revenda-cartao-fidelidade-digital]] — revenda de cartão de fidelidade digital a negócios locais (propaganda, sem IA)
+- Status: 166→167 fontes, 402→404 páginas
