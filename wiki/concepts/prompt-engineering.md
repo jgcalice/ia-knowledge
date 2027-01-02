@@ -2,8 +2,8 @@
 title: "Prompt Engineering"
 type: concept
 tags: [prompt-engineering, prompts, llm, claude, técnicas, plan-mode, self-checking, custom-instructions, image-generation, negative-prompt]
-source_count: 46
-last_updated: 2026-12-27
+source_count: 47
+last_updated: 2027-01-02
 ---
 
 # Prompt Engineering
@@ -429,3 +429,7 @@ Extensão do padrão "Output Constraints" aplicada ao **registro emocional**, n�
 10 prompts de finanças com campos entre colchetes para dados reais.
 
 - [[2026-12-26_technology-10-prompts-financas-claude]]
+
+## Espelho em três passos (2026-12-21)
+
+Padrões nunca ditos, ponto cego e futuro em dois cenários. Ver [[2026-12-21_tres-prompts-o-que-a-ia-sabe-sobre-voce]].

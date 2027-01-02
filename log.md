@@ -657,3 +657,7 @@ Fonte: `2027-01-01_laeshaai_Dhql2NuBZky.md` (link de reel). Totais: 168 fontes, 
 ## [2027-01-02] ingest | Vagas da última hora no LinkedIn e currículo adaptado com ParakeetAI (publi) — @jobswste
 
 Fonte: `2026-11-24_jobswste_DgIi5ebxg_s.md` (link de reel). Totais: 169 fontes, 410 páginas.
+
+## [2027-01-02] ingest | Três prompts para a IA dizer o que percebeu sobre você — @laeshaai
+
+Fonte: `2026-12-21_laeshaai_DhMKMLLuVSC.md` (link de reel). Totais: 170 fontes, 411 páginas.

@@ -2,7 +2,7 @@
 title: "Overview — IA Knowledge Base"
 type: overview
 last_updated: 2027-01-02
-source_count: 169
+source_count: 170
 
 ---
 
@@ -671,3 +671,5 @@ Fonte: ([[faria-lima-elevator]])
 - Status: 167→168 fontes, 404→407 páginas
 - [[wiki/sources/2026-11-24_linkedin-vagas-ultima-hora-parakeetai]] — vagas da última hora no LinkedIn e currículo por vaga (publicidade)
 - Status: 168→169 fontes, 407→410 páginas
+- [[wiki/sources/2026-12-21_tres-prompts-o-que-a-ia-sabe-sobre-voce]] — três prompts de autoanálise com o histórico de conversas
+- Status: 169→170 fontes, 410→411 páginas
