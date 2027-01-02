@@ -1,8 +1,8 @@
 ---
 title: "Overview — IA Knowledge Base"
 type: overview
-last_updated: 2026-12-29
-source_count: 167
+last_updated: 2027-01-02
+source_count: 168
 
 ---
 
@@ -664,3 +664,8 @@ Fonte: ([[faria-lima-elevator]])
 
 - [[wiki/sources/2026-12-29_revenda-cartao-fidelidade-digital]] — revenda de cartão de fidelidade digital a negócios locais (propaganda, sem IA)
 - Status: 166→167 fontes, 402→404 páginas
+
+## Adições de 2027-01-02
+
+- [[wiki/sources/2027-01-01_sellbird-harvey-agente-cold-email-teste]] — teste de agente de cold email: 3 respostas em 70 envios
+- Status: 167→168 fontes, 404→407 páginas

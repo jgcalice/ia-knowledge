@@ -649,3 +649,7 @@ Fonte: `2026-12-25_orodrigospinola_DhYLNhqOfRD.md` (link de reel). Curso conferi
 ## [2026-12-29] ingest | Revender cartão de fidelidade digital white label para negócios locais — @dan_sells_loyalty
 
 Fonte: `2026-12-29_dan_sells_loyalty_Dhio9JBvu1h.md` (link de reel). Totais: 167 fontes, 404 páginas.
+
+## [2027-01-02] ingest | Teste do Harvey (hoje Sellbird), agente open source de cold email no Claude Code — @laeshaai
+
+Fonte: `2027-01-01_laeshaai_Dhql2NuBZky.md` (link de reel). Totais: 168 fontes, 407 páginas.

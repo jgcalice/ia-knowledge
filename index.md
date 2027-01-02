@@ -1,6 +1,6 @@
 # index.md — Índice do Wiki IA Knowledge Base
 
-> Atualizado em: 2026-12-29 | Total de páginas: 404 | Fontes ingeridas: 167
+> Atualizado em: 2027-01-02 | Total de páginas: 407 | Fontes ingeridas: 168
 
 ---
 
@@ -173,6 +173,7 @@
 | [[wiki/sources/2026-12-26_louis-lee-25-plugins-claude-code]] | @Louis Lee | 2026-12-26 | 25 plugins gratuitos para o Claude Code (5 mostrados) |
 | [[wiki/sources/2026-12-26_lucas-valente-opengym-app-treino]] | @Lucas Valente | 2026-12-26 | openGym: app de academia gratuito e open source |
 | [[wiki/sources/2026-12-25_curso-stanford-engenharia-de-agentes-cs329z]] | @orodrigospinola | 2026-12-25 | Curso gratuito de Stanford sobre engenharia de agentes de IA (CS329Z) |
+| [[wiki/sources/2027-01-01_sellbird-harvey-agente-cold-email-teste]] | @laeshaai | 2027-01-01 | Teste do Harvey (hoje Sellbird), agente open source de cold email no Claude Code |
 | [[wiki/sources/2026-12-29_revenda-cartao-fidelidade-digital]] | @dan_sells_loyalty | 2026-12-29 | Revender cartão de fidelidade digital white label para negócios locais |
 | [[wiki/sources/2026-12-23_nic-mauro-metodo-viral-mckeaveney-claude]] | @Nicmauro | 2026-12-23 | How to Get 1M Instagram Followers in 4 Months with Claude (curso) |
 
@@ -422,6 +423,8 @@
 |--------|--------|--------|------|
 | [[wiki/entities/nicmauro]] | @Nicmauro | 1 | Artigos no X sobre marketing com Claude |
 | [[wiki/entities/virlo]] | Virlo | 1 | Busca de vídeos virais conectável ao Claude |
+| [[wiki/entities/sellbird]] | Sellbird | 1 | Agente open source de cold email (antigo Harvey) |
+| [[wiki/entities/laeshaai]] | @laeshaai | 1 | Testa ferramentas de IA em reels |
 | [[wiki/entities/dan-sells-loyalty]] | @dan_sells_loyalty | 1 | Revenda de cartão de fidelidade digital |
 | [[wiki/entities/rodrigo-spinola]] | Rodrigo Spinola | 1 | Criador que divulga cursos de IA |
 | [[wiki/entities/robert-mckeaveney]] | Robert McKeaveney | 1 | Método de vídeos curtos da marca Wants and Needs |
