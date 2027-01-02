@@ -2,7 +2,7 @@
 title: "Overview — IA Knowledge Base"
 type: overview
 last_updated: 2027-01-02
-source_count: 168
+source_count: 169
 
 ---
 
@@ -669,3 +669,5 @@ Fonte: ([[faria-lima-elevator]])
 
 - [[wiki/sources/2027-01-01_sellbird-harvey-agente-cold-email-teste]] — teste de agente de cold email: 3 respostas em 70 envios
 - Status: 167→168 fontes, 404→407 páginas
+- [[wiki/sources/2026-11-24_linkedin-vagas-ultima-hora-parakeetai]] — vagas da última hora no LinkedIn e currículo por vaga (publicidade)
+- Status: 168→169 fontes, 407→410 páginas

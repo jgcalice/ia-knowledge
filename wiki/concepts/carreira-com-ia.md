@@ -2,8 +2,8 @@
 title: "Carreira e Negócios com IA"
 type: concept
 tags: [carreira, negócios, linkedin, ia, recrutamento, oportunidades, renda, transição-de-carreira, ats, currículo, cover-letter, odyssey-plan, longevidade-profissional, entrevista, star-method, personal-brand, image-generation, chatgpt, candidatura-em-massa]
-source_count: 24
-last_updated: 2026-12-17
+source_count: 25
+last_updated: 2027-01-02
 ---
 
 # Carreira e Negócios com IA
@@ -258,3 +258,7 @@ Há **convergência temática clara**: múltiplos criadores internacionais refor
 - [[2026-06-15_hollyfield-la-7-prompts-emprego]]
 - [[2026-06-18_rafa-grandi-candidaturas-emprego-ia]]
 - [[2026-11-27_nem-blagojevic-trilha-ai-engineer-sem-mestrado]]
+
+## Currículo por vaga (2026-11-24)
+
+Publicidade do [[parakeet-ai]]. Ver [[2026-11-24_linkedin-vagas-ultima-hora-parakeetai]].

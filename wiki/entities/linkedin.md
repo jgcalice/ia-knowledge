@@ -3,8 +3,8 @@ title: "LinkedIn"
 type: entity
 category: platform
 tags: [linkedin, carreira, recrutamento, perfil, otimização, ats, currículo]
-source_count: 8
-last_updated: 2026-06-20
+source_count: 9
+last_updated: 2027-01-02
 ---
 
 # LinkedIn
@@ -81,3 +81,5 @@ ChatGPT em modo agente navega no LinkedIn (e no Lensa) para encontrar vagas dos 
 - [[2026-04-28_your-ai-compass-perfil-profissional]] — 4 prompts com ROLEs de recrutadores de elite para reconstrução completa de candidatura
 - [[2026-06-15_hollyfield-la-7-prompts-emprego]] — cold outreach <75 palavras para hiring manager + otimização de perfil para 3 audiências simultâneas
 - [[2026-06-18_rafa-grandi-candidaturas-emprego-ia]] — scraping de vagas via modo agente do ChatGPT + auto-candidatura em 500 vagas com currículo personalizado por JD
+
+- [[2026-11-24_linkedin-vagas-ultima-hora-parakeetai]]

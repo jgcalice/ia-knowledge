@@ -2,8 +2,8 @@
 title: "Busca de Emprego com IA"
 type: concept
 tags: [carreira, busca-de-emprego, automação, ats, currículo, claude-code, apify, linkedin, negociação, cover-letter, quantificação, entrevista, star-method, cold-outreach, follow-up, chatgpt, candidatura-em-massa]
-source_count: 9
-last_updated: 2026-06-20
+source_count: 10
+last_updated: 2027-01-02
 ---
 
 # Busca de Emprego com IA
@@ -274,3 +274,7 @@ Abordagem radicalmente diferente de todas as anteriores: em vez de curar cada ca
 - [[2026-05-29_claude-ia-busca-emprego-score]]
 - [[2026-06-15_hollyfield-la-7-prompts-emprego]]
 - [[2026-06-18_rafa-grandi-candidaturas-emprego-ia]]
+
+## Vagas da última hora (2026-11-24)
+
+Trocar `f_TPR=r86400` por `r3600` na busca do LinkedIn e adaptar o currículo à vaga. Ver [[2026-11-24_linkedin-vagas-ultima-hora-parakeetai]].

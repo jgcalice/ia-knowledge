@@ -653,3 +653,7 @@ Fonte: `2026-12-29_dan_sells_loyalty_Dhio9JBvu1h.md` (link de reel). Totais: 167
 ## [2027-01-02] ingest | Teste do Harvey (hoje Sellbird), agente open source de cold email no Claude Code — @laeshaai
 
 Fonte: `2027-01-01_laeshaai_Dhql2NuBZky.md` (link de reel). Totais: 168 fontes, 407 páginas.
+
+## [2027-01-02] ingest | Vagas da última hora no LinkedIn e currículo adaptado com ParakeetAI (publi) — @jobswste
+
+Fonte: `2026-11-24_jobswste_DgIi5ebxg_s.md` (link de reel). Totais: 169 fontes, 410 páginas.
